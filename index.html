@@ -1,1464 +1,786 @@
 <!DOCTYPE html>
-
-<html class="scroll-smooth" lang="en"><head>
+<html class="scroll-smooth" lang="en">
+<head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Taaskio — Trusted Help from Nearby Rural and Urban Workers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Taaskio — Trusted Help from Nearby Workers</title>
 <link href="logo.png" rel="icon" type="image/png"/>
-<link href="logo.png" rel="apple-touch-icon"/>
-<!-- Google Fonts: Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&amp;display=swap" rel="stylesheet"/>
-<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<!-- Tailwind CSS CDN -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<!-- Tailwind Configuration -->
 <script src="js/tailwind-config.js"></script>
-<!-- Site Styles -->
 <link href="css/styles.css" rel="stylesheet"/>
 </head>
-<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
-<!-- 1. STICKY NAVIGATION -->
-<header class="bg-surface-container-lowest/90 backdrop-blur-md text-primary sticky top-0 z-50 shadow-sm transition-all duration-200">
-<div class="flex justify-between items-center w-full px-4 sm:px-6 lg:px-12 max-w-container-max mx-auto h-16 lg:h-20">
-<!-- Brand Logo -->
-<a class="flex items-center shrink-0 group" href="#">
-<img alt="Taaskio — Connect • Empower • Grow" class="h-11 sm:h-12 lg:h-14 w-auto object-contain group-hover:scale-[1.02] transition-transform" src="logo.png"/>
-</a>
-<!-- Desktop Navigation -->
-<nav class="hidden lg:flex items-center gap-5 xl:gap-7">
-<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" href="#services">Services</a>
-<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" href="#differentiator">Rural &amp; Urban</a>
-<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" href="#assurance">Assurance</a>
-<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" href="#professionals">For Workers</a>
-<a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" href="#founder">Founder</a>
-<a class="text-sm font-bold text-primary border-b-2 border-primary pb-0.5 whitespace-nowrap" href="#how-it-works">How It Works</a>
-</nav>
-<!-- Desktop CTAs -->
-<div class="hidden lg:flex items-center gap-2 xl:gap-3">
-<a class="js-open-pro-form text-sm font-semibold text-secondary hover:text-primary transition-colors px-2 py-1.5 whitespace-nowrap" href="#professionals">
-          Join as Professional
-        </a>
-<a class="inline-flex items-center justify-center bg-primary-container text-on-primary text-sm font-semibold rounded-full px-4 py-2 shadow-sm hover:opacity-95 active:scale-[0.98] transition-all whitespace-nowrap" href="#download">
-<span class="material-symbols-outlined mr-1 text-[18px]">download</span>
-          Book a Service
-        </a>
+<body class="bg-surface font-body text-on-surface antialiased" data-page="home">
+<div id="site-header"></div>
+<main class="w-full pt-16 lg:pt-20 bg-surface min-h-screen">
+<div class="flex flex-col w-full">
+<!-- 1. HERO SECTION (Cinematic, bleed under header) -->
+<section class="relative w-full -mt-20 pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden bg-gradient-to-b from-surface via-surface-container-low to-surface">
+<!-- Ambient backdrops -->
+<div class="absolute top-1/4 -left-32 w-96 h-96 rounded-full bg-primary/10 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/3 -right-32 w-[32rem] h-[32rem] rounded-full bg-[#116B45]/10 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<!-- Badge -->
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container-highest shadow-sm mb-6">
+<span class="w-2 h-2 rounded-full bg-[#116B45] animate-pulse"></span>
+<span class="text-xs font-semibold tracking-wider text-on-surface uppercase">AI-Powered Workforce Platform</span>
 </div>
-<!-- Mobile / Tablet Hamburger -->
-<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-on-surface hover:bg-surface-container transition-colors" id="mobile-menu-btn" type="button">
-<span class="material-symbols-outlined text-[24px]" id="mobile-menu-icon">menu</span>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Hero Editorial Text -->
+<div class="lg:col-span-7 space-y-6">
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.12]">
+            Every Skill.<br class="hidden sm:inline"/>
+<span class="text-accent inline-block">Every Opportunity.</span><br class="hidden sm:inline"/>
+            One Platform.
+          </h1>
+<p class="text-base sm:text-lg text-on-surface-variant max-w-2xl font-normal leading-relaxed">
+            Connecting verified rural and urban professionals with homes, farms, businesses, and industries through one intelligent workforce platform.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="js-go-app inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-primary text-on-primary font-semibold text-sm shadow-md hover:bg-primary-container hover:text-on-primary-container transition-all" data-path="services" href="https://app.taaskio.com">
+<span>Explore Our Services</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-surface-container-lowest text-on-surface font-semibold text-sm shadow-sm hover:bg-surface-container-high transition-all" data-path="professionals" href="professionals.html">
+<span class="material-symbols-outlined text-[18px] text-[#116B45]">handshake</span>
+<span>Join as a Professional</span>
+</a>
+</div>
+<!-- Feature anchors -->
+<div class="grid grid-cols-3 gap-4 pt-6 max-w-xl">
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-3">
+<span class="material-symbols-outlined text-[#116B45] text-2xl">verified_user</span>
+<div class="min-w-0">
+<div class="text-xs font-bold text-on-surface truncate">Multi-tier ID Checks</div>
+<div class="text-[11px] text-on-surface-variant">Vetted Skillset</div>
+</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">price_check</span>
+<div class="min-w-0">
+<div class="text-xs font-bold text-on-surface truncate">Transparent Quotes</div>
+<div class="text-[11px] text-on-surface-variant">Zero Hidden Fees</div>
+</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-2xl">pin_drop</span>
+<div class="min-w-0">
+<div class="text-xs font-bold text-on-surface truncate">Landmark Routing</div>
+<div class="text-[11px] text-on-surface-variant">Urban &amp; Rural reach</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Hero Cinematic Collage Visual -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full aspect-[4/5] max-h-[540px] rounded-full overflow-hidden shadow-xl bg-surface-container">
+<img class="w-full h-full object-cover" src="taskio2.jpeg"/>
+<!-- Scrim gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<!-- Floating Inset Pill 1 -->
+<div class="absolute top-6 left-6 p-3 rounded-full bg-surface/90 backdrop-blur-md shadow-lg flex items-center gap-3 max-w-[240px]">
+<div class="w-9 h-9 rounded-full bg-[#116B45] text-white flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-lg">agriculture</span>
+</div>
+<div class="min-w-0">
+<div class="text-xs font-bold text-on-surface truncate">Farm Sprayer Drone</div>
+<div class="text-[10px] text-on-surface-variant">Mandya • Verified Dispatch</div>
+</div>
+</div>
+<!-- Floating Inset Pill 2 -->
+<div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-surface/95 backdrop-blur-md shadow-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold text-on-surface uppercase tracking-wide">Real-time Network</span>
+<span class="inline-flex items-center gap-1 text-[11px] font-semibold text-[#116B45]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#116B45] animate-ping"></span> Live Active
+                </span>
+</div>
+<p class="text-xs text-on-surface-variant leading-snug">Connecting technical trades, healthcare practitioners, and agricultural specialists spanning 28 states and union territories.</p>
+</div>
+</div>
+<!-- Decorative badge sticker -->
+<div class="absolute -bottom-4 -right-4 w-28 h-28 rounded-full bg-primary-container text-on-primary-container flex flex-col items-center justify-center p-3 text-center shadow-lg transform rotate-6">
+<span class="material-symbols-outlined text-2xl">hub</span>
+<span class="text-[10px] font-extrabold uppercase tracking-tight mt-0.5">16 Core Sectors</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. CATEGORY PREVIEW SECTION (8 Featured Cards + Link) -->
+<section class="py-20 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div class="space-y-2">
+<span class="text-xs font-bold tracking-widest text-primary uppercase">Categorical Breadth</span>
+<h2 class="text-3xl lg:text-4xl font-headline font-bold text-on-surface tracking-tight">
+            Discover the Right Skills for Every Need.
+          </h2>
+<p class="text-sm lg:text-base text-on-surface-variant max-w-2xl">
+            From home and healthcare to agriculture, technology and everyday services.
+          </p>
+</div>
+<a class="js-go-app inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container text-on-surface font-semibold text-xs hover:bg-primary hover:text-on-primary transition-all self-start md:self-auto shrink-0 shadow-sm" data-path="services" href="https://app.taaskio.com">
+<span>Explore All 16 Categories</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- 8 Featured Photorealistic miniature category cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- 1: Home & Property -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic high-fidelity 3D miniature diorama of modern smart home repair with miniature brass pipe fittings, clean electric toolkit, miniature precision screwdrivers and architectural floorplan on clean white pedestal, warm studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIIzrlqOwBwE9rlQEnjqPYFKWszBje-4cidowdzqOp1-UOigI00s1bNEjqOn3DlLiJ085gqx195cqSt-2DZuk2tWGfAdNwrFrnzULHoJ6v2126XElC5x3Fv3uKRnq_D46RbNDpKlT-pj0B-gvDCcin6erdtuI_K0y6E4ZyDQ7DrDPcOMPBVOgyB1MCJmaAE1A_-MF7USbOwU6b-G81iql8WL-4dgu_w32ack1PT_A"/>
+<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase bg-surface/90 text-on-surface shadow-sm">Popular</span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-primary text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">plumbing</span>
+<span>Essential Services</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Home &amp; Property</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Precision plumbing, electrical systems, deep repairs, and structured maintenance.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-primary">
+<span>View Specialists</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+<!-- 2: Healthcare -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic 3D rendered isometric medical kit including a sleek minimalist stethoscope, digital diagnostic monitor, medical charts and emergency first aid supplies on clean porcelain surface, soft ambient medical lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXogEZJDCb2Kj7pXnM7kDQHoNI7J7Doacyg4nd5gjTl6PFDh3B8zi2CnywYgjkBXk4c8IRs59pWvWZMU6sHisptLQ-jLc6M0YLr2iEdOJvlqvYJrLHvmPpEMxnuvCadSv0JYVldOrIv2bW6LI3FztNC1dGvHZ_N_cbwydhao_ptH2Tqdj5QXaUF-mWTKawXCkBlEDcBDCVEDepNRxeLqXOTXXWWOLS-DYdY3sAyXQ"/>
+<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase bg-[#116B45]/15 text-[#116B45] shadow-sm">Verified Doctors</span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-[#116B45] text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">health_and_safety</span>
+<span>Clinical &amp; Home</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Healthcare</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Home nurses, certified physiotherapists, eldercare companions, and routine checkups.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-[#116B45]">
+<span>View Specialists</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+<!-- 3: Farm & Agriculture -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic 3D miniature scene of an emerald green modern agriculture tractor beside an automated agricultural multi-rotor drone sprayer hovering over lush miniature crops, rich golden lighting, hyper-realistic details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqiD_VtI72M9sdmDZwBjzgdODrpur2HiCYpC94WJnq3DmqmM2d7a7lHl7Hzem4gvtQqBwnjUTjvEPk79K0ILwDTk946xIzWUQ8G6MQpmgIa17OOgtF3I4x9ASclu3HbnEhSFLYLXPaVNoxHNeElOwJoqiFc7RrjjgAID2MeMQfloVR5KBYrfngw_aeScvxwjY136phQf23VY1FDlx2SudTfXPFm0Wkoip-uGn0_xg"/>
+<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase bg-[#116B45]/15 text-[#116B45] shadow-sm">Rural &amp; Agri</span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-[#116B45] text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">psychiatry</span>
+<span>AgriTech &amp; Field</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Farm &amp; Agriculture</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Irrigation pump mechanics, soil testing specialists, tractor repairs, and crop consultants.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-[#116B45]">
+<span>View Specialists</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+<!-- 4: Construction -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic 3D miniature architectural construction set featuring a high-gloss yellow safety helmet, blue blueprint roll, miniature tower crane model, and concrete blocks, cinematic ambient studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbkp50eOHo9ksTKJGTmFIPPE_kJGkTuk3u5abmPse6uw7Td7QC51m-LS05dHYrWz1Y8KneIU5CKFOK42IXfwAOXYN7BKu4R262BpzLQko2YQUz2UnWZXMcN_sbtb6-pkA1uURJwJzU7d53F2D1aR7186VlzrPgP_PgwZ_F7iDd8CU0ia2cm23daYC-1VBcjpuafofQjAks1Qm1E0uH5qr7xnwdQBphRS6detwOmDI"/>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-primary text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">construction</span>
+<span>Build &amp; Design</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Construction</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Civil contractors, masonry masters, structural engineers, and renovation specialists.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-primary">
+<span>View Specialists</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+<!-- 5: Transport & Logistics -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic 3D miniature logistics setup showing a miniature commercial electric cargo carrier van, branded shipping crates, and digital GPS tracking tablet mockup, soft reflections on pure ivory surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDITqlkSu3FOb2687IA16O4smlborYqYuFB2fkdflTIJ6-k3fJu66SyggSlrEtFvy0DmxOs4Zh8qNbtb1myuXUOB3Q1UMQBm1Mwgg8Bxxw7LX6T4K93wbKH1UyQDlBenjYe7DbhFIruvKWgBrZF90uCh3AJrPQENJCBrwkqZa9tbCnp2-8vnAKnM6PmHEP5HU3mvX7IEbIbdfqTp3u15KLm_SfZR0bNpfW4wHtC1vU"/>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-primary text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span>Freight &amp; Transit</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Transport &amp; Logistics</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Intra-city relocation, heavy goods carriers, agricultural produce transit, and courier teams.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-primary">
+<span>View Specialists</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+<!-- 6: Education & Training -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic 3D miniature diorama of stacked hardbound textbooks, graduation mortarboard cap with golden tassel, an open laptop displaying coding diagrams and globe, refined warm studio aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB_Pj7fdJdsWCodziMJ2XMRzIPNgiu9wuECbCA0HfY6l3Am7jiyDjCMlEDsFmpjh2ekMJWyAKgeTfiAndeJMiaKbPJDkJZv106xvyvIAS5RicSuqifIDreehZYmeu8bXWs0y6eBE-ofIgFGo0fDwWfKOysVvBkaQyui3bFnGnQ9oeIAdodeOnJ4IPzzJV6lnreMgxfChp6ycaApCTSsAdjXc17vW_OjOOGnIFoISs"/>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-primary text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">school</span>
+<span>Learning &amp; Skills</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Education &amp; Training</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Curriculum home tutors, vocational mentors, digital literacy coaches, and exam prep tutors.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-primary">
+<span>View Specialists</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+<!-- 7: Food & Beverages -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic 3D miniature gourmet dining scene of an artisanal plated traditional Indian feast served in brass bowls with saffron rice, handmade rotis, garnished curries and fresh cold-pressed herbal beverages." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfAdjmyOZ1pxC_nMnVA6_xSry5WOT6HnCV6_Lj_3oilV7Szo6W8NZQfwo9clGLdmcO6SBKZ8LE3-U5jpyVZvesNclFwC228A0JK9W9dUEZxDOF2hHMUzrSPsLLdhkldyGET_eB6XbwMIiHpyZvLMHiFt_Ik5iKnuPIOuWF8cFaTHiwN8zF-9evxiOduX7jH0Js00wQjY4e5VA0z0WYF2h-QpDYImsFF4eLjvVFuiY"/>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-primary text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+<span>Chefs &amp; Catering</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Food &amp; Beverages</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Personal dietary chefs, event catering guilds, nutrition planners, and traditional sweets artisans.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-primary">
+<span>View Specialists</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+<!-- 8: Emergency Services -->
+<a class="js-go-app group flex flex-col rounded-xl bg-surface overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300" data-path="services" href="https://app.taaskio.com">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Photorealistic 3D render of an urgent emergency assistance badge with vivid red emergency siren lamp, high-contrast reflective safety markings, and bold metallic 112 indicator emblem, soft dramatic glow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_P9KFEbnW-o3KLPRMdnI5yBBlCqPWR8JBYWHusUq73-THyG6U6PnZwplCf-5JHf2wiQ1OTQzJ4NF-N0OMvud6ExnkGQXQPk_GgSD48nh6m2gP6q7HcTfyVFdkEgAU-xrgq4kWWdp1f996ATyqz4wyrp3Gdf-nA-3NVPOithuI1gSs7H1NJHRucPtBDJefAsqhhbjoQFzANdY-bqAWcXUmHOL5xOs0bUMPQNY3PKM"/>
+<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase bg-error/15 text-error shadow-sm">24/7 Rapid</span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-error text-xs font-semibold mb-1">
+<span class="material-symbols-outlined text-[18px]">emergency</span>
+<span>Critical Response</span>
+</div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Emergency Services</h3>
+<p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">Lockout recovery, immediate burst pipe control, ambulance dispatch, and quick roadside rescue.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs font-semibold text-error">
+<span>Immediate Support • 112</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- 3. Taaskio SMART ASSIST SECTION (Two-column AI discovery preview) -->
+<section class="py-20 bg-surface-container-low relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left Column: Copy & Value Proposition -->
+<div class="lg:col-span-5 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">neurology</span>
+<span>Feature Preview • Taaskio Smart Assist</span>
+</div>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-headline font-bold text-on-surface tracking-tight leading-tight">
+            Not Sure Who You Need? <br/>
+<span class="text-[#116B45]">Just Ask Taaskio.</span>
+</h2>
+<p class="text-base text-on-surface-variant leading-relaxed">
+            Describe your requirement, speak in your preferred language or upload a photo to discover relevant service options.
+          </p>
+<div class="space-y-4 pt-2">
+<div class="flex items-start gap-3.5">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-lg">translate</span>
+</div>
+<div>
+<h4 class="text-sm font-bold text-on-surface">Multilingual Understanding</h4>
+<p class="text-xs text-on-surface-variant mt-0.5">Understands Hindi, Kannada, Tamil, Telugu, Marathi, Bengali, and conversational Indian English.</p>
+</div>
+</div>
+<div class="flex items-start gap-3.5">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-[#116B45] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-lg">document_scanner</span>
+</div>
+<div>
+<h4 class="text-sm font-bold text-on-surface">Visual Diagnostic Match</h4>
+<p class="text-xs text-on-surface-variant mt-0.5">Photograph leaking valves, malfunctioning motors, or wiring harnesses for direct vertical routing.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Interactive Discovery Card Preview -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-lowest rounded-full p-6 sm:p-8 shadow-xl">
+<!-- Mode Switcher Tabs -->
+<div class="grid grid-cols-3 gap-2 p-1.5 rounded-full bg-surface-container mb-6 text-xs font-semibold">
+<button class="py-2 px-3 rounded-full bg-surface text-primary shadow-sm flex items-center justify-center gap-1.5 transition-all">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span class="truncate">Describe Need</span>
+</button>
+<button class="py-2 px-3 rounded-full text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5 transition-all">
+<span class="material-symbols-outlined text-[16px]">mic</span>
+<span class="truncate">Voice Assist</span>
+</button>
+<button class="py-2 px-3 rounded-full text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5 transition-all">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+<span class="truncate">Photo Discovery</span>
 </button>
 </div>
-<!-- Mobile / Tablet Drawer -->
-<nav class="hidden lg:hidden border-t border-outline-variant/30 bg-surface-container-lowest" id="mobile-menu">
-<div class="px-4 sm:px-6 py-4 flex flex-col gap-1 max-w-container-max mx-auto">
-<a class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-semibold text-on-surface hover:bg-surface-container-low hover:text-primary transition-colors" href="#services">Services</a>
-<a class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-semibold text-on-surface hover:bg-surface-container-low hover:text-primary transition-colors" href="#differentiator">Rural &amp; Urban</a>
-<a class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-semibold text-on-surface hover:bg-surface-container-low hover:text-primary transition-colors" href="#assurance">Assurance</a>
-<a class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-semibold text-on-surface hover:bg-surface-container-low hover:text-primary transition-colors" href="#professionals">For Workers</a>
-<a class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-semibold text-on-surface hover:bg-surface-container-low hover:text-primary transition-colors" href="#founder">Founder</a>
-<a class="mobile-nav-link block rounded-lg px-3 py-2.5 text-sm font-bold text-primary hover:bg-surface-container-low transition-colors" href="#how-it-works">How It Works</a>
-<div class="mt-2 pt-3 border-t border-outline-variant/30 flex flex-col gap-2">
-<a class="js-open-pro-form mobile-nav-link text-center py-2.5 text-sm font-semibold text-secondary hover:text-primary transition-colors" href="#professionals">Join as Professional</a>
-<a class="mobile-nav-link text-center py-2.5 text-sm font-semibold bg-primary-container text-on-primary rounded-full hover:opacity-95 transition-opacity" href="#download">Book a Service</a>
+<!-- Simulated Real Example Prompt -->
+<div class="space-y-4">
+<div class="p-4 rounded-xl bg-surface-container-low">
+<div class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-primary">chat_bubble</span>
+<span>User Query (Kannada / English Voice Transcript)</span>
+</div>
+<div class="text-sm sm:text-base font-semibold text-on-surface flex items-center justify-between">
+<span>“My farm motor is not working.”</span>
+<span class="px-2 py-0.5 text-[10px] rounded-full bg-surface-container-highest text-on-surface-variant font-mono">Audio match</span>
 </div>
 </div>
-</nav>
-</header>
-<main>
-<!-- 2. HERO SECTION -->
-<section class="relative pt-10 lg:pt-14 pb-16 overflow-hidden bg-background hero-glow">
-<div class="max-w-container-max mx-auto px-6 md:px-12 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-<!-- Left Column: Copy & CTAs -->
-<div class="lg:col-span-6 z-10">
-<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-fixed/40 border border-primary-fixed/60 text-primary text-xs font-semibold tracking-tight mb-6">
-<span class="text-primary text-sm leading-none">✦</span>
-              AI-Powered Workforce Platform
-            </div>
-<h1 class="text-4xl sm:text-5xl lg:text-[56px] font-extrabold tracking-tight text-on-surface leading-[1.12] mb-5">
-              Every Skill.<br/>
-              Every Opportunity.<br/>
-<span class="text-primary-container">One Platform.</span>
-</h1>
-<p class="text-base text-on-surface-variant leading-relaxed max-w-lg mb-8">
-              Connecting verified rural and urban professionals with homes, farms, businesses, and industries through one intelligent workforce platform.
-            </p>
-<div class="flex flex-wrap items-center gap-4 mb-10">
-<a class="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-primary-container text-on-primary font-semibold text-sm hover:opacity-95 transition-all shadow-md" href="#download">
-<span>Hire skilled People</span>
-<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-</a>
-<a class="js-open-pro-form inline-flex items-center gap-2 px-7 py-3 rounded-full bg-surface-container-lowest border border-outline-variant text-primary-container font-semibold text-sm hover:bg-surface-container-low transition-all shadow-sm" href="#professionals">
-<span>Find Jobs</span>
-<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-</a>
+<!-- Downward Processing Arrow indicator -->
+<div class="flex items-center justify-center -my-1 text-primary">
+<span class="material-symbols-outlined text-xl">south</span>
 </div>
-<!-- Trust Indicators -->
-<div class="grid grid-cols-3 gap-3 pt-2 border-t border-outline-variant/30 max-w-md">
+<!-- Suggested Match Card -->
+<div class="p-5 rounded-xl bg-gradient-to-br from-surface to-surface-container-high shadow-sm">
+<div class="flex items-center justify-between gap-3 mb-3">
 <div class="flex items-center gap-2">
-<div class="w-7 h-7 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0 border border-primary-fixed/50">
-<span class="material-symbols-outlined text-[16px]">verified_user</span>
-</div>
-<span class="text-xs font-semibold text-on-surface leading-tight">Verified<br/>Professionals</span>
-</div>
-<div class="flex items-center gap-2">
-<div class="w-7 h-7 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0 border border-primary-fixed/50">
-<span class="material-symbols-outlined text-[16px]">lock</span>
-</div>
-<span class="text-xs font-semibold text-on-surface leading-tight">Safe &amp;<br/>Reliable</span>
-</div>
-<div class="flex items-center gap-2">
-<div class="w-7 h-7 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0 border border-primary-fixed/50">
-<span class="material-symbols-outlined text-[16px]">support_agent</span>
-</div>
-<span class="text-xs font-semibold text-on-surface leading-tight">24/7<br/>Support</span>
+<span class="w-8 h-8 rounded-full bg-[#116B45]/15 text-[#116B45] flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">precision_manufacturing</span>
+</span>
+<div>
+<div class="text-xs font-semibold text-on-surface-variant">Recommended Vertical</div>
+<div class="text-sm font-bold text-on-surface">Farm &amp; Agriculture → Irrigation &amp; Pump Repair</div>
 </div>
 </div>
+<span class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#116B45] text-white">99% Intent Match</span>
 </div>
-<!-- Right Column: Visual & Floating Badges -->
-<div class="lg:col-span-6 relative mt-8 lg:mt-0">
-<div class="arch-curve top-0 left-12"></div>
-<div class="w-2.5 h-2.5 rounded-full bg-primary-fixed-dim absolute top-0 right-32 hidden lg:block"></div>
-<div class="w-2.5 h-2.5 rounded-full bg-primary-container absolute top-10 left-1/2 hidden lg:block"></div>
-<div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-surface-container-lowest">
-<img alt="Taaskio workforce — verified professionals across agriculture, construction, household, and technical services" class="w-full h-auto object-cover" src="taskio2.jpeg"/>
-<!-- Floating Badge: Verified Workers -->
-<div class="absolute top-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md rounded-xl p-3 shadow-lg border border-outline-variant/30 hidden sm:block">
-<p class="text-xs font-bold text-on-surface leading-none">10,000+</p>
-<p class="text-[10px] text-on-surface-variant mt-0.5 mb-1.5 font-medium">Verified Workers</p>
-<div class="flex -space-x-1.5">
-<span class="inline-flex h-5 w-5 rounded-full ring-2 ring-white bg-tertiary-fixed items-center justify-center text-[8px] font-bold text-tertiary">A</span>
-<span class="inline-flex h-5 w-5 rounded-full ring-2 ring-white bg-primary-fixed items-center justify-center text-[8px] font-bold text-primary">R</span>
-<span class="inline-flex h-5 w-5 rounded-full ring-2 ring-white bg-secondary-fixed items-center justify-center text-[8px] font-bold text-secondary">S</span>
-<span class="inline-flex h-5 w-5 rounded-full ring-2 ring-white bg-primary-container items-center justify-center text-[8px] font-bold text-on-primary">K</span>
-</div>
-</div>
-<!-- Floating Badge: Trusted -->
-<div class="absolute top-1/2 -translate-y-6 left-4 bg-surface-container-lowest/95 backdrop-blur-md rounded-xl py-2 px-3 shadow-lg border border-outline-variant/30 flex items-center gap-2.5">
-<div class="w-6 h-6 rounded-full bg-primary-fixed/40 border border-primary-fixed/60 flex items-center justify-center text-primary">
-<span class="material-symbols-outlined text-[14px]">verified_user</span>
+<!-- Verified Technician snippet -->
+<div class="p-3.5 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Portrait of an experienced agricultural equipment repair technician with a warm friendly expression, wearing a navy collared shirt, clean studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk5_RsP_Q_P5oLQo1tQM8m2wSBQip_r7yTmiuFMyBfCZsTj-yK4BEeYDewaXh7IhD2LXoJmcJTN8v_6qUQ-hJvPSTqZNa0KcDT__dCEZk9x9oSUb1iq4o56PZ017psQA27LIlJydHQspiPpl4x-b985bVA914CILUrgN_HMt2S_9GgQ8dkw77TJx6JVAbXTRZo3_t9SBNEK5PXN1gQQsdFPHtwaLasxurZ4Fk7w48"/>
 </div>
 <div>
-<p class="text-[11px] font-bold text-on-surface leading-tight">Trusted</p>
-<p class="text-[9px] text-on-surface-variant font-medium">by Thousands</p>
+<div class="text-xs font-bold text-on-surface flex items-center gap-1.5">
+<span>Ramesh K. (Agri Mechanist)</span>
+<span class="material-symbols-outlined text-[15px] text-[#116B45]">verified</span>
+</div>
+<div class="text-[11px] text-on-surface-variant">Submersible Pumps • Borewell Motor Rewiring • Mandya Hub</div>
 </div>
 </div>
-<!-- Floating Badge: Businesses -->
-<div class="absolute bottom-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md rounded-xl py-2.5 px-3.5 shadow-lg border border-outline-variant/30 flex items-center gap-3">
-<div>
-<p class="text-xs font-bold text-on-surface leading-tight">5000+</p>
-<p class="text-[9px] text-on-surface-variant font-medium">Businesses<br/>Onboarded</p>
-</div>
-<svg class="w-10 h-6 stroke-primary-container fill-none" viewBox="0 0 40 24" aria-hidden="true">
-<path d="M2 18 L12 18 L18 10 L26 14 L38 4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-</svg>
+<div class="text-right sm:shrink-0">
+<span class="text-xs font-bold text-primary">Est. Arrival: 45 min</span>
 </div>
 </div>
+<!-- Action row -->
+<div class="flex flex-col sm:flex-row items-center gap-3">
+<a class="js-go-app w-full sm:w-auto flex-1 py-2.5 px-4 rounded-full bg-primary text-on-primary text-xs font-bold text-center hover:bg-primary-container hover:text-on-primary-container shadow-sm transition-all" data-path="services" href="https://app.taaskio.com">
+                    Book Inspection
+                  </a>
+<a class="js-go-app w-full sm:w-auto py-2.5 px-4 rounded-full bg-surface-container-highest text-on-surface text-xs font-semibold text-center hover:bg-surface-container transition-all" data-path="services" href="https://app.taaskio.com">
+                    View 4 Alternate Specialists
+                  </a>
 </div>
 </div>
-<!-- Floating Metrics Bar -->
-<div class="mt-14 w-full bg-surface-container-lowest rounded-2xl shadow-xl shadow-on-surface/5 border border-outline-variant/30 p-5 lg:py-6 lg:px-8">
-<div class="grid grid-cols-2 md:grid-cols-4 gap-6 divide-y sm:divide-y-0 sm:divide-x divide-outline-variant/30">
-<div class="flex items-center gap-4 pt-4 sm:pt-0 sm:px-4">
-<div class="w-12 h-12 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0 border border-primary-fixed/50">
-<span class="material-symbols-outlined text-[24px]">groups</span>
-</div>
-<div>
-<div class="text-xl font-extrabold text-on-surface tracking-tight">10,000+</div>
-<div class="text-xs font-bold text-on-surface">Verified Workers</div>
-<div class="text-[10px] text-on-surface-variant font-medium">Skilled. Trusted. Reliable.</div>
-</div>
-</div>
-<div class="flex items-center gap-4 pt-4 sm:pt-0 sm:px-4">
-<div class="w-12 h-12 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0 border border-primary-fixed/50">
-<span class="material-symbols-outlined text-[24px]">business_center</span>
-</div>
-<div>
-<div class="text-xl font-extrabold text-on-surface tracking-tight">5,000+</div>
-<div class="text-xs font-bold text-on-surface">Businesses</div>
-<div class="text-[10px] text-on-surface-variant font-medium">From Homes to Industries</div>
-</div>
-</div>
-<div class="flex items-center gap-4 pt-4 sm:pt-0 sm:px-4">
-<div class="w-12 h-12 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0 border border-primary-fixed/50">
-<span class="material-symbols-outlined text-[24px]">task_alt</span>
-</div>
-<div>
-<div class="text-xl font-extrabold text-on-surface tracking-tight">50,000+</div>
-<div class="text-xs font-bold text-on-surface">Jobs Completed</div>
-<div class="text-[10px] text-on-surface-variant font-medium">Across 100+ Categories</div>
-</div>
-</div>
-<div class="flex items-center gap-4 pt-4 sm:pt-0 sm:px-4">
-<div class="w-12 h-12 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0 border border-primary-fixed/50">
-<span class="material-symbols-outlined text-[24px]">star</span>
-</div>
-<div>
-<div class="text-xl font-extrabold text-on-surface tracking-tight">4.8/5</div>
-<div class="text-xs font-bold text-on-surface">User Rating</div>
-<div class="text-[10px] text-on-surface-variant font-medium">Based on Real Reviews</div>
 </div>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- 3. TRUST STRIP -->
-<section class="py-12 bg-surface-container-lowest border-y border-outline-variant/30">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="text-center max-w-2xl mx-auto mb-10">
-<h2 class="text-headline-lg font-headline-lg text-on-surface">
-            Everything you need to book with confidence.
-          </h2>
+<!-- 4. HOW Taaskio WORKS SECTION (4 Connected Steps) -->
+<section class="py-20 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+<span class="text-xs font-bold tracking-widest text-[#116B45] uppercase">Frictionless Process</span>
+<h2 class="text-3xl lg:text-4xl font-headline font-bold text-on-surface tracking-tight">
+          How Taaskio Works
+        </h2>
+<p class="text-sm lg:text-base text-on-surface-variant">
+          Four deliberate, transparent steps engineered to bridge intent with guaranteed execution.
+        </p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
-<!-- Card 1 -->
-<div class="p-5 rounded-2xl bg-surface-container-low/60 border border-outline-variant/40 hover:border-primary-container transition-all">
-<div class="w-10 h-10 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-3">
-<span class="material-symbols-outlined">badge</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface mb-1">Verified Professionals</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Government ID &amp; strict background checks on every worker.</p>
-</div>
-<!-- Card 2 -->
-<div class="p-5 rounded-2xl bg-surface-container-low/60 border border-outline-variant/40 hover:border-primary-container transition-all">
-<div class="w-10 h-10 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-3">
-<span class="material-symbols-outlined">receipt_long</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface mb-1">Clear Pricing</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">See exact rates before confirmation. Zero surprise hidden costs.</p>
-</div>
-<!-- Card 3 -->
-<div class="p-5 rounded-2xl bg-surface-container-low/60 border border-outline-variant/40 hover:border-primary-container transition-all">
-<div class="w-10 h-10 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-3">
-<span class="material-symbols-outlined">calendar_month</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface mb-1">Easy Booking</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Pick your preferred pro, exact date, slot &amp; live location.</p>
-</div>
-<!-- Card 4 -->
-<div class="p-5 rounded-2xl bg-surface-container-low/60 border border-outline-variant/40 hover:border-primary-container transition-all">
-<div class="w-10 h-10 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-3">
-<span class="material-symbols-outlined">near_me</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface mb-1">Live Tracking</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Real-time GPS status and map view as technician travels to you.</p>
-</div>
-<!-- Card 5 -->
-<div class="p-5 rounded-2xl bg-surface-container-low/60 border border-outline-variant/40 hover:border-primary-container transition-all">
-<div class="w-10 h-10 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-3">
-<span class="material-symbols-outlined">security</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface mb-1">Taaskio Assurance</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Job completion secure OTP and fast dispute resolution.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- 4. RURAL + URBAN DIFFERENTIATOR (Split Screen) -->
-<section class="py-20 bg-background" id="differentiator">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-<h2 class="text-headline-xl font-headline-xl text-on-surface">
-            One platform. Two worlds. Every kind of help.
-          </h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant">
-            Whether you need help on the farm or at home, Taaskio connects you with nearby verified professionals.
-          </p>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-<!-- Left Card: Rural Workforce -->
-<div class="bg-surface-container-lowest rounded-3xl border border-outline-variant/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
-<div class="relative h-64 overflow-hidden">
-<img class="w-full h-full object-cover" data-alt="An Indian farmer standing proudly in an emerald green sugarcane field in rural Karnataka, soft golden morning light, wearing a clean shirt and towel, agricultural landscape with tractor in background, high-key authentic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCRuc54HopHdulMbvYay5qrs_meyYP8mtE7qaaAPJzu4DOhoruvmGxhZJoiqxoyArQjZh7_uOcWQEieCA7wVdRgdalrB_ATDetyjoPwBnZbuusDszWFofN-oJhyeoAffh0TZoLIcVnu2_R7D7mKmxavBZfNrf6q8UVAF27TjoAkvTde5mucQ-qTDYevO_mchy4kqWRl7WiA2NEsgJOjhbyme6TDwMIEPVyL9lGPxJYLynBdgU8ucCF"/>
-<div class="absolute top-4 left-4 bg-primary-container text-on-primary px-3.5 py-1 rounded-full text-label-sm font-label-sm font-bold uppercase tracking-wider">
-                Rural Ecosystem
-              </div>
-</div>
-<div class="p-8 flex-1 flex flex-col justify-between space-y-6">
-<div>
-<h3 class="text-headline-md font-headline-md text-primary mb-3">Empowering Farms &amp; Villages</h3>
-<p class="text-body-md font-body-md text-on-surface-variant mb-6">
-                  Access specialized machinery, skilled agricultural hands, and technical farm repairs right when seasonal windows matter most.
-                </p>
-<ul class="space-y-3">
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-primary-fixed/60 flex items-center justify-center text-primary text-body-sm font-bold">✓</span>
-<span>Farm labor, harvesting &amp; post-harvest packing</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-primary-fixed/60 flex items-center justify-center text-primary text-body-sm font-bold">✓</span>
-<span>Agricultural machinery &amp; drone spraying</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-primary-fixed/60 flex items-center justify-center text-primary text-body-sm font-bold">✓</span>
-<span>Dairy &amp; livestock health assistant visits</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-primary-fixed/60 flex items-center justify-center text-primary text-body-sm font-bold">✓</span>
-<span>Borewell motor, pump &amp; drip irrigation servicing</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-primary-fixed/60 flex items-center justify-center text-primary text-body-sm font-bold">✓</span>
-<span>Soil sampling, fencing &amp; solar pump checks</span>
-</li>
-</ul>
-</div>
-<div>
-<a class="inline-flex items-center gap-2 text-primary-container hover:text-primary font-label-lg font-bold" href="#services">
-<span>Explore Rural Services</span>
-<span class="material-symbols-outlined text-body-lg">arrow_forward</span>
-</a>
-</div>
-</div>
-</div>
-<!-- Right Card: Urban Workforce -->
-<div class="bg-surface-container-lowest rounded-3xl border border-outline-variant/40 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
-<div class="relative h-64 overflow-hidden">
-<img class="w-full h-full object-cover" data-alt="A focused female and male urban service technician team in clean smart uniforms servicing a modular kitchen in a modern Bangalore home, clean natural light, organized tools, respectful demeanor, premium light aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqLW2lc5rzoy4gL05ADdIG_YHdOHES9MVCReO1S9WD00wE6Uq2eElljTW5OpLfvUr0xO5TFpk0aA9pKznaXL6D0Xia9S1ITcbqirXQMGT_Ws9_6YWQGR0l3TC-sEd1oXgxZkqjZsmTLHuWcWtNldfIbyHTJ6EWNdMDqW7jy6uycQHl2hPUY9kg4JhD2O20xWiKBH-7rxPUX0Mw8yR8bv0denfpp3d9IxGud8DCcLPJnqWtVtlfLpBu"/>
-<div class="absolute top-4 left-4 bg-secondary text-on-secondary px-3.5 py-1 rounded-full text-label-sm font-label-sm font-bold uppercase tracking-wider">
-                Urban Home &amp; Business
-              </div>
-</div>
-<div class="p-8 flex-1 flex flex-col justify-between space-y-6">
-<div>
-<h3 class="text-headline-md font-headline-md text-secondary mb-3">Elevating Metro &amp; City Life</h3>
-<p class="text-body-md font-body-md text-on-surface-variant mb-6">
-                  Punctual, certified tradespeople for modern residences, retail stores, and commercial workspaces with transparent quotes.
-                </p>
-<ul class="space-y-3">
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-secondary-fixed/70 flex items-center justify-center text-secondary text-body-sm font-bold">✓</span>
-<span>Electricians, rewiring &amp; heavy appliance hookups</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-secondary-fixed/70 flex items-center justify-center text-secondary text-body-sm font-bold">✓</span>
-<span>Plumbers, sanitary installation &amp; leak detection</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-secondary-fixed/70 flex items-center justify-center text-secondary text-body-sm font-bold">✓</span>
-<span>AC, washing machine &amp; refrigerator servicing</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-secondary-fixed/70 flex items-center justify-center text-secondary text-body-sm font-bold">✓</span>
-<span>Moving, packing assistance &amp; carpentry repairs</span>
-</li>
-<li class="flex items-center gap-3 text-body-md font-body-md text-on-surface">
-<span class="w-6 h-6 rounded-full bg-secondary-fixed/70 flex items-center justify-center text-secondary text-body-sm font-bold">✓</span>
-<span>Local retail shop handyman &amp; electrical checkups</span>
-</li>
-</ul>
-</div>
-<div>
-<a class="inline-flex items-center gap-2 text-secondary hover:text-on-secondary-fixed font-label-lg font-bold" href="#services">
-<span>Explore Urban Services</span>
-<span class="material-symbols-outlined text-body-lg">arrow_forward</span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 5. HOW IT WORKS (4-Step Horizontal Process) -->
-<section class="py-20 bg-surface-container-lowest border-y border-outline-variant/30" id="how-it-works">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="text-center max-w-2xl mx-auto mb-16">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">Simple 4-Step Process</span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface mt-2">
-            Getting help is easier than ever.
-          </h2>
-</div>
+<!-- Connector Stepper Grid -->
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
 <!-- Step 1 -->
-<div class="relative bg-surface-container-low/50 p-6 rounded-2xl border border-outline-variant/40 flex flex-col justify-between">
-<div class="space-y-4">
-<span class="text-display-hero-mobile font-display-hero text-outline-variant/60 font-black">01</span>
-<h3 class="text-headline-sm font-headline-sm text-on-surface">Choose your service</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-                Switch effortlessly between Rural &amp; Urban categories to pinpoint the exact trade or assistance needed.
-              </p>
-</div>
-<div class="mt-6 pt-4 border-t border-outline-variant/20 flex items-center gap-2 text-primary font-label-sm text-label-sm font-bold">
-<span class="material-symbols-outlined text-body-md">category</span>
-<span>Categorized Directory</span>
-</div>
-</div>
-<!-- Step 2 -->
-<div class="relative bg-surface-container-low/50 p-6 rounded-2xl border border-outline-variant/40 flex flex-col justify-between">
-<div class="space-y-4">
-<span class="text-display-hero-mobile font-display-hero text-outline-variant/60 font-black">02</span>
-<h3 class="text-headline-sm font-headline-sm text-on-surface">Pick a professional</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-                Compare verified profiles, verified checkmarks, real customer star ratings, live distance, and exact visit rates.
-              </p>
-</div>
-<div class="mt-6 pt-4 border-t border-outline-variant/20 flex items-center gap-2 text-primary font-label-sm text-label-sm font-bold">
-<span class="material-symbols-outlined text-body-md">manage_accounts</span>
-<span>Transparent Comparison</span>
-</div>
-</div>
-<!-- Step 3 -->
-<div class="relative bg-surface-container-low/50 p-6 rounded-2xl border border-outline-variant/40 flex flex-col justify-between">
-<div class="space-y-4">
-<span class="text-display-hero-mobile font-display-hero text-outline-variant/60 font-black">03</span>
-<h3 class="text-headline-sm font-headline-sm text-on-surface">Book a time</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-                Select your preferred calendar date, convenient time window, and attach notes or photos of the problem.
-              </p>
-</div>
-<div class="mt-6 pt-4 border-t border-outline-variant/20 flex items-center gap-2 text-primary font-label-sm text-label-sm font-bold">
-<span class="material-symbols-outlined text-body-md">schedule</span>
-<span>Instant Confirmation</span>
-</div>
-</div>
-<!-- Step 4 -->
-<div class="relative bg-surface-container-low/50 p-6 rounded-2xl border border-outline-variant/40 flex flex-col justify-between">
-<div class="space-y-4">
-<span class="text-display-hero-mobile font-display-hero text-outline-variant/60 font-black">04</span>
-<h3 class="text-headline-sm font-headline-sm text-on-surface">Track &amp; pay</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-                Watch technician travel in real time. Validate arrival with OTP, inspect completion, and pay cash directly.
-              </p>
-</div>
-<div class="mt-6 pt-4 border-t border-outline-variant/20 flex items-center gap-2 text-primary font-label-sm text-label-sm font-bold">
-<span class="material-symbols-outlined text-body-md">payments</span>
-<span>Pay Cash After Work</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 6. SERVICES SHOWCASE (Bento/Card Grid) -->
-<section class="py-20 bg-background" id="services">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
-<div>
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">Comprehensive Directory</span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface mt-2">From everyday needs to specialized help.</h2>
-<p class="text-body-md font-body-md text-on-surface-variant max-w-xl mt-1">Discover a growing range of services for homes, farms, businesses and everyday life.</p>
-</div>
-<a class="inline-flex items-center gap-1.5 text-primary-container font-label-lg font-bold mt-4 md:mt-0 hover:underline" href="#download">
-<span>Explore all 30+ services</span>
-<span class="material-symbols-outlined text-body-md">arrow_forward</span>
-</a>
-</div>
-<!-- Category Grid -->
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
-<!-- Category 1 (Highlight Card) -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border-2 border-primary-container/30 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between relative group">
-<span class="absolute top-3 right-3 bg-primary-fixed text-on-primary-fixed text-overline font-overline px-2 py-0.5 rounded-full font-bold">Popular</span>
-<div>
-<div class="w-12 h-12 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-4">
-<span class="material-symbols-outlined text-headline-sm">agriculture</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Agriculture &amp; Farm</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Harvesting, tilling, manual weeding &amp; crop management.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹350/day</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 2 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary mb-4">
-<span class="material-symbols-outlined text-headline-sm">bolt</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Home Repairs &amp; Electrical</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Wiring, MCB switches, fan installs &amp; socket fixes.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹199</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 3 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary mb-4">
-<span class="material-symbols-outlined text-headline-sm">plumbing</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Plumbing &amp; Sanitation</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Pipes, taps, overhead water tanks &amp; drainage cleaning.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹249</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 4 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary mb-4">
-<span class="material-symbols-outlined text-headline-sm">toys</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Drone Spraying &amp; Agri-Tech</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Pesticide &amp; nutrient spraying with verified drone pilots.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹450/acre</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 5 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary mb-4">
-<span class="material-symbols-outlined text-headline-sm">handyman</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Construction &amp; Masonry</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Plastering, tile replacement, cement &amp; wall repairs.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹499/visit</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 6 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary mb-4">
-<span class="material-symbols-outlined text-headline-sm">hvac</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Appliance Servicing</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">AC deep gas refill, washing machine &amp; microwave repairs.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹399</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 7 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary mb-4">
-<span class="material-symbols-outlined text-headline-sm">water_drop</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Borewell &amp; Irrigation</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Submersible motor recovery, piping &amp; sensor checks.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹599</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 8 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary mb-4">
-<span class="material-symbols-outlined text-headline-sm">format_paint</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Painting &amp; Renovation</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Single room touch-ups, waterproofing &amp; full home paint.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>Transparent Sq Ft</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 9 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary mb-4">
-<span class="material-symbols-outlined text-headline-sm">face</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Beauty &amp; Grooming</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">At-home salon, hair styling, bridal makeup &amp; grooming.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>From ₹299</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-<!-- Category 10 -->
-<div class="p-5 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 hover:border-primary-container transition-all shadow-sm hover:shadow-md flex flex-col justify-between group">
-<div>
-<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-error mb-4">
-<span class="material-symbols-outlined text-headline-sm">fmd_good</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Emergency Handyman</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Urgent lock repairs, quick breakdown assistance in 30 mins.</p>
-</div>
-<div class="mt-4 pt-3 border-t border-outline-variant/20 flex justify-between items-center text-label-sm font-label-sm text-primary font-bold">
-<span>Fastest ETA</span>
-<span class="material-symbols-outlined text-body-md group-hover:translate-x-1 transition-transform">chevron_right</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 7. PROFESSIONAL DISCOVERY -->
-<section class="py-20 bg-surface-container-lowest border-y border-outline-variant/30">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<!-- Left: Value Props List -->
-<div class="lg:col-span-6 space-y-6">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">Vetted Local Talent</span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface">
-              Find the right professional for the job.
-            </h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant">
-              Verified profiles. Clear information. Better decisions. No middleman ambiguities.
-            </p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-sm" style="font-variation-settings: 'FILL' 1;">verified_user</span>
-<div>
-<h4 class="text-label-md font-label-md text-on-surface font-bold">Govt ID Checked</h4>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Aadhaar verified credentials.</p>
-</div>
-</div>
-<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/30">
-<span class="material-symbols-outlined text-tertiary-fixed-dim text-headline-sm" style="font-variation-settings: 'FILL' 1;">star</span>
-<div>
-<h4 class="text-label-md font-label-md text-on-surface font-bold">Real Star Ratings</h4>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Authenticated customer reviews.</p>
-</div>
-</div>
-<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-sm">distance</span>
-<div>
-<h4 class="text-label-md font-label-md text-on-surface font-bold">Real-time ETA</h4>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Nearby distance in km.</p>
-</div>
-</div>
-<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-sm">payments</span>
-<div>
-<h4 class="text-label-md font-label-md text-on-surface font-bold">Starting Rates</h4>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Zero hidden surcharge fees.</p>
-</div>
-</div>
-</div>
-</div>
-<!-- Right: 2 Interactive Pro Cards -->
-<div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
-<!-- Card 1: Ramesh Kumar -->
-<div class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/40 shadow-sm hover:shadow-md transition-all">
-<div class="flex items-center gap-4 mb-4">
-<div class="relative">
-<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-primary-fixed">
-<img class="w-full h-full object-cover" data-alt="Close-up portrait of Ramesh Kumar, a 42-year-old skilled Indian agricultural technician in Mandya, warm confident smile, outdoor field background with soft bokeh, high-key natural lighting, authentic documentary portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-W0lO7I9ZhEcEPH8K05wa5AjBgQVBr5cRnuH08gvbDLeqX8FnJd1osTR8hDdSzWr9H__7dZPHcbU8bzHnBXs1Joc8omIj1yUT2SGSuv3e3iL5SZy69APctkYSKpCAjA6fP709lcI_xo5PTXkvKa2faqfnuSt3BDrRXxLz2_gqBEwaVPcDzbVAaXGO4amzt32vTyPJe12DkP5YlWHQq81Qp1KB226tcPoNT3UvhV9Dd9qVGgxbRf5N"/>
-</div>
-<span class="absolute -bottom-1 -right-1 bg-primary-container text-on-primary rounded-full p-0.5" title="Verified">
-<span class="material-symbols-outlined text-body-sm" style="font-variation-settings: 'FILL' 1;">check</span>
-</span>
-</div>
-<div>
-<div class="flex items-center gap-1.5">
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Ramesh Kumar</h3>
-</div>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Senior Agri &amp; Irrigation Tech</p>
-<p class="text-overline font-overline text-primary font-bold">📍 Mandya Rural • 2.4 km away</p>
-</div>
-</div>
-<div class="flex items-center justify-between py-2 border-y border-outline-variant/20 mb-4 text-label-sm font-label-sm">
-<div class="flex items-center gap-1 text-on-surface">
-<span class="text-tertiary-fixed-dim">★</span>
-<span class="font-bold">4.9</span>
-<span class="text-on-surface-variant">(142 jobs)</span>
-</div>
-<span class="text-primary font-bold">₹350 / visit</span>
-</div>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="text-overline font-overline px-2.5 py-1 bg-surface-container-low rounded-md text-on-surface-variant">Borewell Pump</span>
-<span class="text-overline font-overline px-2.5 py-1 bg-surface-container-low rounded-md text-on-surface-variant">Drip Lines</span>
-<span class="text-overline font-overline px-2.5 py-1 bg-primary-fixed/40 text-primary font-bold">Available Today</span>
-</div>
-<button class="w-full py-2.5 bg-primary-container text-on-primary rounded-xl font-label-md font-semibold hover:opacity-95 transition-opacity">
-                Book Professional
-              </button>
-</div>
-<!-- Card 2: Priya Sundaram -->
-<div class="bg-surface-container-lowest rounded-2xl p-5 border border-outline-variant/40 shadow-sm hover:shadow-md transition-all">
-<div class="flex items-center gap-4 mb-4">
-<div class="relative">
-<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-secondary-fixed">
-<img class="w-full h-full object-cover" data-alt="Close-up portrait of Priya Sundaram, a skilled 30-year-old female electrical technician in Bangalore wearing modern safety polo shirt, genuine friendly expression, bright indoor modern lighting, professional high resolution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRqTX8CS9CtNiyf0oEgOUnaARhexgCIK97YG2HC912GtgGXZnMOBgmt_bMjZmeKV8K1SB3BHrfvLx3m5SJVrxdN6o0aBx4WCTTQ2up-yZ6sghYEiD4u3WhfzeP94Upe5ZYa_LZiyxy7BimSuAu8bQJxUHO-BHMrAS1YZwNvyZONdHWQi18WAx8nOJ6o6wZ-aWmXTDJWiki7GRtEPA9qZcwsX-uz5rAewi5_6LFyBmVRLNHehtqdwjZ"/>
-</div>
-<span class="absolute -bottom-1 -right-1 bg-primary-container text-on-primary rounded-full p-0.5" title="Verified">
-<span class="material-symbols-outlined text-body-sm" style="font-variation-settings: 'FILL' 1;">check</span>
-</span>
-</div>
-<div>
-<div class="flex items-center gap-1.5">
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold">Priya Sundaram</h3>
-</div>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Certified Home Electrician</p>
-<p class="text-overline font-overline text-secondary font-bold">📍 Indiranagar • 1.1 km away</p>
-</div>
-</div>
-<div class="flex items-center justify-between py-2 border-y border-outline-variant/20 mb-4 text-label-sm font-label-sm">
-<div class="flex items-center gap-1 text-on-surface">
-<span class="text-tertiary-fixed-dim">★</span>
-<span class="font-bold">4.8</span>
-<span class="text-on-surface-variant">(98 jobs)</span>
-</div>
-<span class="text-secondary font-bold">₹299 / visit</span>
-</div>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="text-overline font-overline px-2.5 py-1 bg-surface-container-low rounded-md text-on-surface-variant">Fan Installation</span>
-<span class="text-overline font-overline px-2.5 py-1 bg-surface-container-low rounded-md text-on-surface-variant">MCB Fuse</span>
-<span class="text-overline font-overline px-2.5 py-1 bg-secondary-fixed text-on-secondary-fixed font-bold">In 45 mins</span>
-</div>
-<button class="w-full py-2.5 bg-secondary text-on-secondary rounded-xl font-label-md font-semibold hover:opacity-95 transition-opacity">
-                Book Professional
-              </button>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 9. LIVE JOB TRACKING (Dark Navy Modern Layout) -->
-<section class="py-20 bg-inverse-surface text-inverse-on-surface">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5 space-y-6">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-inverse-primary font-bold">Real-time Accountability</span>
-<h2 class="text-headline-xl font-headline-xl text-surface-container-lowest">
-              Stay connected from booking to completion.
-            </h2>
-<p class="text-body-lg font-body-lg text-surface-dim">
-              From confirmation to completion, Taaskio keeps you informed with live map routes, status stages, and tamper-proof verification OTPs.
-            </p>
-<div class="space-y-4 pt-2">
-<div class="flex items-center gap-3 text-body-md font-body-md">
-<span class="w-8 h-8 rounded-full bg-inverse-primary/20 text-inverse-primary flex items-center justify-center font-bold">1</span>
-<span>Live GPS location of your arriving professional</span>
-</div>
-<div class="flex items-center gap-3 text-body-md font-body-md">
-<span class="w-8 h-8 rounded-full bg-inverse-primary/20 text-inverse-primary flex items-center justify-center font-bold">2</span>
-<span>Secure 4-digit arrival OTP to guarantee authenticity</span>
-</div>
-<div class="flex items-center gap-3 text-body-md font-body-md">
-<span class="w-8 h-8 rounded-full bg-inverse-primary/20 text-inverse-primary flex items-center justify-center font-bold">3</span>
-<span>Before and after photographic evidence for your peace of mind</span>
-</div>
-</div>
-</div>
-<!-- Tracking UI Mockup Card -->
-<div class="lg:col-span-7 bg-surface-container-highest/10 backdrop-blur-md border border-outline-variant/30 rounded-3xl p-6 md:p-8 space-y-6">
-<!-- Tracking Top Header -->
-<div class="flex flex-wrap items-center justify-between gap-3 border-b border-outline-variant/20 pb-4">
-<div class="flex items-center gap-3">
-<div class="w-3 h-3 rounded-full bg-inverse-primary animate-ping"></div>
-<div>
-<h4 class="text-label-lg font-label-lg font-bold text-surface-container-lowest">Ramesh Kumar is en route</h4>
-<p class="text-body-sm font-body-sm text-surface-dim">Estimated Arrival: 18 mins • Live GPS Signal Active</p>
-</div>
-</div>
-<span class="px-3 py-1 rounded-full bg-inverse-primary/20 text-inverse-primary text-label-sm font-label-sm font-bold">
-                Task #TK-9402
-              </span>
-</div>
-<!-- Visual Map Route Graphic Box -->
-<div class="relative h-44 rounded-2xl overflow-hidden bg-on-background/40 border border-outline-variant/20 flex items-center justify-center">
-<div class="absolute inset-0 opacity-30 bg-[radial-gradient(#80da8a_1px,transparent_1px)] [background-size:16px_16px]"></div>
-<!-- Mock Map Path Graphic -->
-<div class="relative z-10 w-full px-12 flex items-center justify-between">
-<div class="flex flex-col items-center">
-<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-lg">
-<span class="material-symbols-outlined text-body-lg">two_wheeler</span>
-</div>
-<span class="text-overline font-overline text-surface-dim mt-1">Worker (2.1 km)</span>
-</div>
-<div class="flex-1 mx-4 h-1 bg-surface-container-highest/30 relative">
-<div class="h-1 bg-inverse-primary w-2/3"></div>
-<div class="absolute -top-2 left-2/3 w-5 h-5 rounded-full bg-inverse-primary border-2 border-inverse-surface"></div>
-</div>
-<div class="flex flex-col items-center">
-<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg">
-<span class="material-symbols-outlined text-body-lg">home</span>
-</div>
-<span class="text-overline font-overline text-surface-dim mt-1">Your Farm/Home</span>
-</div>
-</div>
-</div>
-<!-- OTP Box Highlight -->
-<div class="p-5 rounded-2xl bg-surface-container-highest/20 border border-inverse-primary/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-<div>
-<p class="text-label-sm font-label-sm text-inverse-primary font-bold">SERVICE ARRIVAL OTP</p>
-<p class="text-body-sm font-body-sm text-surface-dim">Share this code with technician upon arrival at your doorstep</p>
-</div>
-<div class="flex items-center gap-2">
-<span class="w-10 h-12 rounded-lg bg-surface-container-lowest text-on-surface font-headline-md font-bold flex items-center justify-center">8</span>
-<span class="w-10 h-12 rounded-lg bg-surface-container-lowest text-on-surface font-headline-md font-bold flex items-center justify-center">4</span>
-<span class="w-10 h-12 rounded-lg bg-surface-container-lowest text-on-surface font-headline-md font-bold flex items-center justify-center">1</span>
-<span class="w-10 h-12 rounded-lg bg-surface-container-lowest text-on-surface font-headline-md font-bold flex items-center justify-center">9</span>
-</div>
-</div>
-<!-- Extra approval CTA inside tracking -->
-<div class="flex flex-wrap items-center justify-between gap-3 text-body-sm font-body-sm pt-1">
-<span class="text-surface-dim">Need spare parts or additional materials?</span>
-<button class="px-4 py-1.5 rounded-full bg-surface-container-highest/40 text-surface-container-lowest hover:bg-surface-container-highest/60 text-label-sm font-label-sm font-semibold transition-colors">
-                + Request Materials Approval
-              </button>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 10. TAASKIO ASSURANCE -->
-<section class="py-20 bg-background" id="assurance">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-primary-fixed/50 text-primary text-label-sm font-label-sm font-bold">
-<span class="material-symbols-outlined text-body-sm">verified_user</span> Taaskio Shield Guarantee
+<div class="flex flex-col items-start p-6 rounded-xl bg-surface shadow-sm hover:shadow-md transition-all relative">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+            01
           </div>
-<h2 class="text-headline-xl font-headline-xl text-on-surface">
-            Taaskio Assurance
-          </h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant">
-            Built around trust, transparency, and personal accountability across India.
+<span class="text-xs font-bold tracking-wider uppercase text-primary mb-1">Step 1</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mb-2">Discover</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+            Search 16 dedicated service categories, use natural voice queries, or describe your unique requirement in your native tongue.
           </p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/40 shadow-sm hover:border-primary-container transition-colors">
-<div class="w-12 h-12 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-4">
-<span class="material-symbols-outlined text-headline-sm">how_to_reg</span>
+<!-- Step 2 -->
+<div class="flex flex-col items-start p-6 rounded-xl bg-surface shadow-sm hover:shadow-md transition-all relative">
+<div class="w-12 h-12 rounded-full bg-[#116B45] text-white flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+            02
+          </div>
+<span class="text-xs font-bold tracking-wider uppercase text-[#116B45] mb-1">Step 2</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mb-2">Choose</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+            Review relevant professional profiles, clear certifications, customer reviews, verified badges, and proximity indicators.
+          </p>
 </div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-2">Verified Professionals</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-              Every worker undergoes mandatory Aadhaar verification, trade skill vetting, and telephone screening before taking jobs.
+<!-- Step 3 -->
+<div class="flex flex-col items-start p-6 rounded-xl bg-surface shadow-sm hover:shadow-md transition-all relative">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+            03
+          </div>
+<span class="text-xs font-bold tracking-wider uppercase text-secondary mb-1">Step 3</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mb-2">Book</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+            Set your exact preferred time, specify local landmark details, and receive an itemized, clear upfront price estimate with zero surprises.
+          </p>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-start p-6 rounded-xl bg-surface shadow-sm hover:shadow-md transition-all relative">
+<div class="w-12 h-12 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center font-bold text-lg mb-4 shadow-sm">
+            04
+          </div>
+<span class="text-xs font-bold tracking-wider uppercase text-tertiary mb-1">Step 4</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mb-2">Complete</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+            Service fulfilled reliably with secure Arrival OTP verification, escrowed payment settlement, and authentic feedback recording.
+          </p>
+</div>
+</div>
+<div class="text-center mt-12">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container text-on-surface font-semibold text-xs hover:bg-primary hover:text-on-primary shadow-sm transition-all" data-path="how-it-works" href="how-it-works.html">
+<span>See How It Works in Detail</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 5. DUAL AUDIENCE PANELS (For Customers & For Professionals) -->
+<section class="py-20 bg-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Customer Card -->
+<div class="rounded-full bg-gradient-to-br from-surface-container-low to-surface-container-high p-8 sm:p-10 flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="space-y-4 relative z-10">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase">
+<span class="material-symbols-outlined text-[14px]">person</span>
+<span>For Individuals &amp; Households</span>
+</span>
+<h3 class="text-2xl sm:text-3xl font-headline font-bold text-on-surface">
+              Find the Right Professional.
+            </h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+              Discover services and manage your needs through one account. Enjoy standardized pricing, direct real-time communication, and reliable emergency coverage.
             </p>
+<ul class="space-y-2 text-xs font-medium text-on-surface pt-2">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">task_alt</span>
+<span>Single dashboard for city homes and regional family residences</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">task_alt</span>
+<span>Guaranteed security with 4-digit arrival OTP protocol</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">task_alt</span>
+<span>Verified ratings from genuine booked service orders</span>
+</li>
+</ul>
 </div>
-<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/40 shadow-sm hover:border-primary-container transition-colors">
-<div class="w-12 h-12 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-4">
-<span class="material-symbols-outlined text-headline-sm">price_check</span>
+<div class="pt-8 relative z-10">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary font-semibold text-xs shadow-md hover:bg-primary-container hover:text-on-primary-container transition-all" data-path="customers" href="customers.html">
+<span>For Customers</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
 </div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-2">Transparent Pricing</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-              Standardized rate cards across all urban and rural pincodes. You approve any extra hardware replacement cost before work starts.
+</div>
+<!-- Professional Card -->
+<div class="rounded-full bg-gradient-to-br from-surface-container-low to-surface-container-high p-8 sm:p-10 flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="space-y-4 relative z-10">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#116B45]/15 text-[#116B45] text-xs font-bold uppercase">
+<span class="material-symbols-outlined text-[14px]">engineering</span>
+<span>For Skilled Trades &amp; Experts</span>
+</span>
+<h3 class="text-2xl sm:text-3xl font-headline font-bold text-on-surface">
+              Turn Your Skills into Opportunities.
+            </h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+              Showcase your expertise and connect with potential customers. Expand your clientele, leverage smart booking dispatch, and retain full financial autonomy.
             </p>
+<ul class="space-y-2 text-xs font-medium text-on-surface pt-2">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#116B45] text-[18px]">task_alt</span>
+<span>Instant digital credentials and national credibility badge</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#116B45] text-[18px]">task_alt</span>
+<span>Direct direct-to-bank settlements with zero undisclosed commission deductions</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#116B45] text-[18px]">task_alt</span>
+<span>Flexible working perimeter based on your chosen radius</span>
+</li>
+</ul>
 </div>
-<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/40 shadow-sm hover:border-primary-container transition-colors">
-<div class="w-12 h-12 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-4">
-<span class="material-symbols-outlined text-headline-sm">check_circle</span>
+<div class="pt-8 relative z-10">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#116B45] text-white font-semibold text-xs shadow-md hover:bg-opacity-90 transition-all" data-path="professionals" href="professionals.html">
+<span>Join as a Professional</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
 </div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-2">Service Accountability</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-              Workers only receive settlement approval once you confirm the job completion code and sign off on satisfactory task delivery.
-            </p>
-</div>
-<div class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/40 shadow-sm hover:border-primary-container transition-colors">
-<div class="w-12 h-12 rounded-xl bg-primary-fixed/40 flex items-center justify-center text-primary mb-4">
-<span class="material-symbols-outlined text-headline-sm">support_agent</span>
-</div>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-2">7-Day Dedicated Support</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-              Dedicated dispute desk speaking Kannada, Hindi, Tamil, Telugu, and English to quickly address any concerns or revisits.
-            </p>
 </div>
 </div>
 </div>
 </section>
-<!-- 11. APP EXPERIENCE -->
+<!-- 6. FAMILY CARE SECTION (Multi-address remote care) -->
+<section class="py-20 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Visual Column -->
+<div class="lg:col-span-6 order-2 lg:order-1">
+<div class="relative rounded-full overflow-hidden shadow-xl aspect-[4/3] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Tender and heartwarming scene of an Indian adult daughter sitting with her aging mother in a brightly lit comfortable living room, checking a healthcare booking update together on a modern tablet with gentle smiles, soft natural morning sunlight, dignified family atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6wsrw9wlodPY-wI1aQ3d9rez8owKqfOdi1fCHEUBKXRDCouPM2OeVErlEPaKgBVuVe6PY2V9h4HZzXNINOnLDDmx6a8P_yXoysXOFI8e8L5pNvh5HmbVmaSa0gD1Xe368iEF5X5vEaB7R1nsSfn6ClA9ezrWfsbEAKrRDzBAGkhjBQt--_AP2hgmCpzqYCFC9dKhGbxBVs1arjCbF9NhffSCtFswbKt2IL0Tc2PI"/>
+<div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-surface/95 backdrop-blur-md shadow-md">
+<div class="flex items-center justify-between text-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#116B45]">home_health</span>
+<span class="font-bold text-on-surface">Bengaluru → Hassan Home Visit</span>
+</div>
+<span class="text-[#116B45] font-semibold">Active Booking</span>
+</div>
+<p class="text-[11px] text-on-surface-variant mt-1">Dr. S. Nair scheduled for routine blood pressure and diabetic evaluation at parental residence.</p>
+</div>
+</div>
+</div>
+<!-- Copy Column -->
+<div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+<span class="text-xs font-bold tracking-widest text-[#116B45] uppercase">Remote Family Protocol</span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-headline font-bold text-on-surface tracking-tight leading-tight">
+            Care for Your Loved Ones. <br/>
+<span class="text-[#116B45]">From Anywhere.</span>
+</h2>
+<p class="text-base text-on-surface-variant leading-relaxed">
+            Working in Mumbai, Delhi, or abroad while your parents live in their hometown? Taaskio enables multi-address booking, direct scheduling, progress tracking, and peace of mind for families across different cities or towns.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+<div class="p-4 rounded-xl bg-surface shadow-sm">
+<div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-lg">location_city</span>
+</div>
+<h4 class="text-sm font-bold text-on-surface">Multi-Address Hub</h4>
+<p class="text-xs text-on-surface-variant mt-1">Book services for your hometown address while keeping invoicing tied to your urban profile.</p>
+</div>
+<div class="p-4 rounded-xl bg-surface shadow-sm">
+<div class="w-8 h-8 rounded-full bg-[#116B45]/15 text-[#116B45] flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-lg">notifications_active</span>
+</div>
+<h4 class="text-sm font-bold text-on-surface">Real-Time Updates</h4>
+<p class="text-xs text-on-surface-variant mt-1">Receive live notifications when the technician arrives, when work starts, and when it is finished.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. TRUST & SAFETY SECTION (4 Verified Pillars) -->
+<section class="py-20 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+<span class="text-xs font-bold tracking-widest text-primary uppercase">Uncompromising Standards</span>
+<h2 class="text-3xl lg:text-4xl font-headline font-bold text-on-surface tracking-tight">
+          Trust &amp; Safety Protocol
+        </h2>
+<p class="text-sm lg:text-base text-on-surface-variant">
+          We combine human verification, secure technology, and transparent policies so you can book with confidence.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Pillar 1 -->
+<div class="p-6 rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-2xl">badge</span>
+</div>
+<h3 class="text-base font-headline font-bold text-on-surface mb-2">Professional Verification</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              We perform identity authentication and credential checks for service providers before awarding platform badges.
+            </p>
+</div>
+<div class="mt-4 pt-3 text-[11px] font-semibold text-primary">Identity • Qualifications Checked</div>
+</div>
+<!-- Pillar 2 -->
+<div class="p-6 rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-full bg-[#116B45]/15 text-[#116B45] flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-2xl">request_quote</span>
+</div>
+<h3 class="text-base font-headline font-bold text-on-surface mb-2">Transparent Price Estimates</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Clear upfront quotes based on scope of work. No sudden post-job fee escalations or hidden booking commissions.
+            </p>
+</div>
+<div class="mt-4 pt-3 text-[11px] font-semibold text-[#116B45]">Itemized Scope • Upfront Rates</div>
+</div>
+<!-- Pillar 3 -->
+<div class="p-6 rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-full bg-secondary/15 text-secondary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-2xl">pin_drop</span>
+</div>
+<h3 class="text-base font-headline font-bold text-on-surface mb-2">Booking Progress Updates</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Live status tracking from acceptance to arrival, paired with arrival OTP verification for in-person service validation.
+            </p>
+</div>
+<div class="mt-4 pt-3 text-[11px] font-semibold text-secondary">Arrival OTP • Milestone Alerts</div>
+</div>
+<!-- Pillar 4 -->
+<div class="p-6 rounded-xl bg-surface shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-full bg-error/10 text-error flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-2xl">support_agent</span>
+</div>
+<h3 class="text-base font-headline font-bold text-on-surface mb-2">Dedicated Customer Support</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Responsive regional help centers, dispute mediation, and rapid emergency escalation assistance whenever required.
+            </p>
+</div>
+<div class="mt-4 pt-3 text-[11px] font-semibold text-error">Regional Support • Emergency 112</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. RURAL-TO-URBAN CONNECTIVITY -->
+<section class="py-20 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="relative rounded-full overflow-hidden shadow-xl bg-inverse-surface text-inverse-on-surface">
+<div class="grid grid-cols-1 lg:grid-cols-12 items-stretch min-h-[440px]">
+<!-- Copy side -->
+<div class="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-center space-y-6 relative z-10">
+<span class="text-xs font-bold tracking-widest text-[#e7c365] uppercase">Democratizing Access Everywhere</span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-headline font-bold tracking-tight text-white leading-tight">
+              Every Community. <br/>Every Skill. <br/>Every Opportunity.
+            </h2>
+<p class="text-sm sm:text-base text-inverse-on-surface/80 leading-relaxed max-w-xl">
+              Technology shouldn't stop at city limits. Taaskio connects tier-1 tech capitals with tier-2, tier-3 hubs, and agricultural heartlands through landmark-based location tags, offline-resilient sync, and native voice interfaces.
+            </p>
+<div class="flex flex-wrap items-center gap-6 pt-2 text-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#e7c365]">explore</span>
+<span>Landmark-Aware Navigation</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#e7c365]">record_voice_over</span>
+<span>Voice First Accessibility</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#e7c365]">handshake</span>
+<span>Decentralized Micro-Hubs</span>
+</div>
+</div>
+</div>
+<!-- Panoramic visual side -->
+<div class="lg:col-span-5 relative min-h-[280px] lg:min-h-full">
+<img class="w-full h-full object-cover" data-alt="Expansive panoramic visual showing a seamless harmonious blend of modern Indian urban skyline with high-tech towers gracefully transitioning into vibrant verdant green terraced agricultural landscapes with solar irrigation arrays, golden hour lighting, cinematic panoramic drone view." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt6iZqA3Pf9XMq8MecdJs4cvT6kFtN8sgafgWXNJP64EtcG79qCJMgaLsdSS1Ls4tGFY21zw6Vl8w2_RSIP_WzytSUcHikuGRzjNvxto950bQBhaHvXo8efPrVlhrKHmi3tRWWbRNzdxfvzbavdWO6cF-XCmVkG-9KESEC_8cn_ozeVW-p_HtszA4IzAg34oyCVhB0Sbn9oBHSiU1-oWA0E5xK62z6bXWVDBCsmzw"/>
+<div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-inverse-surface via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- APP DOWNLOAD (original Taaskio content) -->
 <section class="py-20 md:py-24 bg-surface-container-low overflow-hidden relative" id="download">
 <div class="absolute inset-0 pointer-events-none opacity-50">
 <div class="absolute top-1/4 left-1/4 w-72 h-72 rounded-full bg-primary-fixed/30 blur-3xl"></div>
 <div class="absolute bottom-1/4 right-1/4 w-72 h-72 rounded-full bg-secondary-fixed/40 blur-3xl"></div>
 </div>
-<div class="max-w-container-max mx-auto px-6 md:px-12 text-center relative z-10">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 text-center relative z-10">
 <div class="max-w-2xl mx-auto mb-8 md:mb-12 space-y-3">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">Mobile First Reliability</span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface">
-            Everything you need, right in your pocket.
-          </h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant">
-            Book, track, and pay — available on iOS and Android across cities and rural taluks.
-          </p>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Mobile First Reliability</span>
+<h2 class="text-3xl lg:text-4xl font-headline font-bold text-on-surface">Everything you need, right in your pocket.</h2>
+<p class="text-base text-on-surface-variant">Book, track, and pay — available on iOS and Android across cities and rural taluks.</p>
 </div>
-
-<!-- Three phone mockups -->
 <div class="app-showcase" aria-label="Taaskio app screens">
-<!-- Left: Categories -->
 <div class="app-showcase__phone app-showcase__phone--left">
-<div class="phone-device phone-device--sm">
-<div class="phone-screen phone-screen--shot">
-<img alt="Taaskio Categories screen" class="phone-shot" src="1.png"/>
+<div class="phone-device phone-device--sm"><div class="phone-screen phone-screen--shot"><img alt="Taaskio Categories" class="phone-shot" src="1.png"/></div></div>
 </div>
-</div>
-</div>
-
-<!-- Center: Home & Property Services -->
 <div class="app-showcase__phone app-showcase__phone--center">
-<div class="phone-device phone-device--md" aria-label="Taaskio Home and Property Services">
-<div class="phone-screen phone-screen--shot">
-<img alt="Taaskio Home and Property Services screen" class="phone-shot" src="2.png"/>
+<div class="phone-device phone-device--md"><div class="phone-screen phone-screen--shot"><img alt="Taaskio Home services" class="phone-shot" src="2.png"/></div></div>
 </div>
-</div>
-</div>
-
-<!-- Right: Farm & Agricultural Services -->
 <div class="app-showcase__phone app-showcase__phone--right">
-<div class="phone-device phone-device--sm">
-<div class="phone-screen phone-screen--shot">
-<img alt="Taaskio Farm and Agricultural Services screen" class="phone-shot" src="3.png"/>
+<div class="phone-device phone-device--sm"><div class="phone-screen phone-screen--shot"><img alt="Taaskio Farm services" class="phone-shot" src="3.png"/></div></div>
 </div>
 </div>
-</div>
-</div>
-
-<!-- Store Buttons -->
 <div class="flex flex-wrap justify-center items-center gap-3 pt-4 md:pt-8">
-<a aria-label="Download on the App Store" class="inline-flex items-center gap-3 bg-on-secondary-fixed text-on-secondary px-5 py-3 rounded-2xl hover:opacity-90 shadow-md transition-opacity" href="#">
-<svg aria-hidden="true" class="w-7 h-7 shrink-0" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-</svg>
-<div class="text-left">
-<p class="text-[10px] uppercase tracking-wider text-surface-dim">Download on</p>
-<p class="text-sm font-bold leading-tight">App Store</p>
-</div>
-</a>
-<a aria-label="Get it on Google Play" class="inline-flex items-center gap-3 bg-on-secondary-fixed text-on-secondary px-5 py-3 rounded-2xl hover:opacity-90 shadow-md transition-opacity" href="#">
-<svg aria-hidden="true" class="w-7 h-7 shrink-0" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M3.6 2.2a1.3 1.3 0 0 0-.5 1v17.6c0 .4.2.8.5 1l.1.1 9.7-9.7v-.4L3.7 2.1l-.1.1z" fill="#EA4335"/>
-<path d="m13.4 12.2 2.4-2.4-9.8-5.7c-.2-.1-.4-.2-.6-.2l8 8.3z" fill="#FBBC04"/>
-<path d="M13.4 11.8 5.4 20c.2 0 .4-.1.6-.2l9.8-5.7-2.4-2.3z" fill="#34A853"/>
-<path d="m21.4 10.5-3.9-2.3-2.6 2.6 2.6 2.5 4-2.3c.8-.4.8-1.2-.1-1.5z" fill="#4285F4"/>
-</svg>
-<div class="text-left">
-<p class="text-[10px] uppercase tracking-wider text-surface-dim">Get it on</p>
-<p class="text-sm font-bold leading-tight">Google Play</p>
-</div>
-</a>
+<a aria-label="Download on the App Store" class="js-go-app inline-flex items-center gap-3 bg-inverse-surface text-inverse-on-surface px-5 py-3 rounded-2xl hover:opacity-90 shadow-md transition-opacity" href="https://app.taaskio.com"><svg aria-hidden="true" class="w-7 h-7 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="text-left"><p class="text-[10px] uppercase tracking-wider opacity-70">Download on</p><p class="text-sm font-bold leading-tight">App Store</p></div></a>
+<a aria-label="Get it on Google Play" class="js-go-app inline-flex items-center gap-3 bg-inverse-surface text-inverse-on-surface px-5 py-3 rounded-2xl hover:opacity-90 shadow-md transition-opacity" href="https://app.taaskio.com"><svg aria-hidden="true" class="w-7 h-7 shrink-0" viewBox="0 0 24 24"><path d="M3.6 2.2a1.3 1.3 0 0 0-.5 1v17.6c0 .4.2.8.5 1l.1.1 9.7-9.7v-.4L3.7 2.1l-.1.1z" fill="#EA4335"/><path d="m13.4 12.2 2.4-2.4-9.8-5.7c-.2-.1-.4-.2-.6-.2l8 8.3z" fill="#FBBC04"/><path d="M13.4 11.8 5.4 20c.2 0 .4-.1.6-.2l9.8-5.7-2.4-2.3z" fill="#34A853"/><path d="m21.4 10.5-3.9-2.3-2.6 2.6 2.6 2.5 4-2.3c.8-.4.8-1.2-.1-1.5z" fill="#4285F4"/></svg><div class="text-left"><p class="text-[10px] uppercase tracking-wider opacity-70">Get it on</p><p class="text-sm font-bold leading-tight">Google Play</p></div></a>
 </div>
 </div>
 </section>
-<!-- 12. CUSTOMER BENEFITS (Feature Grid) -->
-<section class="py-20 bg-surface-container-lowest border-y border-outline-variant/30">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">Human-Centered Utility</span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface">
-            Designed around real-world service needs.
+<!-- 9. FINAL CALL TO ACTION (Deep Emerald #116B45 Banner) -->
+<section class="py-20 bg-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="rounded-full bg-[#116B45] text-white p-8 sm:p-14 lg:p-20 text-center relative overflow-hidden shadow-2xl">
+<!-- Ambient radial glow -->
+<div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-white/10 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-black/15 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-3xl mx-auto space-y-6">
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-white text-xs font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm">rocket_launch</span>
+<span>Join the Movement</span>
+</span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-headline font-extrabold tracking-tight leading-tight">
+            The Future of Services Starts with Connection.
           </h2>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-<div class="p-6 rounded-2xl bg-surface-container-low/40 border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-md mb-3">pin_drop</span>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-1">Hyperlocal Proximity</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">We prioritize workers within 2 to 5 km so help arrives rapidly with zero fuel travel delays.</p>
-</div>
-<div class="p-6 rounded-2xl bg-surface-container-low/40 border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-md mb-3">translate</span>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-1">Multi-Language App</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Switch freely between Kannada, Hindi, Tamil, Telugu, and English with clean voice-guidance.</p>
-</div>
-<div class="p-6 rounded-2xl bg-surface-container-low/40 border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-md mb-3">calendar_clock</span>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-1">Instant &amp; Scheduled Slots</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Get emergency fixes within 45 minutes or book days ahead to match your weekend schedule.</p>
-</div>
-<div class="p-6 rounded-2xl bg-surface-container-low/40 border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-md mb-3">payments</span>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-1">Direct Cash or UPI</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Pay after your satisfaction. Hand physical cash or scan the worker's personalized UPI QR.</p>
-</div>
-<div class="p-6 rounded-2xl bg-surface-container-low/40 border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-md mb-3">receipt</span>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-1">Clear Digital Invoices</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Get instant GST-compliant PDF receipts on WhatsApp for both household warranty and farm expense books.</p>
-</div>
-<div class="p-6 rounded-2xl bg-surface-container-low/40 border border-outline-variant/30">
-<span class="material-symbols-outlined text-primary text-headline-md mb-3">reviews</span>
-<h3 class="text-label-lg font-label-lg text-on-surface font-bold mb-1">Verified Neighbor Reviews</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Read genuine feedback from families and farm owners residing on your very street or panchayat.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- 13. OUR PROFESSIONALS (Visual) -->
-<section class="py-20 bg-background overflow-hidden" id="our-professionals">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="text-center max-w-2xl mx-auto mb-10 md:mb-12 space-y-3">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">Taaskio Professionals</span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface tracking-tight">
-            One trusted team for every kind of work.
-          </h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant">
-            From farms and fields to city homes and businesses — verified professionals ready to help when you need them.
+<p class="text-sm sm:text-base text-white/90 leading-relaxed max-w-2xl mx-auto">
+            Whether you need reliable assistance for your home, farm, or enterprise — or you possess skilled trade mastery ready to reach new customers — Taaskio is built for you.
           </p>
-</div>
-</div>
-<div class="pros-visual relative w-full">
-<img alt="Taaskio professionals standing together — farm workers, technicians, and household service providers bridging rural and urban India" class="w-full h-auto max-h-[70vh] object-cover object-center block" src="taskio.jpeg"/>
-<div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-background/80 to-transparent pointer-events-none"></div>
-</div>
-</section>
-<!-- 14. FOR PROFESSIONALS (Recruitment Hero) -->
-<section class="py-20 bg-surface-container-lowest border-y border-outline-variant/30" id="professionals">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="bg-surface-container-lowest rounded-3xl border border-outline-variant/40 overflow-hidden shadow-md">
-<div class="grid grid-cols-1 lg:grid-cols-12">
-<!-- Left Photo -->
-<div class="lg:col-span-5 relative min-h-[340px]">
-<img class="w-full h-full object-cover" data-alt="An Indian skilled gig worker and technician smiling proudly while holding professional electrical tools in a clean organized workshop, wearing branded safety attire, bright daylight, uplifting dignity of labor, authentic South Asian portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb0qUBDNzKIdm-YLAZ7Y5m5MdAw7MG6_lHC83c_jc2MFi9ioJCfbnXkoE06nafmreZ183yYyJTRXYK_MJYxKIJ44LHpeOcTI5b4Jb8PGK6-MCuoszZ2daw54HTcjhvfbMBtT65O8E-A6GUt5vkRaGIepmZ3ob7MYG893Z4gXMSr1ARSq61mPhn1aqYGLEma6BBc2_OKDsOxfr3E4GVrBYUe2Sq7VXdJwFftWgkMrx4-Sl3v17MPSIK"/>
-<div class="absolute inset-0 bg-gradient-to-t from-on-primary-fixed/80 lg:bg-transparent flex items-end p-6 lg:hidden">
-<span class="text-surface-container-lowest font-headline-sm font-bold">Earn With Dignity &amp; Direct Pay</span>
-</div>
-</div>
-<!-- Right Content -->
-<div class="lg:col-span-7 p-8 md:p-12 flex flex-col justify-between space-y-6">
-<div class="space-y-4">
-<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed/50 text-primary text-label-sm font-label-sm font-bold">
-<span>💼 Join 8,500+ Verified Workers</span>
-</div>
-<h2 class="text-headline-xl font-headline-xl text-on-surface">
-                  Have a skill? Put it to work with Taaskio.
-                </h2>
-<p class="text-body-lg font-body-lg text-on-surface-variant">
-                  Connect with customers looking for trusted professionals and grow your daily service opportunities with prompt cash earnings.
-                </p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-primary">check_circle</span>
-<span class="text-body-sm font-body-sm text-on-surface">Zero upfront listing fee to get started</span>
-</div>
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-primary">check_circle</span>
-<span class="text-body-sm font-body-sm text-on-surface">Direct cash earnings right into your pocket</span>
-</div>
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-primary">check_circle</span>
-<span class="text-body-sm font-body-sm text-on-surface">Work in your own village or neighborhood</span>
-</div>
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-primary">check_circle</span>
-<span class="text-body-sm font-body-sm text-on-surface">Build a verified digital reputation</span>
-</div>
-</div>
-</div>
-<div class="flex flex-wrap items-center gap-4 pt-4 border-t border-outline-variant/30">
-<a class="js-open-pro-form px-8 py-3.5 bg-primary-container text-on-primary rounded-full font-label-lg font-bold shadow-md hover:opacity-95 transition-all" href="#professionals">
-                  Join as a Professional
-                </a>
-<a class="px-6 py-3.5 border border-outline text-on-surface hover:bg-surface-container rounded-full font-label-md font-semibold transition-colors" href="#faq">
-                  Learn Requirements
-                </a>
-</div>
+<div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+<a class="js-go-app inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-white text-[#116B45] font-bold text-sm shadow-lg hover:bg-surface-container-low transition-all" data-path="services" href="https://app.taaskio.com">
+<span>Explore Services</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-black/25 text-white font-bold text-sm hover:bg-black/40 transition-all" data-path="professionals" href="professionals.html">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+<span>Become a Professional</span>
+</a>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- 15. TESTIMONIALS -->
-<section class="py-20 bg-surface-container-low border-y border-outline-variant/30">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">Community Voices</span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface">
-            Built for people who need help they can trust.
-          </h2>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-<!-- Testimonial 1 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest border border-outline-variant/30 shadow-sm flex flex-col justify-between">
-<div class="space-y-3">
-<div class="flex text-tertiary-fixed-dim">
-<span>★★★★★</span>
-</div>
-<p class="text-body-md font-body-md text-on-surface-variant italic">
-                "Got drone spraying for my 4-acre paddy field within 3 hours. Transparent price and verified operator from our neighboring taluk."
-              </p>
-</div>
-<div class="mt-6 pt-4 border-t border-outline-variant/20 flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">RG</div>
-<div>
-<h4 class="text-label-sm font-label-sm text-on-surface font-bold">Rajesh Gowda</h4>
-<p class="text-overline font-overline text-on-surface-variant">Farmer, Mandya Rural</p>
-</div>
-</div>
-</div>
-<!-- Testimonial 2 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest border border-outline-variant/30 shadow-sm flex flex-col justify-between">
-<div class="space-y-3">
-<div class="flex text-tertiary-fixed-dim">
-<span>★★★★★</span>
-</div>
-<p class="text-body-md font-body-md text-on-surface-variant italic">
-                "Finding an electrician who arrives on time and gives a clear price before starting work was so refreshing. Used the OTP verification easily."
-              </p>
-</div>
-<div class="mt-6 pt-4 border-t border-outline-variant/20 flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-secondary">AS</div>
-<div>
-<h4 class="text-label-sm font-label-sm text-on-surface font-bold">Ananya Sharma</h4>
-<p class="text-overline font-overline text-on-surface-variant">Homeowner, Whitefield Bengaluru</p>
-</div>
-</div>
-</div>
-<!-- Testimonial 3 -->
-<div class="p-6 rounded-2xl bg-surface-container-lowest border border-outline-variant/30 shadow-sm flex flex-col justify-between">
-<div class="space-y-3">
-<div class="flex text-tertiary-fixed-dim">
-<span>★★★★★</span>
-</div>
-<p class="text-body-md font-body-md text-on-surface-variant italic">
-                "Booked shutter repair and commercial wiring for my provision store. Pay cash after service gave me 100% peace of mind."
-              </p>
-</div>
-<div class="mt-6 pt-4 border-t border-outline-variant/20 flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary">SP</div>
-<div>
-<h4 class="text-label-sm font-label-sm text-on-surface font-bold">Suresh Patil</h4>
-<p class="text-overline font-overline text-on-surface-variant">Shop Owner, Hubballi</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 16. MEET THE FOUNDER -->
-<section class="py-20 bg-background relative overflow-hidden" id="founder">
-<div class="absolute inset-0 pointer-events-none opacity-50">
-<div class="absolute top-0 left-0 w-1/2 h-full bg-gradient-to-r from-primary-fixed/15 to-transparent"></div>
-<div class="absolute bottom-0 right-0 w-1/2 h-2/3 bg-gradient-to-tl from-secondary-fixed/20 to-transparent"></div>
-</div>
-<div class="max-w-container-max mx-auto px-6 md:px-12 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-<!-- Founder Portrait -->
-<div class="lg:col-span-5">
-<div class="founder-portrait relative mx-auto lg:mx-0 max-w-md lg:max-w-none">
-<div class="aspect-[4/5] rounded-3xl overflow-hidden border border-outline-variant/40 shadow-md bg-surface-container">
-<img alt="Portrait of Kundarapu Kartheek, Founder of Taaskio" class="w-full h-full object-cover object-[center_20%]" src="founder.jpeg"/>
-</div>
-<div class="mt-5 space-y-1 text-center lg:text-left">
-<h3 class="text-headline-md font-headline-md text-on-surface">Kundarapu Kartheek</h3>
-<p class="text-label-md font-label-md text-primary font-bold">Founder, Taaskio</p>
-</div>
-</div>
-</div>
-<!-- Founder Story -->
-<div class="lg:col-span-7 space-y-8">
-<div class="space-y-3">
-<span class="inline-flex items-center gap-2 text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">
-<span class="material-symbols-outlined text-[18px]">person</span>
-              Meet the Founder
-            </span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface tracking-tight">
-              Building trusted work opportunities for every skill.
-            </h2>
-</div>
-<div class="space-y-4 text-body-md font-body-md text-on-surface-variant">
-<p>
-              Kundarapu Kartheek founded Taaskio with a vision to bridge the gap between skilled workers and meaningful employment opportunities. His mission is to empower rural and urban communities by building a trusted, technology-driven workforce platform that connects people with opportunities through transparency, innovation, and reliability.
-            </p>
-<p>
-              With an academic background in Agriculture for Sustainable Development from the University of Greenwich, UK, and experience in entrepreneurship and innovation across India and the United Kingdom, Kartheek is focused on solving real-world employment and workforce-access challenges through technology.
-            </p>
-<p>
-              Through Taaskio, his goal is to create an inclusive ecosystem where skilled individuals—from rural workers and technicians to construction, household and professional service providers—can access better opportunities while households and businesses can find reliable, verified talent through one trusted platform.
-            </p>
-</div>
-<!-- Vision -->
-<div class="pt-2 border-t border-outline-variant/30 space-y-3">
-<span class="text-label-sm font-label-sm uppercase tracking-widest text-secondary font-bold">Vision</span>
-<p class="text-body-lg font-body-lg text-on-surface">
-              To build the world's most trusted workforce ecosystem, creating opportunities, empowering communities, and transforming the future of work.
-            </p>
-</div>
-<!-- Quote -->
-<blockquote class="founder-quote relative pl-5 sm:pl-6 border-l-4 border-primary-container">
-<p class="text-headline-sm font-headline-sm text-on-surface italic leading-snug">
-              “Every skill deserves an opportunity. Every opportunity has the power to change a life.”
-            </p>
-<footer class="mt-3 text-label-md font-label-md text-on-surface-variant font-semibold not-italic">
-              — Kundarapu Kartheek, Founder of Taaskio
-            </footer>
-</blockquote>
-</div>
-</div>
-</div>
-</section>
-<!-- 17. FAQ -->
-<section class="faq-section py-20 md:py-24" id="faq">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-<!-- Intro -->
-<div class="lg:col-span-4 lg:sticky lg:top-28 space-y-4">
-<span class="inline-flex items-center gap-2 text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">
-<span class="material-symbols-outlined text-[18px]">help</span>
-              Got Questions?
-            </span>
-<h2 class="text-headline-xl font-headline-xl text-on-surface tracking-tight">
-              Frequently Asked Questions
-            </h2>
-<p class="text-body-md font-body-md text-on-surface-variant">
-              Clear answers about booking, verification, payments, and joining as a professional.
-            </p>
-<div class="hidden lg:flex flex-col gap-3 pt-2">
-<div class="flex items-center gap-3 text-sm text-on-surface">
-<span class="w-9 h-9 rounded-xl bg-primary-fixed/50 text-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[18px]">verified_user</span>
-</span>
-<span class="font-semibold">Aadhaar-verified pros</span>
-</div>
-<div class="flex items-center gap-3 text-sm text-on-surface">
-<span class="w-9 h-9 rounded-xl bg-primary-fixed/50 text-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[18px]">payments</span>
-</span>
-<span class="font-semibold">Pay cash after service</span>
-</div>
-<div class="flex items-center gap-3 text-sm text-on-surface">
-<span class="w-9 h-9 rounded-xl bg-primary-fixed/50 text-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[18px]">support_agent</span>
-</span>
-<span class="font-semibold">Local support in Kannada &amp; Hindi</span>
-</div>
-</div>
-</div>
-
-<!-- Accordion -->
-<div class="lg:col-span-8">
-<div class="bg-surface-container-lowest/80 backdrop-blur-sm rounded-3xl border border-outline-variant/40 px-5 sm:px-7 py-2 shadow-sm" id="faq-container">
-<div class="faq-item is-open">
-<button aria-expanded="true" class="faq-toggle" type="button">
-<span class="faq-toggle__index">01</span>
-<span class="faq-toggle__text">What is Taaskio?</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    Taaskio is a modern service marketplace bridging skilled Indian gig, rural, and manual workers with households, farms, and businesses. We ensure Aadhaar verification, honest transparent pricing, and cash-after-service convenience.
-                  </div>
-</div>
-</div>
-</div>
-
-<div class="faq-item">
-<button aria-expanded="false" class="faq-toggle" type="button">
-<span class="faq-toggle__index">02</span>
-<span class="faq-toggle__text">What services can I book?</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    You can book over 30+ services across rural agriculture (drone spraying, harvesting hands, borewell repairs) and urban home care (electrical, plumbing, appliances, packing, handyman, and salon).
-                  </div>
-</div>
-</div>
-</div>
-
-<div class="faq-item">
-<button aria-expanded="false" class="faq-toggle" type="button">
-<span class="faq-toggle__index">03</span>
-<span class="faq-toggle__text">Are professionals verified?</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    Yes — every worker completes government Aadhaar authentication, background checks, and trade skill verifications before they can accept bookings.
-                  </div>
-</div>
-</div>
-</div>
-
-<div class="faq-item">
-<button aria-expanded="false" class="faq-toggle" type="button">
-<span class="faq-toggle__index">04</span>
-<span class="faq-toggle__text">Can I choose my professional?</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    Yes. View nearby profiles, compare verified ratings and distance, then pick the person you feel most comfortable hiring.
-                  </div>
-</div>
-</div>
-</div>
-
-<div class="faq-item">
-<button aria-expanded="false" class="faq-toggle" type="button">
-<span class="faq-toggle__index">05</span>
-<span class="faq-toggle__text">How does service OTP work?</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    When a technician arrives, share the 4-digit OTP from your app. This confirms arrival and activates live insurance coverage during the job.
-                  </div>
-</div>
-</div>
-</div>
-
-<div class="faq-item">
-<button aria-expanded="false" class="faq-toggle" type="button">
-<span class="faq-toggle__index">06</span>
-<span class="faq-toggle__text">How do I pay? (Cash after service)</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    Pay after inspecting the finished work — hand cash or scan the technician’s UPI QR. No upfront deposit is required.
-                  </div>
-</div>
-</div>
-</div>
-
-<div class="faq-item">
-<button aria-expanded="false" class="faq-toggle" type="button">
-<span class="faq-toggle__index">07</span>
-<span class="faq-toggle__text">Can I cancel or reschedule?</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    Yes. Cancel or change your slot anytime before the professional departs for your location — with no cancellation penalty.
-                  </div>
-</div>
-</div>
-</div>
-
-<div class="faq-item">
-<button aria-expanded="false" class="faq-toggle" type="button">
-<span class="faq-toggle__index">08</span>
-<span class="faq-toggle__text">How can I become a Taaskio professional?</span>
-<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
-</button>
-<div class="faq-panel">
-<div class="faq-panel__inner">
-<div class="faq-panel__content">
-                    Submit the Join as Professional form or download the Partner App, upload Aadhaar and skill details, and our local verification agent will review your account within 24–48 hours.
-                  </div>
-</div>
-</div>
-</div>
-</div>
-
-<div class="faq-support">
-<div class="text-left">
-<p class="text-sm font-bold opacity-90">Still need help?</p>
-<p class="text-base font-extrabold">Talk to Taaskio support</p>
-</div>
-<div class="flex flex-wrap gap-2">
-<a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white text-primary text-sm font-bold hover:bg-primary-fixed transition-colors" href="mailto:support@taaskio.com">
-<span class="material-symbols-outlined text-[18px]">mail</span>
-                  Email us
-                </a>
-<button class="js-open-pro-form inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white/15 text-white border border-white/40 text-sm font-bold hover:bg-white/25 transition-colors" type="button">
-<span class="material-symbols-outlined text-[18px]">handshake</span>
-                  Join as Pro
-                </button>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 18. FINAL CTA BANNER -->
-<section class="py-20 bg-background">
-<div class="max-w-container-max mx-auto px-6 md:px-12">
-<div class="relative rounded-3xl overflow-hidden bg-primary-container text-on-primary p-8 md:p-16 text-center shadow-xl">
-<!-- Background radial glow -->
-<div class="absolute inset-0 pointer-events-none opacity-20 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-on-primary via-transparent to-transparent"></div>
-<div class="relative z-10 max-w-2xl mx-auto space-y-6">
-<span class="text-overline font-overline tracking-widest text-primary-fixed uppercase font-bold">CONNECT • EMPOWER • GROW</span>
-<h2 class="text-display-hero-mobile md:text-headline-xl font-headline-xl font-extrabold text-surface-container-lowest">
-              Your next service is just a few taps away.
-            </h2>
-<p class="text-body-lg font-body-lg text-primary-fixed max-w-xl mx-auto">
-              Find trusted nearby professionals for your home, farm, business, and everyday needs.
-            </p>
-<div class="flex flex-wrap justify-center items-center gap-4 pt-4">
-<a class="px-8 py-4 bg-surface-container-lowest text-primary rounded-full font-label-lg font-bold shadow-lg hover:bg-surface-container transition-all" href="#download">
-                Download Taaskio App
-              </a>
-<a class="js-open-pro-form px-8 py-4 border-2 border-surface-container-lowest text-surface-container-lowest rounded-full font-label-lg font-bold hover:bg-surface-container-lowest/10 transition-all" href="#professionals">
-                Join as a Professional
-              </a>
-</div>
-</div>
-</div>
-</div>
-</section>
 </main>
-<!-- 19. FOOTER (Shared Component Footer) -->
-<footer class="bg-surface-container text-primary full-width relative border-t border-outline-variant/40 flat no shadows">
-<div class="w-full max-w-container-max mx-auto px-6 md:px-12 py-16">
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
-<!-- Col 1: Brand & Motto -->
-<div class="space-y-4">
-<a class="inline-block" href="#">
-<img alt="Taaskio — Connect • Empower • Grow" class="h-16 w-auto object-contain" src="logo.png"/>
-</a>
-<p class="text-body-sm font-body-sm text-on-surface-variant">
-            Connecting verified skilled workers across rural and urban India with dignity, transparency, and safety.
-          </p>
-</div>
-<!-- Col 2: Explore -->
-<div class="space-y-3">
-<h4 class="text-label-md font-label-md font-bold text-on-surface">Explore</h4>
-<ul class="space-y-2 text-body-sm font-body-sm">
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#services">Verified Services</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#differentiator">Agri &amp; Rural Support</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#differentiator">Urban Home Care</a></li>
-<li><a class="js-open-pro-form text-on-surface-variant hover:text-primary transition-colors" href="#professionals">Work with Taaskio</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#how-it-works">How It Works</a></li>
-</ul>
-</div>
-<!-- Col 3: Company & Trust -->
-<div class="space-y-3">
-<h4 class="text-label-md font-label-md font-bold text-on-surface">Company &amp; Trust</h4>
-<ul class="space-y-2 text-body-sm font-body-sm">
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#founder">Meet the Founder</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#assurance">Taaskio Assurance Guarantee</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#tracking">Safety &amp; OTP Verification</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#faq">Frequently Asked Questions</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Support</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Careers at Taaskio</a></li>
-</ul>
-</div>
-<!-- Col 4: Legal & Policy -->
-<div class="space-y-3">
-<h4 class="text-label-md font-label-md font-bold text-on-surface">Legal &amp; Governance</h4>
-<ul class="space-y-2 text-body-sm font-body-sm">
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="privacy-policy.html">Privacy Policy</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Cancellation &amp; Refund</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Worker Code of Conduct</a></li>
-<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Aadhaar Security Protocol</a></li>
-</ul>
-</div>
-<!-- Col 5: Download & Languages -->
-<div class="space-y-3">
-<h4 class="text-label-md font-label-md font-bold text-on-surface">Languages &amp; Access</h4>
-<div class="flex flex-wrap gap-1.5 text-label-sm font-label-sm font-semibold">
-<span class="px-2.5 py-1 bg-surface-container-lowest rounded-md text-primary border border-outline-variant/40">English</span>
-<span class="px-2.5 py-1 bg-surface-container-lowest rounded-md text-on-surface-variant hover:text-primary cursor-pointer">ಕನ್ನಡ</span>
-<span class="px-2.5 py-1 bg-surface-container-lowest rounded-md text-on-surface-variant hover:text-primary cursor-pointer">हिन्दी</span>
-<span class="px-2.5 py-1 bg-surface-container-lowest rounded-md text-on-surface-variant hover:text-primary cursor-pointer">தமிழ்</span>
-<span class="px-2.5 py-1 bg-surface-container-lowest rounded-md text-on-surface-variant hover:text-primary cursor-pointer">తెలుగు</span>
-</div>
-<div class="pt-3 space-y-2">
-<a class="flex items-center gap-2 text-label-sm font-label-sm font-bold text-on-surface hover:text-primary" href="#download">
-<span class="material-symbols-outlined text-body-lg">download</span> Get Android &amp; iOS App
-            </a>
-</div>
-</div>
-</div>
-<!-- Bottom Bar -->
-<div class="mt-12 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-4 text-body-sm font-body-sm text-on-surface-variant">
-<p>© 2025 Taaskio Technologies India Private Limited. All rights reserved. CONNECT • EMPOWER • GROW</p>
-<p class="flex items-center gap-1.5 font-semibold text-primary">
-<span>🇮🇳</span> Made with pride for Bharat &amp; India
-        </p>
-</div>
-</div>
-</footer>
-
+<div id="site-footer"></div>
 <!-- Join as Professional Modal -->
 <div aria-hidden="true" class="pro-modal" id="pro-join-modal" role="dialog" aria-labelledby="pro-join-title" aria-modal="true">
 <div class="pro-modal__backdrop" data-pro-close></div>
@@ -1583,7 +905,8 @@
 </form>
 </div>
 </div>
-
-<!-- Site Scripts -->
+<script src="js/site-chrome.js"></script>
+<script src="js/taaskio-app.js"></script>
 <script src="js/main.js"></script>
-</body></html>
+</body>
+</html>

@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>TAASKIO — Technology-Enabled Service Marketplace</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#6750a4", "surface": "#fdf7ff", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "surface-container-low": "#f8f2fa", "error": "#ba1a1a", "primary": "#4f378a", "secondary-fixed-dim": "#cdc0e9", "on-tertiary-fixed-variant": "#594400", "inverse-on-surface": "#f5eff7", "inverse-primary": "#cfbcff", "on-error-container": "#93000a", "on-error": "#ffffff", "tertiary-fixed": "#ffdf93", "on-surface-variant": "#494551", "on-tertiary-fixed": "#241a00", "surface-container-high": "#ece6ee", "tertiary": "#765b00", "on-primary-container": "#e0d2ff", "on-secondary-fixed-variant": "#4b4263", "surface-container-highest": "#e6e0e9", "on-secondary-container": "#645a7d", "on-tertiary-container": "#503d00", "tertiary-container": "#c9a74d", "secondary": "#63597c", "inverse-surface": "#322f35", "tertiary-fixed-dim": "#e7c365", "outline": "#7a7582", "on-primary": "#ffffff", "background": "#fdf7ff", "surface-dim": "#ded8e0", "primary-fixed": "#e9ddff", "secondary-fixed": "#e9ddff", "secondary-container": "#e1d4fd", "on-tertiary": "#ffffff", "surface-variant": "#e6e0e9", "on-primary-fixed-variant": "#4f378a", "error-container": "#ffdad6", "primary-container": "#6750a4", "surface-bright": "#fdf7ff", "surface-container": "#f2ecf4", "outline-variant": "#cbc4d2", "on-background": "#1d1b20", "on-primary-fixed": "#22005d", "primary-fixed-dim": "#cfbcff", "on-surface": "#1d1b20", "on-secondary-fixed": "#1f1635" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": {}, "fontFamily": { "headline": [ "Public Sans" ], "display": [ "Public Sans" ], "body": [ "Public Sans" ], "label": [ "Public Sans" ] }, "fontSize": {} } } }</script></head><body class="bg-surface font-body text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-3 shrink-0"><img alt="TAASKIO Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight text-on-surface uppercase">TAASKIO</span></div><nav class="hidden xl:flex items-center gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors" data-path="home" href="#">Home</a><div class="relative group"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors" data-path="services" href="#">Services<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></a><div class="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[760px] bg-surface-container-lowest rounded-xl shadow-2xl p-6 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"><div class="flex items-center justify-between pb-3 mb-4 bg-surface-container-low px-4 py-2 rounded-lg"><span class="text-xs font-semibold text-primary uppercase tracking-wider">16 Core Service Verticals</span><span class="text-xs text-on-surface-variant">Verified Experts Across India</span></div><div class="grid grid-cols-4 gap-3 text-xs"><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Home &amp; Property</div><div class="text-[11px] text-on-surface-variant mt-0.5">Plumbing, electrical, deep repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Real Estate</div><div class="text-[11px] text-on-surface-variant mt-0.5">Legal audit, registration, agent</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Construction</div><div class="text-[11px] text-on-surface-variant mt-0.5">Contractors, masonry, designs</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">PG &amp; Rent</div><div class="text-[11px] text-on-surface-variant mt-0.5">Verified stays, shared spaces</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Lifestyle</div><div class="text-[11px] text-on-surface-variant mt-0.5">Personal stylist, concierge, fitness</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Business Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">Accounting, audits, corporate tax</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Farm &amp; Agriculture</div><div class="text-[11px] text-on-surface-variant mt-0.5">Agronomists, soil care, machinery</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Healthcare</div><div class="text-[11px] text-on-surface-variant mt-0.5">Home nurses, eldercare, physio</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Transport &amp; Logistics</div><div class="text-[11px] text-on-surface-variant mt-0.5">Movers, freight, intra-city transit</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">IT &amp; Digital</div><div class="text-[11px] text-on-surface-variant mt-0.5">Hardware setup, cloud, cyber fix</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Education &amp; Training</div><div class="text-[11px] text-on-surface-variant mt-0.5">Tutors, skill training, mentoring</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Events &amp; Entertainment</div><div class="text-[11px] text-on-surface-variant mt-0.5">Planners, sound engineers, hosts</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Emergency Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">24/7 lockout, crisis response</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Beauty &amp; Wellness</div><div class="text-[11px] text-on-surface-variant mt-0.5">Salon at home, spa, skincare</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Automobile</div><div class="text-[11px] text-on-surface-variant mt-0.5">Roadside mechanics, EV repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Food &amp; Beverages</div><div class="text-[11px] text-on-surface-variant mt-0.5">Chefs on demand, caterers</div></a></div></div></div><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="smart-assist" href="#">Smart Assist</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="trust-safety" href="#">Trust &amp; Safety</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="family-care" href="#">Family Care</a><a aria-current="page" class="px-3 py-2 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="locations" href="#">Cities</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="about" href="#">About Us</a></nav><div class="flex items-center gap-3 shrink-0"><div class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span>Bengaluru, Karnataka</span><span class="material-symbols-outlined text-[14px]">arrow_drop_down</span></div><a class="px-3.5 py-2 text-xs font-semibold text-primary hover:text-on-surface transition-colors" href="#">Login</a><a class="px-4 py-2 rounded-lg bg-primary text-on-primary text-xs font-bold shadow-[0_1px_8px_rgba(0,0,0,0.04)] hover:bg-primary-container hover:text-on-primary-container transition-all" data-path="professionals" href="#">Join as a Professional</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- PANORAMIC HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-surface -mt-20 pt-28 pb-20 lg:pt-36 lg:pb-28">
+<div class="absolute inset-0 pointer-events-none opacity-40 bg-[radial-gradient(ellipse_at_top_right,rgba(103,80,164,0.15),transparent_70%)]"></div>
+<div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<div class="lg:col-span-7 flex flex-col space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-widest uppercase self-start shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            Hyperlocal Infrastructure • Pan-India Vision
+          </div>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.08]">
+            From Villages to Cities. <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary-container to-secondary">
+              Opportunities Everywhere.
+            </span>
+</h1>
+<p class="text-base sm:text-lg text-on-surface-variant font-normal leading-relaxed max-w-2xl">
+            TAASKIO aims to make professional services easier to discover across India’s diverse communities — connecting rural talent, tier-2 towns, and metropolitan ecosystems into one unified, transparent service grid.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="px-6 py-3.5 rounded-lg bg-primary text-on-primary font-semibold text-sm shadow-md hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center gap-2" href="#interactive-map">
+<span class="material-symbols-outlined text-[18px]">travel_explore</span>
+              Explore Locations
+            </a>
+<a class="px-6 py-3.5 rounded-lg bg-surface-container-high text-on-surface font-semibold text-sm shadow-sm hover:bg-surface-container-highest transition-all flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">engineering</span>
+              Join as a Professional
+            </a>
+</div>
+<!-- Micro Metros & Agrarian Indicators -->
+<div class="grid grid-cols-3 gap-4 pt-6 max-w-xl">
+<div class="p-3 rounded-lg bg-surface-container-low shadow-sm">
+<div class="text-xl sm:text-2xl font-extrabold font-headline text-primary">3 Pilot</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-wider font-semibold">Priority Hubs</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low shadow-sm">
+<div class="text-xl sm:text-2xl font-extrabold font-headline text-secondary">10+</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-wider font-semibold">Regional Dialects</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-low shadow-sm">
+<div class="text-xl sm:text-2xl font-extrabold font-headline text-tertiary">&lt;180 KB</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-wider font-semibold">Ultra-Lite Web</div>
+</div>
+</div>
+</div>
+<!-- Panoramic Visual Composition -->
+<div class="lg:col-span-5 relative">
+<div class="relative w-full rounded-2xl overflow-hidden shadow-2xl bg-surface-container-high aspect-[4/5] sm:aspect-[1/1] lg:aspect-[4/5]">
+<img class="w-full h-full object-cover" data-alt="A split cinematic panoramic composition contrasting high-tech Bengaluru glass architecture corridors with lush agricultural fields of Rayalaseema. Golden hour sunlight casting soft rays over solar panels, irrigation pumps, and modern urban fiber cables, reflecting purple-violet tones and lush agrarian vitality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKRyZY6uoyJxaliXsLaN4651sLXGq1Gmf2PHP3EFFdWR4pIbT3vwWT-TtAeYzg-ZDWGN7uRf0Od8LLtx1VaGk5-XebLLy-8cV9VAwGgQuSzyHP9BJOl0LWG97DAOOTMez5XcXGpzCp66mBSZcLSOYiH_Le3SUiWnGmPaCB4ceD5Sw4MzWNdW8qL9Lxu_HgSv5Az4_aNkKAJj2QUUXWKY96iCLjFUTy0ccfgS-k7mQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/30 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md shadow-lg">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">swap_calls</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="text-xs font-bold uppercase tracking-wider text-primary">Decentralized Fluidity</div>
+<div class="text-xs text-on-surface font-medium truncate">Madanapalle Farmlands ↔ Whitefield Tech Parks</div>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-tertiary-fixed text-on-tertiary-fixed">LIVE SYNC</span>
+</div>
+</div>
+</div>
+<!-- Decorative Floating Card -->
+<div class="hidden sm:flex absolute -bottom-6 -left-8 p-4 rounded-xl bg-surface-container-lowest shadow-xl items-center gap-3 max-w-xs">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface">Panchayat &amp; Ward Verified</p>
+<p class="text-[11px] text-on-surface-variant">Background checked with local ward councils</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE INDIA TARGET MARKETS MAP & SHOWCASE -->
+<section class="w-full py-20 bg-surface-container-low relative" id="interactive-map">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Initial Deployment Matrix</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface mt-1">
+            Target Launch Corridors
+          </h2>
+<p class="text-sm text-on-surface-variant mt-2 max-w-xl">
+            Initial Phase Deployment focuses on high-density metropolitan ecosystems and strategic agrarian hubs to test interconnected rural-urban labor resilience.
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface text-xs font-semibold flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Phase 1 Pilot Active
+          </span>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface-variant text-xs font-semibold flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span> Phase 2 Expansion Pipeline
+          </span>
+</div>
+</div>
+<!-- Map & Corridors Split View -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left: Cartographic Schematic View -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-6 rounded-2xl shadow-md">
+<div class="flex items-center justify-between pb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">pin_drop</span>
+<span class="text-xs font-bold uppercase tracking-wider text-on-surface">Southern Peninsular Triangle Grid</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">GIS Node: IND-CORR-01</span>
+</div>
+<!-- Stylized SVG Corridor Schematic -->
+<div class="relative w-full h-[380px] bg-surface-container rounded-xl overflow-hidden flex items-center justify-center p-4">
+<!-- Subtle Grid Pattern -->
+<svg class="absolute inset-0 w-full h-full opacity-30" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="30" id="grid-pattern" patternunits="userSpaceOnUse" width="30">
+<path class="text-outline-variant" d="M 30 0 L 0 0 0 30" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid-pattern)" height="100%" width="100%"></rect>
+</svg>
+<!-- Vector Map Schematic connecting Hyderabad, Bengaluru, Madanapalle -->
+<svg class="relative z-10 w-full h-full max-w-md mx-auto" fill="none" viewbox="0 0 400 340" xmlns="http://www.w3.org/2000/svg">
+<!-- Corridor Paths -->
+<path class="text-secondary/40" d="M210 60 L140 250" stroke="currentColor" stroke-dasharray="6 6" stroke-width="3"></path>
+<path class="text-primary/60" d="M210 60 L240 220" stroke="currentColor" stroke-width="3"></path>
+<path class="text-tertiary/70" d="M140 250 L240 220" stroke="currentColor" stroke-width="3"></path>
+<!-- Flow Indicator Animation Rings -->
+<circle class="text-primary/10 animate-ping" cx="210" cy="60" fill="currentColor" r="16"></circle>
+<circle class="text-primary/15 animate-pulse" cx="140" cy="250" fill="currentColor" r="20"></circle>
+<circle class="text-tertiary/20 animate-pulse" cx="240" cy="220" fill="currentColor" r="14"></circle>
+<!-- Hyderabad Node -->
+<g class="cursor-pointer group" onclick="highlightCorridor('hyd')">
+<circle class="text-primary" cx="210" cy="60" fill="currentColor" r="10"></circle>
+<circle cx="210" cy="60" fill="#ffffff" r="4"></circle>
+<text class="text-on-surface font-headline font-bold text-[13px]" fill="currentColor" x="226" y="56">Hyderabad</text>
+<text class="text-on-surface-variant text-[10px]" fill="currentColor" x="226" y="70">Telangana • Pharma &amp; Logistics Hub</text>
+</g>
+<!-- Bengaluru Node -->
+<g class="cursor-pointer group" onclick="highlightCorridor('blr')">
+<circle class="text-primary" cx="140" cy="250" fill="currentColor" r="12"></circle>
+<circle cx="140" cy="250" fill="#ffffff" r="5"></circle>
+<text class="text-on-surface font-headline font-bold text-[13px] text-right" fill="currentColor" x="40" y="248">Bengaluru</text>
+<text class="text-on-surface-variant text-[10px] text-right" fill="currentColor" x="40" y="262">Karnataka • Tech Corridors</text>
+</g>
+<!-- Madanapalle Node -->
+<g class="cursor-pointer group" onclick="highlightCorridor('mpm')">
+<circle class="text-tertiary" cx="240" cy="220" fill="currentColor" r="10"></circle>
+<circle cx="240" cy="220" fill="#ffffff" r="4"></circle>
+<text class="text-on-surface font-headline font-bold text-[13px]" fill="currentColor" x="256" y="218">Madanapalle</text>
+<text class="text-on-surface-variant text-[10px]" fill="currentColor" x="256" y="232">Andhra Pradesh • Agrarian Engine</text>
+</g>
+<!-- Real-time Trade Distance Legend -->
+<rect class="text-surface-container-lowest shadow" fill="currentColor" height="42" rx="6" width="130" x="20" y="15"></rect>
+<text class="text-primary font-bold text-[10px] tracking-wider uppercase" fill="currentColor" x="28" y="32">Distance Radius</text>
+<text class="text-on-surface font-semibold text-[11px]" fill="currentColor" x="28" y="46">BLR ↔ MPM: ~125 KM</text>
+</svg>
+</div>
+<div class="mt-4 pt-3 flex flex-wrap items-center justify-between text-xs text-on-surface-variant">
+<span>Dynamic Tri-Node Radius: 550km Coverage</span>
+<span class="font-semibold text-primary">Inter-City Rapid Technician Relocation Ready</span>
+</div>
+</div>
+<!-- Right: Corridors Detail Accordion / Quick Select -->
+<div class="lg:col-span-5 space-y-4">
+<!-- Corridor 1: Madanapalle -->
+<div class="p-5 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all cursor-pointer" id="corridor-mpm">
+<div class="flex items-start justify-between">
+<div>
+<span class="inline-block px-2.5 py-0.5 rounded text-[10px] font-bold bg-tertiary-fixed text-on-tertiary-fixed mb-1">
+                  AGRARIAN &amp; TIER-3 INNOVATION
+                </span>
+<h3 class="text-lg font-headline font-extrabold text-on-surface">1. Madanapalle, Andhra Pradesh</h3>
+<p class="text-xs text-on-surface-variant mt-1">Chittoor District Hinterland Corridor</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">agriculture</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-3 leading-relaxed">
+              Tomato capital &amp; horticulture hub. Serving deep agrarian mechanization, drip &amp; borewell mechanics, solar pump specialists, and decentralized eldercare for overseas children.
+            </p>
+<div class="mt-3 flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Borewell Diagnostics</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Solar Inverter Care</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Mandis Electricians</span>
+</div>
+</div>
+<!-- Corridor 2: Bengaluru -->
+<div class="p-5 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all cursor-pointer" id="corridor-blr">
+<div class="flex items-start justify-between">
+<div>
+<span class="inline-block px-2.5 py-0.5 rounded text-[10px] font-bold bg-secondary-fixed text-on-secondary-fixed mb-1">
+                  METROPOLITAN TECH CAPITAL
+                </span>
+<h3 class="text-lg font-headline font-extrabold text-on-surface">2. Bengaluru, Karnataka</h3>
+<p class="text-xs text-on-surface-variant mt-1">Whitefield, Electronic City, Koramangala, Yelahanka</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">apartment</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-3 leading-relaxed">
+              India’s silicon backbone. High-velocity urban requirements: smart home setup, automated IoT diagnostics, boutique grooming, high-rise condominium emergency plumbing.
+            </p>
+<div class="mt-3 flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Smart Mesh WiFi</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Gated Society HVAC</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">EV Charger Installs</span>
+</div>
+</div>
+<!-- Corridor 3: Hyderabad -->
+<div class="p-5 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all cursor-pointer" id="corridor-hyd">
+<div class="flex items-start justify-between">
+<div>
+<span class="inline-block px-2.5 py-0.5 rounded text-[10px] font-bold bg-primary-fixed text-on-primary-fixed mb-1">
+                  PHARMA, REALTY &amp; TRANSIT
+                </span>
+<h3 class="text-lg font-headline font-extrabold text-on-surface">3. Hyderabad, Telangana</h3>
+<p class="text-xs text-on-surface-variant mt-1">HITEC City, Gachibowli, Secunderabad, Shamshabad</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">hub</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-3 leading-relaxed">
+              Genome Valley &amp; mega commercial clusters. Industrial warehouse logistics, certified geriatric home nurses, commercial HVAC audits, and digital property rental verification.
+            </p>
+<div class="mt-3 flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Post-Op Home Care</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Cold Storage Technicians</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface text-[10px] font-medium">Commercial Fitouts</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- THREE IN-DEPTH CITY & COMMUNITY CARDS (CINEMATIC VISUALS) -->
+<section class="w-full py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="max-w-3xl mb-16">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Micro-Ecosystem Blueprints</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface mt-1">
+          Tailored for Local Realities.
+        </h2>
+<p class="text-base text-on-surface-variant mt-3">
+          A one-size-fits-all model fails in India. We design service categories specifically mapped to the socio-economic pulse of each territory.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- CARD 1: MADANAPALLE -->
+<div class="rounded-3xl bg-surface-container-lowest overflow-hidden shadow-lg flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 w-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An authentic agrarian scene in Madanapalle Andhra Pradesh. A local technician in a khaki shirt servicing a solar agricultural water pump alongside a farmer in a lush tomato plantation during soft morning sunlight with granite hills in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP3oMbqdg-iNEGAMN0Rxy2izy33GWp4B2FB9lWSo_6pfXunbYoymE7MBXpHz7qQnxu3PFm2FJ-cOK7fYcJNF8b3ri7o4AmFZeJAY4q5IUigGt8e-LDt5leO9gD51JKo4lZ9Yd5s6ZL9ZDMX0wSQGLYvcoSXyDGkqq-ikT_IoZXmPJPcijJyXP8Q-CYfVbxeVBsjZePrsXlJSsAVWZns-1Sodjqdj9YfeIlVHkjMlc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase bg-surface-container-lowest/90 backdrop-blur-md text-on-surface shadow-sm">
+                Hub 01 • Semi-Urban
+              </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4">
+<h3 class="text-2xl font-headline font-extrabold text-inverse-on-surface">Madanapalle</h3>
+<p class="text-xs text-inverse-primary font-medium">Rayalaseema Belt • Andhra Pradesh</p>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                Empowering the vital backbone of agrarian trade. In Madanapalle, TAASKIO delivers precision support for farming equipment, water table machinery, and multi-generational family compounds.
+              </p>
+<div class="space-y-2.5">
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">water_pump</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Tube-Well &amp; Submersible Repairs:</span>
+<span class="text-on-surface-variant"> 2-hour field response</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">solar_power</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Agri-Solar Grid Upkeep:</span>
+<span class="text-on-surface-variant"> Inverter &amp; cell recalibration</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">elderly</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Ancestral Home Oversight:</span>
+<span class="text-on-surface-variant"> Periodic audits &amp; elder companionship</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-[11px] font-bold text-tertiary">380+ Verified Rural Artisans</span>
+<a class="text-xs font-bold text-primary inline-flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                View Madanapalle Roster <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- CARD 2: BENGALURU -->
+<div class="rounded-3xl bg-surface-container-lowest overflow-hidden shadow-lg flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 w-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern metropolitan interior in Bengaluru. A certified young technician setting up smart home IoT hubs and ambient lighting inside a contemporary minimalist high-rise apartment with lush tree canopy and skyline visible through large balcony glass windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6E8nr2jBdrTGm1isRZREL-IUEfkom-3poqX1bZTPWY1jHwj5ioL2jMv4I6LMwb7c0Ys0aiklANTiKcRxESoqoFuKbwXqgzhFn6Xb_hNgNsu00Fyz0F87hZb9jBH8Cx0LW84unu-VmWy9D4uT-tZj5Wv8rZPSwYocwvft5Jyqz9FcA1c5pFcVLtHPt3nkVu7uLnJ0WmB6qMigBt1HsUQyspOOjeTAcr-F9NFUbNEM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase bg-surface-container-lowest/90 backdrop-blur-md text-on-surface shadow-sm">
+                Hub 02 • Megacity
+              </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4">
+<h3 class="text-2xl font-headline font-extrabold text-inverse-on-surface">Bengaluru</h3>
+<p class="text-xs text-inverse-primary font-medium">Silicon Plateau • Karnataka</p>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                Hyper-paced urban living demands zero friction. From tech corridors to gated communities, TAASKIO delivers instantaneous high-precision domestic &amp; corporate support.
+              </p>
+<div class="space-y-2.5">
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">router</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Home Lab &amp; Fiber Repair:</span>
+<span class="text-on-surface-variant"> Dual-WAN &amp; NAS server maintenance</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">home_repair_service</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Condominium Facilities:</span>
+<span class="text-on-surface-variant"> Water softener, deep pest sanitation</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">spa</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Boutique Wellness:</span>
+<span class="text-on-surface-variant"> Certified estheticians &amp; home physiotherapy</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-[11px] font-bold text-secondary">2,400+ Active City Pros</span>
+<a class="text-xs font-bold text-primary inline-flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                View Bengaluru Hub <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- CARD 3: HYDERABAD -->
+<div class="rounded-3xl bg-surface-container-lowest overflow-hidden shadow-lg flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative h-64 w-full overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean modern healthcare and logistics scene in Hyderabad. A registered female healthcare assistant in clinical uniform gently checking medical telemetry for a senior citizen in a serene living room, showing professional care and warm human empathy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP1wN49ANVLxl92bL7zoPHG2NYbVAyqKLxLre0gRpFAk1GCbyOuhumJYGTFKTFb91DKUmMGHhp6pcmafoZv8ibYmntYK6dOsQyMfbLURjKc5YVSubUD17Xj_L9FIMOZ6-tX9wS5IAGTsUDhHBb14-btXPWUKuwmrWVOdHYdUz8sIMevKudH-RSd5efKJntvQ_EUdfImzbCYbMTl9L-fSvvLU_675zfjNG_pbN3hsE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/85 via-transparent to-transparent"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold uppercase bg-surface-container-lowest/90 backdrop-blur-md text-on-surface shadow-sm">
+                Hub 03 • Commercial &amp; Care
+              </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4">
+<h3 class="text-2xl font-headline font-extrabold text-inverse-on-surface">Hyderabad</h3>
+<p class="text-xs text-inverse-primary font-medium">Cyberabad &amp; Twin Cities • Telangana</p>
+</div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                The biopharma and infrastructure nucleus. TAASKIO connects clinical nursing visits, warehouse micro-mechanics, and transparent lease tenant inspections.
+              </p>
+<div class="space-y-2.5">
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">medical_services</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Clinical Nursing at Home:</span>
+<span class="text-on-surface-variant"> Post-surgical recovery &amp; drip admin</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">local_shipping</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Transit &amp; Cold Chain Mechanics:</span>
+<span class="text-on-surface-variant"> Reefer truck fleet diagnostics</span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary text-[18px]">real_estate_agent</span>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Real Estate Audit &amp; Legal:</span>
+<span class="text-on-surface-variant"> Physical title audits &amp; rental handovers</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-4 flex items-center justify-between">
+<span class="text-[11px] font-bold text-primary">1,650+ Industrial &amp; Care Pros</span>
+<a class="text-xs font-bold text-primary inline-flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                View Hyderabad Hub <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- RURAL ACCESSIBILITY & INCLUSIVITY ARCHITECTURE (6 PILLARS) -->
+<section class="w-full py-20 bg-surface-container-low relative">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Digital Democracy In Action</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface mt-2">
+          Rural Accessibility &amp; Inclusivity Architecture
+        </h2>
+<p class="text-sm text-on-surface-variant mt-3">
+          Designing for India means breaking barriers of bandwidth, literacy, postal conventions, and language hegemony.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Pillar 1 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[26px]">park</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-secondary">Pillar 01</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mt-1">Village-Based Discovery</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+              Mapped through Panchayat community centers, historical banyan tree crossings, grain mandis, and water reservoirs rather than arbitrary alphanumeric grid codes.
+            </p>
+</div>
+<div class="pt-2 text-[11px] font-semibold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Community Anchor Mapping
+          </div>
+</div>
+<!-- Pillar 2 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-[26px]">signpost</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-secondary">Pillar 02</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mt-1">Landmark-Based Addresses</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+              Zero pin-code friction. Users can simply select: “Behind the Old Milk Dairy” or “Opposite Rice Mill, Post Road” to summon or dispatch verified professionals.
+            </p>
+</div>
+<div class="pt-2 text-[11px] font-semibold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Vernacular Geotagging
+          </div>
+</div>
+<!-- Pillar 3 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-[26px]">translate</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-secondary">Pillar 03</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mt-1">10+ Regional Languages</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+              Full voice and text support across Telugu, Kannada, Tamil, Hindi, Marathi, Bengali, and regional colloquial dialects with audio playback confirmations.
+            </p>
+</div>
+<div class="pt-2 text-[11px] font-semibold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Speech-First Interface
+          </div>
+</div>
+<!-- Pillar 4 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-surface text-[26px]">badge</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-secondary">Pillar 04</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mt-1">Local Professional Standing</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+              Giving village artisans, traditional carpenters, and local handymen equal digital reputation, verified credential badges, and cashless transparent escrow payouts.
+            </p>
+</div>
+<div class="pt-2 text-[11px] font-semibold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Equitable Merit Scorecard
+          </div>
+</div>
+<!-- Pillar 5 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-fixed-dim flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[26px]">speed</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-secondary">Pillar 05</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mt-1">Ultra-Low-Data Web (&lt;180KB)</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+              Designed from the metal up to function seamlessly on intermittent 2G and low-tier 3G cellular signals common in deep rural interior districts.
+            </p>
+</div>
+<div class="pt-2 text-[11px] font-semibold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Edge Cached Assets
+          </div>
+</div>
+<!-- Pillar 6 -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow">
+<div>
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-secondary-container text-[26px]">architecture</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-secondary">Pillar 06</span>
+<h3 class="text-lg font-headline font-bold text-on-surface mt-1">Rural &amp; Urban Dual Density</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+              Applying the same strict safety verifications, police clearances, and digital work logs to an agrarian tractor fix as to a corporate penthouse rewiring.
+            </p>
+</div>
+<div class="pt-2 text-[11px] font-semibold text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+            Symmetric Rigor Standards
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- LOCATION AVAILABILITY SEARCH TOOL (INTERACTIVE COMPONENT) -->
+<section class="w-full py-20 bg-surface">
+<div class="max-w-5xl mx-auto px-6 lg:px-12">
+<div class="bg-surface-container-lowest rounded-3xl p-8 sm:p-12 shadow-xl relative overflow-hidden">
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 mb-8 border-b-0">
+<div>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Coverage Verification Engine</span>
+<h2 class="text-2xl sm:text-3xl font-headline font-extrabold text-on-surface mt-1">
+              Check Hyperlocal Service Availability
+            </h2>
+<p class="text-xs text-on-surface-variant mt-1">
+              Verify if your taluk, village panchayat, or city zone is scheduled for Phase 1 dispatch.
+            </p>
+</div>
+<div class="shrink-0">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-xs font-semibold text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Real-Time Registry
+            </span>
+</div>
+</div>
+<!-- Search Form -->
+<form class="space-y-6" id="coverage-form" onsubmit="event.preventDefault(); runAvailabilityCheck();">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<!-- State Select -->
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">1. Select State</label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="state-input">
+<option value="karnataka">Karnataka</option>
+<option selected="" value="andhra">Andhra Pradesh</option>
+<option value="telangana">Telangana</option>
+<option value="tamilnadu">Tamil Nadu (Phase 2)</option>
+<option value="maharashtra">Maharashtra (Phase 2)</option>
+</select>
+</div>
+<!-- District Select -->
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">2. Select District</label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="district-input">
+<option selected="" value="chittoor">Annamayya / Chittoor</option>
+<option value="bengaluru-urban">Bengaluru Urban</option>
+<option value="hyderabad">Hyderabad</option>
+<option value="rangareddy">Ranga Reddy</option>
+<option value="mysuru">Mysuru</option>
+<option value="warangal">Warangal</option>
+</select>
+</div>
+<!-- City / Village / Landmark -->
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">3. City / Village / Landmark</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="locality-input" placeholder="e.g. Whitefield or Kurabalakota" type="text" value="Madanapalle Town Center"/>
+</div>
+<!-- PIN Code -->
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">4. PIN Code (Optional)</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="pincode-input" placeholder="e.g. 560066" type="text" value="517325"/>
+</div>
+<!-- Service Category -->
+<div class="space-y-1.5 sm:col-span-2">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">5. Service Category</label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="category-input">
+<option value="home">Home &amp; Property Maintenance</option>
+<option selected="" value="agri">Farm, Irrigation &amp; Solar Agriculture</option>
+<option value="healthcare">Family Care &amp; Clinical In-Home Nursing</option>
+<option value="it">IT, Digital Infrastructure &amp; Smart Home</option>
+<option value="auto">Automobile, Tractor &amp; EV Repair</option>
+<option value="legal">Real Estate Verification &amp; Legal Audit</option>
+</select>
+</div>
+</div>
+<div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-primary text-on-primary font-bold text-xs uppercase tracking-wider shadow-md hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+              Check Service Availability
+            </button>
+<span class="text-xs text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">lock</span>
+              Encrypted Hyperlocal Lookup
+            </span>
+</div>
+</form>
+<!-- Dynamic Results Demonstration Box -->
+<div class="mt-8 p-6 rounded-2xl bg-surface-container-low shadow-sm transition-all duration-300" id="availability-result">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">task_alt</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h4 class="text-sm font-bold text-on-surface">Target Corridor Active</h4>
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-primary-fixed text-on-primary-fixed">Phase 1 Live</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">
+<span class="font-semibold text-on-surface" id="res-zone">Madanapalle, AP (517325)</span> — Full on-demand dispatch supported.
+                </p>
+</div>
+</div>
+<div class="flex items-center gap-3 self-end sm:self-center">
+<div class="text-right">
+<div class="text-xs font-bold text-primary">Avg. Technician Arrival</div>
+<div class="text-xs text-on-surface-variant">45 - 90 Minutes</div>
+</div>
+<button class="px-4 py-2 rounded-lg bg-surface-container-highest text-on-surface text-xs font-bold hover:bg-primary hover:text-on-primary transition-colors">
+                Book in this Hub
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CONNECTING LOCAL SKILLS GALLERY (DIVERSE DISTRICTS) -->
+<section class="w-full py-20 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Real Faces Behind The Trust</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface mt-1">
+            Connecting Local Skills Across India
+          </h2>
+<p class="text-sm text-on-surface-variant mt-2 max-w-xl">
+            Meet the certified professionals who power our grid — vetted by police records, peer reviews, and skill certification tests.
+          </p>
+</div>
+<a class="text-xs font-bold text-primary flex items-center gap-1 hover:underline" href="#">
+          Explore All Verified Partner Categories <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Worker 1: Electrician from Chittoor -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-all group">
+<div class="h-56 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Portrait of an Indian male electrician in his early 30s from Chittoor district wearing an orange safety helmet, clean work vest with an ID badge, holding professional insulated digital multi-meter tools outdoors in natural sunny lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIOiNtBkppIngxbTLmC1DLVLbMI6Hxu2cKQXgx2SLrlnyphW9aG2St_hpAUHXq2LeBzD0HEYRjGaER7xW0aznev3qv9WWDymxFagr-UBpkGsWBhGP1bRpEzChgI3DajEBpzGPHjFe4qNP-F9QN3toZIgRYfyQ-FfyBkt7UuNSQ3A5P6Ogdup6vEF77YG8uWB8Ui5pa2v-6-M_xA-maNDZtiEIJZLvLr4ddM8lRHLg"/>
+<span class="absolute top-3 right-3 px-2 py-0.5 rounded text-[10px] font-bold bg-surface-container-lowest/90 backdrop-blur-md text-primary">
+              ★ 4.96 (420+ jobs)
+            </span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="text-[11px] font-semibold text-secondary uppercase tracking-wider">Chittoor &amp; Madanapalle</div>
+<h3 class="text-base font-headline font-bold text-on-surface mt-0.5">Venkatesh R.</h3>
+<p class="text-xs text-on-surface-variant mt-1">Specialist in 3-Phase Agro Pump Starters &amp; High-Voltage Domestic Panels.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-primary">verified</span> Gov Certified</span>
+<span class="font-bold text-on-surface">11 Yrs Exp</span>
+</div>
+</div>
+</div>
+<!-- Worker 2: Nurse from Mysuru -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-all group">
+<div class="h-56 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Warm portrait of an Indian female registered geriatric nurse from Mysuru wearing teal medical scrubs and stethoscope around her neck smiling genuinely in a bright, dignified healthcare clinic environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCMs3kd5BWXp9zc0Ai6CHNtbcDjUZ57Qte5tWua2ug0pgd_uFKrE2mfmCjivY6HM50VrDXSdwUoq-Tssw9In-KMcyrqxripYiw1OMVSHd0KtheNWMh4SroCvLdWC1zs1TWMsIBcPR8GI1i7D7lUZN9mb75kR0srj3M4uqVlt0rDrduHK17MeYFX5LJutnMnQvhiudf4wZyXbizeJT_nTsjqm4MEPkgFMH0dPFoOkk"/>
+<span class="absolute top-3 right-3 px-2 py-0.5 rounded text-[10px] font-bold bg-surface-container-lowest/90 backdrop-blur-md text-primary">
+              ★ 4.99 (610+ jobs)
+            </span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="text-[11px] font-semibold text-secondary uppercase tracking-wider">Mysuru &amp; Bengaluru South</div>
+<h3 class="text-base font-headline font-bold text-on-surface mt-0.5">Ananya Hegde, GNM</h3>
+<p class="text-xs text-on-surface-variant mt-1">Specialist in Elderly In-Home Palliative Care &amp; Post-Op Tracheostomy.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-primary">verified</span> Clinical License</span>
+<span class="font-bold text-on-surface">8 Yrs Exp</span>
+</div>
+</div>
+</div>
+<!-- Worker 3: Drone Operator from Warangal -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-all group">
+<div class="h-56 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Young Indian male DGCA-certified drone pilot standing in an agricultural field near Warangal, wearing high-visibility tech jacket holding a drone remote monitor control console, with precision sprayer quadcopter drone behind him." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC24ZaJyFL8wDfQzbYgViD-xFxE8La11ksN-D1rseH3wo1yB7Eyy0MvGFDb7hJjU9FpcaGRV-ZTVk4wlw0j9AEdu9ff2bFQAcBG5a1P7NXUkBlgEuE5vAuLRZiNSjsLJxaYzcAOXhHa6EyxI_9Hpzcl8uUBQxl_SVtFJszlUVsq7ngswpXD5LD2egvJPiNI3Fws2oRT_nEJXPCR5_uBRjFexOa-ViwsDq6zANNE2oQ"/>
+<span class="absolute top-3 right-3 px-2 py-0.5 rounded text-[10px] font-bold bg-surface-container-lowest/90 backdrop-blur-md text-primary">
+              ★ 4.92 (180+ jobs)
+            </span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="text-[11px] font-semibold text-secondary uppercase tracking-wider">Warangal &amp; Nizamabad</div>
+<h3 class="text-base font-headline font-bold text-on-surface mt-0.5">Srikanth Reddy</h3>
+<p class="text-xs text-on-surface-variant mt-1">DGCA-Certified Agronomist Drone Pilot for Precision Crop Spraying &amp; Soil Audits.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-primary">verified</span> DGCA Pilot ID</span>
+<span class="font-bold text-on-surface">4 Yrs Exp</span>
+</div>
+</div>
+</div>
+<!-- Worker 4: IT Specialist from Whitefield -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-all group">
+<div class="h-56 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Professional modern Indian male network engineer in a navy polo shirt holding structured cabling crimping tools and testing a server rack panel in a clean contemporary startup tech space in Whitefield Bengaluru." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAisQQ7gpGxUeLhCDVzrN4Jj1nD4ejzSI6QpccQ1QwWAjot0kStSw_uGtUfGEOghpH4oO974wTv17lvK-YK5coOxFo8E2DXBuro5QQpw8G9FyATWvjciDE5Dboq7yvKVpWy6Tl9P16PrUPhvQvN-D-C_40Ne-jz2w0mFpIqi2glEQwmut5PcMrboxDy_f9t6IcurjsmT61gR0_w3BTS02SAHza553JG_TSFIN3WAA"/>
+<span class="absolute top-3 right-3 px-2 py-0.5 rounded text-[10px] font-bold bg-surface-container-lowest/90 backdrop-blur-md text-primary">
+              ★ 4.95 (530+ jobs)
+            </span>
+</div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div>
+<div class="text-[11px] font-semibold text-secondary uppercase tracking-wider">Whitefield &amp; Indiranagar</div>
+<h3 class="text-base font-headline font-bold text-on-surface mt-0.5">Karthik Menon</h3>
+<p class="text-xs text-on-surface-variant mt-1">Expert in High-Speed WiFi Mesh Architecture, Smart Home Automation &amp; NAS Cloud.</p>
+</div>
+<div class="mt-4 pt-3 flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-primary">verified</span> Cisco &amp; CompTIA</span>
+<span class="font-bold text-on-surface">6 Yrs Exp</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BUILT IN INDIA, DESIGNED WITH GLOBAL AMBITION (INTERNATIONAL EXPANSION) -->
+<section class="w-full py-24 bg-surface relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="p-8 sm:p-14 rounded-3xl bg-inverse-surface text-inverse-on-surface shadow-2xl relative overflow-hidden">
+<!-- Subtle Glow Elements -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-6 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-lowest/10 backdrop-blur-md text-inverse-primary text-xs font-bold tracking-widest uppercase">
+<span class="w-2 h-2 rounded-full bg-inverse-primary"></span>
+              India-First Core • Planned Future International Corridors
+            </div>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold tracking-tight text-inverse-on-surface">
+              Built in India. <br/>
+<span class="text-inverse-primary">Engineered with Global Ambition.</span>
+</h2>
+<p class="text-sm sm:text-base text-inverse-on-surface/80 leading-relaxed font-normal">
+              While our operational roots are forged in the intricate fabric of India’s rural-urban corridors, TAASKIO’s service verification protocol is structured for global compliance. Through our sister ecosystem KrishAlign Ltd, planned international corridors will bridge diaspora families with verified local execution.
+            </p>
+<div class="space-y-3 pt-2">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-inverse-primary text-[20px] shrink-0 mt-0.5">flight_takeoff</span>
+<div class="text-xs">
+<span class="font-bold text-inverse-on-surface">United Kingdom Corridor (KrishAlign Ltd Ecosystem):</span>
+<span class="text-inverse-on-surface/70"> London, Manchester, and Birmingham overseas booking portals for NRI elderly parents back home in Andhra, Telangana, and Karnataka.</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-inverse-primary text-[20px] shrink-0 mt-0.5">location_city</span>
+<div class="text-xs">
+<span class="font-bold text-inverse-on-surface">UAE &amp; GCC Corridor:</span>
+<span class="text-inverse-on-surface/70"> Dubai &amp; Abu Dhabi cross-border asset management and verified home maintenance oversight for expatriates.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Stylized Globe / Corridor Display -->
+<div class="lg:col-span-6 relative">
+<div class="p-6 rounded-2xl bg-surface-container-lowest/5 backdrop-blur-md">
+<div class="flex items-center justify-between pb-4">
+<span class="text-xs font-bold uppercase tracking-widest text-inverse-primary">Global Node Telemetry</span>
+<span class="text-[11px] text-inverse-on-surface/60">Cross-Border Protocol: ACTIVE-DEV</span>
+</div>
+<!-- World Route Schematic SVG -->
+<svg class="w-full h-56 sm:h-64" fill="none" viewbox="0 0 500 240" xmlns="http://www.w3.org/2000/svg">
+<!-- Abstract World Outlines Simplified -->
+<path class="text-surface-container-lowest/5" d="M40 70 Q90 60 120 90 T160 140 Q130 180 80 150 Z" fill="currentColor"></path>
+<path class="text-surface-container-lowest/5" d="M190 50 Q230 40 270 70 T300 120 Q240 180 200 140 Z" fill="currentColor"></path>
+<path class="text-surface-container-lowest/5" d="M310 90 Q340 70 380 90 T430 140 Q390 190 330 160 Z" fill="currentColor"></path>
+<!-- India Focal Hub -->
+<circle class="text-inverse-primary animate-pulse" cx="340" cy="130" fill="currentColor" r="8"></circle>
+<circle class="text-inverse-primary/40" cx="340" cy="130" r="16" stroke="currentColor" stroke-width="1.5"></circle>
+<text class="text-[11px] font-bold font-headline" fill="#ffffff" x="355" y="134">INDIA (HQ Core)</text>
+<text class="text-inverse-primary text-[9px]" fill="currentColor" x="355" y="146">Madanapalle • Bengaluru • Hyderabad</text>
+<!-- UK Node -->
+<circle class="text-tertiary-fixed" cx="210" cy="70" fill="currentColor" r="6"></circle>
+<text class="text-[10px] font-bold font-headline" fill="#ffffff" x="145" y="66">United Kingdom</text>
+<text class="text-inverse-on-surface/60 text-[8px]" fill="currentColor" x="145" y="78">KrishAlign Link</text>
+<!-- UAE Node -->
+<circle class="text-secondary-fixed" cx="280" cy="105" fill="currentColor" r="5"></circle>
+<text class="text-[10px] font-bold font-headline" fill="#ffffff" x="245" y="120">UAE</text>
+<text class="text-inverse-on-surface/60 text-[8px]" fill="currentColor" x="230" y="130">GCC Gateway</text>
+<!-- Curved Transcontinental Rays -->
+<path class="text-tertiary-fixed/60" d="M210 70 Q280 60 340 130" stroke="currentColor" stroke-dasharray="4 4" stroke-width="2"></path>
+<path class="text-secondary-fixed/70" d="M280 105 Q310 110 340 130" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<div class="mt-4 pt-3 flex items-center justify-between text-[11px] text-inverse-on-surface/70">
+<span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-inverse-primary"></span> Primary Operations: India</span>
+<span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span> Planned Expansion: UK &amp; UAE</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FINAL CALL TO ACTION (REQUEST YOUR CITY / EXPANSION) -->
+<section class="w-full py-20 bg-surface-container relative">
+<div class="max-w-5xl mx-auto px-6 lg:px-12 text-center">
+<div class="p-10 sm:p-16 rounded-3xl bg-surface-container-lowest shadow-xl relative overflow-hidden">
+<div class="w-16 h-16 rounded-2xl bg-primary-fixed flex items-center justify-center mx-auto mb-6 text-primary shadow-sm">
+<span class="material-symbols-outlined text-[32px]">share_location</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Decentralized Expansion Pipeline</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface mt-2 max-w-2xl mx-auto">
+          Help Bring TAASKIO to Your Community.
+        </h2>
+<p class="text-sm sm:text-base text-on-surface-variant mt-4 max-w-xl mx-auto leading-relaxed">
+          Are you a local community leader, municipality representative, panchayat member, or professional group? Vote for your district or request an early pilot rollout in your town.
+        </p>
+<div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto px-8 py-4 rounded-lg bg-primary text-on-primary font-bold text-xs uppercase tracking-wider shadow-lg hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center justify-center gap-2" onclick="openRequestModal()">
+<span class="material-symbols-outlined text-[18px]">add_location_alt</span>
+            Register Interest / Request Your City
+          </button>
+<a class="w-full sm:w-auto px-8 py-4 rounded-lg bg-surface-container text-on-surface font-bold text-xs uppercase tracking-wider hover:bg-surface-container-high transition-all flex items-center justify-center gap-2" href="#">
+<span class="material-symbols-outlined text-[18px]">handshake</span>
+            Partner As A Franchise / Operator
+          </a>
+</div>
+<div class="mt-8 pt-6 flex flex-wrap items-center justify-center gap-6 text-xs text-on-surface-variant">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">lock</span> Zero spam commitment</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">trending_up</span> 10,000+ Pin Codes on Roadmap</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">groups</span> Community-Governed Growth</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Client-side Script for Micro-Interactions -->
+<script>
+    function highlightCorridor(id) {
+      const corridors = ['mpm', 'blr', 'hyd'];
+      corridors.forEach(c => {
+        const el = document.getElementById('corridor-' + c);
+        if (el) {
+          if (c === id) {
+            el.classList.add('ring-2', 'ring-primary', 'bg-surface-container-low');
+            el.classList.remove('bg-surface-container-lowest');
+          } else {
+            el.classList.remove('ring-2', 'ring-primary', 'bg-surface-container-low');
+            el.classList.add('bg-surface-container-lowest');
+          }
+        }
+      });
+    }
+
+    function runAvailabilityCheck() {
+      const state = document.getElementById('state-input').value;
+      const district = document.getElementById('district-input').value;
+      const locality = document.getElementById('locality-input').value || 'Specified Landmark';
+      const pincode = document.getElementById('pincode-input').value || 'Target Area';
+      const resultBox = document.getElementById('availability-result');
+      const resZone = document.getElementById('res-zone');
+
+      resultBox.style.opacity = '0.5';
+      setTimeout(() => {
+        resZone.textContent = locality + ' (' + pincode + ')';
+        resultBox.style.opacity = '1';
+      }, 200);
+    }
+
+    function openRequestModal() {
+      const city = prompt("Enter your City, Taluk or Village name:", "Tirupati / Hosur / Khammam");
+      if (city) {
+        alert("Thank you! Your interest for '" + city + "' has been logged in TAASKIO's Priority Deployment Queue.");
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-inverse-surface text-inverse-on-surface pt-16 pb-12 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 pb-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="TAASKIO Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight uppercase text-inverse-on-surface">TAASKIO</span></div><p class="text-xs font-bold tracking-widest text-inverse-primary uppercase">CONNECT • EMPOWER • GROW</p><p class="text-sm text-inverse-on-surface/80 leading-relaxed max-w-sm">Connecting Skills. Empowering People. Creating Opportunities. India's trusted on-demand marketplace for verified home, industrial, and business professionals.</p><div class="flex items-center gap-3 pt-2 text-inverse-on-surface/70"><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">public</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">mail</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">phone_in_talk</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">share</span></div></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">16 Services</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Home &amp; Property</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Real Estate &amp; Legal</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Construction</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">PG &amp; Rent Spaces</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Lifestyle &amp; Concierge</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Business &amp; Finance</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Healthcare &amp; Care</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Transport &amp; Logistics</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">IT &amp; Digital Services</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Education &amp; Training</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Events &amp; Entertainment</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Emergency Services</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Beauty &amp; Wellness</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Automobile &amp; EV</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Farm &amp; Agriculture</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Food &amp; Catering</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Company</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">About TAASKIO</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">Meet Founder</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">Leadership Team</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Careers &amp; Culture</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Newsroom &amp; Press</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Impact Initiatives</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Contact Support</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Platform</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="smart-assist" href="#">Smart Assist AI</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="family-care" href="#">Family Care Promise</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="family-care" href="#">Remote City Booking</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Trust &amp; Safety Protocol</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Verification 7-Step</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="locations" href="#">Cities &amp; Locations</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="professionals" href="#">Join as Partner</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Legal &amp; Safety</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" href="#">Privacy Policy</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Terms of Service</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Safety Standards</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Grievance Officer</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Trust &amp; Integrity</a></li><li><div class="mt-3 p-3 rounded-lg bg-inverse-surface/80 border border-outline-variant/20"><span class="flex items-center gap-1.5 text-error-container font-semibold text-xs"><span class="material-symbols-outlined text-[16px]">emergency</span>National Emergency: 112</span><p class="text-[11px] text-inverse-on-surface/60 mt-1 leading-normal">For urgent life, fire, or physical security emergencies, contact national responders directly.</p></div></li></ul></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-inverse-on-surface/60"><p>© 2025 TAASKIO Technologies Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-6"><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">verified</span>ISO Certified Operations</span><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">shield</span>100% Insured Bookings</span></div></div></div></footer></body></html>

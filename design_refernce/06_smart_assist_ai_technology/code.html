@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>TAASKIO — Technology-Enabled Service Marketplace</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#6750a4", "surface": "#fdf7ff", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "surface-container-low": "#f8f2fa", "error": "#ba1a1a", "primary": "#4f378a", "secondary-fixed-dim": "#cdc0e9", "on-tertiary-fixed-variant": "#594400", "inverse-on-surface": "#f5eff7", "inverse-primary": "#cfbcff", "on-error-container": "#93000a", "on-error": "#ffffff", "tertiary-fixed": "#ffdf93", "on-surface-variant": "#494551", "on-tertiary-fixed": "#241a00", "surface-container-high": "#ece6ee", "tertiary": "#765b00", "on-primary-container": "#e0d2ff", "on-secondary-fixed-variant": "#4b4263", "surface-container-highest": "#e6e0e9", "on-secondary-container": "#645a7d", "on-tertiary-container": "#503d00", "tertiary-container": "#c9a74d", "secondary": "#63597c", "inverse-surface": "#322f35", "tertiary-fixed-dim": "#e7c365", "outline": "#7a7582", "on-primary": "#ffffff", "background": "#fdf7ff", "surface-dim": "#ded8e0", "primary-fixed": "#e9ddff", "secondary-fixed": "#e9ddff", "secondary-container": "#e1d4fd", "on-tertiary": "#ffffff", "surface-variant": "#e6e0e9", "on-primary-fixed-variant": "#4f378a", "error-container": "#ffdad6", "primary-container": "#6750a4", "surface-bright": "#fdf7ff", "surface-container": "#f2ecf4", "outline-variant": "#cbc4d2", "on-background": "#1d1b20", "on-primary-fixed": "#22005d", "primary-fixed-dim": "#cfbcff", "on-surface": "#1d1b20", "on-secondary-fixed": "#1f1635" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": {}, "fontFamily": { "headline": [ "Public Sans" ], "display": [ "Public Sans" ], "body": [ "Public Sans" ], "label": [ "Public Sans" ] }, "fontSize": {} } } }</script></head><body class="bg-surface font-body text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-3 shrink-0"><img alt="TAASKIO Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight text-on-surface uppercase">TAASKIO</span></div><nav class="hidden xl:flex items-center gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors" data-path="home" href="#">Home</a><div class="relative group"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors" data-path="services" href="#">Services<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></a><div class="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[760px] bg-surface-container-lowest rounded-xl shadow-2xl p-6 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"><div class="flex items-center justify-between pb-3 mb-4 bg-surface-container-low px-4 py-2 rounded-lg"><span class="text-xs font-semibold text-primary uppercase tracking-wider">16 Core Service Verticals</span><span class="text-xs text-on-surface-variant">Verified Experts Across India</span></div><div class="grid grid-cols-4 gap-3 text-xs"><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Home &amp; Property</div><div class="text-[11px] text-on-surface-variant mt-0.5">Plumbing, electrical, deep repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Real Estate</div><div class="text-[11px] text-on-surface-variant mt-0.5">Legal audit, registration, agent</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Construction</div><div class="text-[11px] text-on-surface-variant mt-0.5">Contractors, masonry, designs</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">PG &amp; Rent</div><div class="text-[11px] text-on-surface-variant mt-0.5">Verified stays, shared spaces</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Lifestyle</div><div class="text-[11px] text-on-surface-variant mt-0.5">Personal stylist, concierge, fitness</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Business Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">Accounting, audits, corporate tax</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Farm &amp; Agriculture</div><div class="text-[11px] text-on-surface-variant mt-0.5">Agronomists, soil care, machinery</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Healthcare</div><div class="text-[11px] text-on-surface-variant mt-0.5">Home nurses, eldercare, physio</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Transport &amp; Logistics</div><div class="text-[11px] text-on-surface-variant mt-0.5">Movers, freight, intra-city transit</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">IT &amp; Digital</div><div class="text-[11px] text-on-surface-variant mt-0.5">Hardware setup, cloud, cyber fix</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Education &amp; Training</div><div class="text-[11px] text-on-surface-variant mt-0.5">Tutors, skill training, mentoring</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Events &amp; Entertainment</div><div class="text-[11px] text-on-surface-variant mt-0.5">Planners, sound engineers, hosts</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Emergency Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">24/7 lockout, crisis response</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Beauty &amp; Wellness</div><div class="text-[11px] text-on-surface-variant mt-0.5">Salon at home, spa, skincare</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Automobile</div><div class="text-[11px] text-on-surface-variant mt-0.5">Roadside mechanics, EV repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Food &amp; Beverages</div><div class="text-[11px] text-on-surface-variant mt-0.5">Chefs on demand, caterers</div></a></div></div></div><a aria-current="page" class="px-3 py-2 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="smart-assist" href="#">Smart Assist</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="trust-safety" href="#">Trust &amp; Safety</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="family-care" href="#">Family Care</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="locations" href="#">Cities</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="about" href="#">About Us</a></nav><div class="flex items-center gap-3 shrink-0"><div class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span>Bengaluru, Karnataka</span><span class="material-symbols-outlined text-[14px]">arrow_drop_down</span></div><a class="px-3.5 py-2 text-xs font-semibold text-primary hover:text-on-surface transition-colors" href="#">Login</a><a class="px-4 py-2 rounded-lg bg-primary text-on-primary text-xs font-bold shadow-[0_1px_8px_rgba(0,0,0,0.04)] hover:bg-primary-container hover:text-on-primary-container transition-all" data-path="professionals" href="#">Join as a Professional</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Glow Canvas Backdrop -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[1000px] h-[550px] bg-gradient-to-b from-primary/10 via-secondary-container/20 to-transparent blur-3xl pointer-events-none rounded-full"></div>
+<div class="absolute top-96 -right-48 w-96 h-96 bg-tertiary-container/15 blur-3xl pointer-events-none rounded-full"></div>
+<!-- 1. HERO SECTION -->
+<section class="relative max-w-7xl mx-auto px-6 lg:px-12 pt-12 pb-24 w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Left Column: Typographic Narrative -->
+<div class="lg:col-span-6 space-y-6">
+<div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-surface-container-high text-primary text-xs font-semibold uppercase tracking-wider">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>TAASKIO INTELLIGENCE • CONVERSATIONAL &amp; MULTIMODAL</span>
+</div>
+<div class="space-y-2">
+<p class="text-sm font-semibold uppercase tracking-widest text-primary">Meet TAASKIO Smart Assist.</p>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.08]">
+              Your Needs. <br/>
+<span class="text-primary underline decoration-tertiary-fixed-dim/60 decoration-wavy decoration-2 underline-offset-8">Understood Intelligently.</span>
+</h1>
+</div>
+<p class="text-base sm:text-lg text-on-surface-variant leading-relaxed max-w-xl">
+            Discover suitable services by describing your requirement, speaking in your preferred language, or sharing an image. Our intent triage model maps colloquial problems into certified professional tiers.
+          </p>
+<!-- Input Action bar demo preview -->
+<div class="p-2 rounded-2xl bg-surface-container-lowest shadow-xl flex flex-col sm:flex-row items-center gap-2 max-w-xl">
+<div class="flex items-center gap-2.5 px-3 py-2 w-full text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">search_spark</span>
+<input class="bg-transparent text-xs sm:text-sm text-on-surface placeholder:text-outline w-full focus:outline-none cursor-default" readonly="" type="text" value="e.g. Inverter tripping with clicking noise in kitchen..."/>
+</div>
+<div class="flex items-center gap-1.5 w-full sm:w-auto shrink-0 justify-end px-2 pb-1 sm:pb-0">
+<button class="p-2 rounded-xl bg-surface-container text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" title="Voice Input">
+<span class="material-symbols-outlined text-[18px]">mic</span>
+</button>
+<button class="p-2 rounded-xl bg-surface-container text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" title="Upload Image / Photo">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+</button>
+<a class="px-4 py-2.5 rounded-xl bg-primary text-on-primary text-xs font-bold whitespace-nowrap shadow-sm hover:bg-primary-container transition-all flex items-center gap-1.5" href="#interactive-demo">
+<span>Analyse</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- CTAs & Metadata -->
+<div class="pt-2 flex flex-wrap items-center gap-4">
+<a class="px-6 py-3.5 rounded-xl bg-primary text-on-primary text-sm font-bold shadow-md hover:bg-primary-container hover:text-on-primary-container transition-all inline-flex items-center gap-2" href="#interactive-demo">
+<span class="material-symbols-outlined text-[18px]">neurology</span>
+<span>Explore Smart Assist</span>
+</a>
+<a class="px-6 py-3.5 rounded-xl bg-surface-container text-on-surface text-sm font-semibold hover:bg-surface-container-high transition-all inline-flex items-center gap-2" href="#discovery-timeline">
+<span class="material-symbols-outlined text-[18px]">route</span>
+<span>See How It Works</span>
+</a>
+</div>
+<div class="pt-4 flex items-center gap-6 text-xs text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[16px]">translate</span>
+<span>7 Indic Regional Languages</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[16px]">format_image_left</span>
+<span>Deterministic Safe Routing</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Dual Device AI Interface Showcase -->
+<div class="lg:col-span-6 relative">
+<!-- Background Decorative Device Frame Backdrop -->
+<div class="relative w-full rounded-2xl p-6 sm:p-8 bg-surface-container-low shadow-2xl overflow-hidden">
+<!-- Top bar -->
+<div class="flex items-center justify-between pb-6 mb-6 bg-surface-container-lowest/80 px-4 py-3 rounded-xl shadow-sm">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-container"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="ml-2 text-xs font-mono font-medium text-on-surface-variant">taaskio-assist.engine // active-session</span>
+</div>
+<div class="flex items-center gap-2 text-xs font-bold text-primary px-2.5 py-1 rounded-full bg-primary-fixed">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span>Live Intent Parser</span>
+</div>
+</div>
+<!-- Laptop Simulated Workstation Area -->
+<div class="space-y-4">
+<!-- Multimodal triage header card -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm space-y-3">
+<div class="flex items-center justify-between text-xs">
+<span class="font-bold text-on-surface uppercase tracking-wide">Multi-modal Input Stream</span>
+<span class="font-mono text-[11px] text-on-surface-variant">Confidence: 98.4%</span>
+</div>
+<!-- Input query pill representation -->
+<div class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low text-xs text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">graphic_eq</span>
+<div class="flex-1">
+<p class="font-medium text-on-surface leading-snug">"Agricultural pump motor sparking near borewell pipe. Model 5HP submersed."</p>
+<div class="flex flex-wrap gap-1.5 mt-2">
+<span class="px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed text-[10px] font-mono">TOKEN: PUMP_MOTOR</span>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-mono">SEVERITY: ELECTRICAL_ARC</span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-[10px] font-mono">GEO: HOSKOTE_RURAL</span>
+</div>
+</div>
+</div>
+<!-- Signal Pipeline visualizer -->
+<div class="py-2 px-1">
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant mb-1.5">
+<span>Taxonomy Match Engine</span>
+<span class="font-semibold text-primary">Farm &amp; Agriculture &gt; Pump &amp; Irrigation</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full w-[94%] transition-all duration-1000"></div>
+</div>
+</div>
+</div>
+<!-- Smartphone Overlay Floating Mockup -->
+<div class="sm:-ml-6 -mt-3 p-4 rounded-2xl bg-surface-container-lowest shadow-xl max-w-sm ml-auto relative">
+<div class="flex items-center justify-between pb-2 mb-2 bg-surface-container-low px-3 py-1.5 rounded-lg">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-[11px] font-bold text-on-surface">Smart Match Dispatch</span>
+</div>
+<span class="text-[10px] text-on-surface-variant font-mono">Tier-1 Professional</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">agriculture</span>
+</div>
+<div class="min-w-0 flex-1">
+<h2 class="text-xs font-bold text-on-surface truncate">Borewell &amp; Heavy Motor Specialists</h2>
+<p class="text-[11px] text-on-surface-variant">3 Certified Providers within 8.5 km</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+</div>
+<div class="mt-3 pt-3 flex items-center justify-between text-xs bg-surface-container-low p-2 rounded-lg">
+<span class="text-[11px] text-on-surface-variant">Estimated Dispatch</span>
+<span class="font-bold text-primary">Under 35 Mins</span>
+</div>
+</div>
+</div>
+<!-- Decorative corner accent -->
+<div class="absolute bottom-2 right-4 text-[10px] font-mono text-outline uppercase tracking-wider">
+              TAASKIO Core Engine v2.4
+            </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. THREE SMART DISCOVERY METHODS -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 w-full">
+<div class="max-w-2xl mb-12">
+<p class="text-xs font-bold tracking-widest text-primary uppercase">Multimodal Precision</p>
+<h2 class="text-3xl sm:text-4xl font-headline font-bold text-on-surface mt-2">
+          Three Natural Ways to Express Any Need
+        </h2>
+<p class="text-sm sm:text-base text-on-surface-variant mt-3">
+          No complicated category trees or confusing terminology. Communicate the way you think, speak, or see.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- CARD 1: TYPE YOUR NEED -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between hover:shadow-xl transition-all group">
+<div class="space-y-6">
+<div class="w-12 h-12 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[26px]">keyboard</span>
+</div>
+<div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-primary">Method 01</span>
+<h3 class="text-xl font-headline font-bold text-on-surface mt-1">Type Your Need</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Describe colloquial issues in plain words. Our intent extractor decomposes clauses into symptoms, locations, and trade specialties.
+              </p>
+</div>
+<!-- Live Mock Display -->
+<div class="p-4 rounded-xl bg-surface-container-low space-y-3">
+<div class="text-[11px] font-mono text-on-surface-variant uppercase">Input Raw Query:</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest text-xs font-medium text-on-surface">
+                “My kitchen sink is leaking under the cabinet.”
+              </div>
+<div class="pt-2 space-y-1.5">
+<div class="flex items-center justify-between text-[10px] text-on-surface-variant">
+<span>Tokens Extracted:</span>
+<span class="text-primary font-bold">Sink, Leaking, Kitchen</span>
+</div>
+<div class="p-2 rounded-lg bg-secondary-fixed text-on-secondary-fixed flex items-center justify-between text-xs">
+<span class="font-medium">Suggested Vertical</span>
+<span class="font-bold flex items-center gap-1">
+                    Home &amp; Property &gt; Plumber
+                    <span class="material-symbols-outlined text-[14px]">check_circle</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-xs text-on-surface-variant">
+<span>Natural Language Tokenization</span>
+<span class="material-symbols-outlined text-primary text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- CARD 2: SPEAK YOUR NEED -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between hover:shadow-xl transition-all group">
+<div class="space-y-6">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container text-on-tertiary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[26px]">mic</span>
+</div>
+<div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-tertiary">Method 02</span>
+<h3 class="text-xl font-headline font-bold text-on-surface mt-1">Speak Your Need</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Hold to talk in regional dialects. Acoustic models translate local voice prompts instantly into standardized operational tickets.
+              </p>
+</div>
+<!-- Live Voice Waveform Mock -->
+<div class="p-4 rounded-xl bg-surface-container-low space-y-3">
+<div class="flex items-center justify-between text-[11px] font-mono text-on-surface-variant">
+<span>Audio Stream (Telugu / Telugu-English):</span>
+<span class="text-tertiary font-bold">LIVE STREAM</span>
+</div>
+<!-- Waveform visualization -->
+<div class="flex items-center justify-center gap-1 h-10 px-2 rounded-lg bg-surface-container-lowest">
+<span class="w-1 bg-tertiary h-3 rounded-full animate-pulse"></span>
+<span class="w-1 bg-tertiary h-6 rounded-full"></span>
+<span class="w-1 bg-tertiary h-8 rounded-full"></span>
+<span class="w-1 bg-tertiary h-4 rounded-full"></span>
+<span class="w-1 bg-tertiary h-7 rounded-full"></span>
+<span class="w-1 bg-tertiary h-9 rounded-full"></span>
+<span class="w-1 bg-tertiary h-5 rounded-full"></span>
+<span class="w-1 bg-tertiary h-3 rounded-full animate-pulse"></span>
+<span class="w-1 bg-tertiary h-6 rounded-full"></span>
+<span class="w-1 bg-tertiary h-2 rounded-full"></span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest text-xs font-medium text-on-surface">
+                “My farm water motor stopped working this morning.”
+              </div>
+<div class="p-2 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-between text-xs">
+<span class="font-medium">Vertical</span>
+<span class="font-bold flex items-center gap-1">
+                  Farm &amp; Agriculture &gt; Pump Repair
+                  <span class="material-symbols-outlined text-[14px]">check_circle</span>
+</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-xs text-on-surface-variant">
+<span>Acoustic Dialect Parsing</span>
+<span class="material-symbols-outlined text-tertiary text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+<!-- CARD 3: SHOW YOUR NEED -->
+<div class="p-8 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between hover:shadow-xl transition-all group">
+<div class="space-y-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[26px]">photo_camera</span>
+</div>
+<div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-primary">Method 03</span>
+<h3 class="text-xl font-headline font-bold text-on-surface mt-1">Show Your Need</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Take a quick snapshot of malfunctioning hardware, burnt wiring, or structural seepage for instant visual computer vision classification.
+              </p>
+</div>
+<!-- Vision Diagnostics Mock -->
+<div class="p-4 rounded-xl bg-surface-container-low space-y-3">
+<div class="flex items-center justify-between text-[11px] font-mono text-on-surface-variant">
+<span>Computer Vision Diagnostic:</span>
+<span class="text-primary font-bold">Object Detected</span>
+</div>
+<div class="relative rounded-lg overflow-hidden h-24 bg-surface-container-high flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Close up shot of an electrical distribution switchboard with circuit breaker switches inside an urban apartment, clean technical lighting with emerald highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsSFRFM9HKgR2A0oDjI_Ny7iEABpAwkmiSwe1WzsHNNnEUZKlSL--HEzgJ0IHAqRyQVsQcwf8eDWGnl3eJWL_V3oJq8cBu49Wb3QERL_bCNliUfccEyDuiMQH21qJdMY8gkcrbeam9emuyUj7Y9xZwJCbL3T5mnHMtoeZb9t643EeW1Ng-jtriWx13NupYpP_UUjYckvGkx1OFI8wjqx_G4yA6WqjojDkuu_6ZvWY"/>
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+<div class="p-1 px-2.5 rounded bg-inverse-surface/90 text-inverse-on-surface text-[10px] font-mono flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-tertiary-fixed">center_focus_weak</span>
+<span>MCB_TRIP_BURNOUT [0.96]</span>
+</div>
+</div>
+</div>
+<div class="p-2 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-between text-xs">
+<span class="font-medium">Vertical</span>
+<span class="font-bold flex items-center gap-1">
+                  Home &amp; Property &gt; Electrician
+                  <span class="material-symbols-outlined text-[14px]">check_circle</span>
+</span>
+</div>
+</div>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-xs text-on-surface-variant">
+<span>Vision Bounding-Box Triage</span>
+<span class="material-symbols-outlined text-primary text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. INTERACTIVE AI DEMONSTRATION WALKTHROUGH -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 w-full" id="interactive-demo">
+<div class="p-8 sm:p-12 rounded-3xl bg-surface-container-lowest shadow-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<!-- Contextual Explainer Column -->
+<div class="lg:col-span-5 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-semibold">
+<span class="material-symbols-outlined text-[16px]">forum</span>
+<span>Session Simulation</span>
+</div>
+<h2 class="text-3xl font-headline font-bold text-on-surface leading-tight">
+              Conversational Triage in Real Time
+            </h2>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+              Observe how a casual family inquiry is disambiguated into a structured, executable ticket without clinical overreach or unnecessary steps.
+            </p>
+<div class="space-y-4 pt-2">
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Category Intent Extraction:</span>
+<p class="text-on-surface-variant mt-0.5">Identifies senior care &amp; home physiotherapy immediately.</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Location &amp; Speciality Anchoring:</span>
+<p class="text-on-surface-variant mt-0.5">Validates micro-neighbourhood availability (Indiranagar, Bengaluru).</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="text-xs">
+<span class="font-bold text-on-surface">Safe Guardrails Compliance:</span>
+<p class="text-on-surface-variant mt-0.5">Ensures no diagnosis is generated, only administrative service matching.</p>
+</div>
+</div>
+</div>
+<!-- Mandatory Ethical Disclaimer Badge -->
+<div class="p-4 rounded-xl bg-surface-container-high text-on-surface-variant text-xs space-y-1">
+<div class="flex items-center gap-1.5 font-bold text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-tertiary">info</span>
+<span>Ethical Discovery Notice</span>
+</div>
+<p class="text-[11px] leading-relaxed">
+                AI suggestions provide service discovery guidance and do not constitute clinical or medical diagnoses. Emergency protocols direct critical needs directly to municipal authorities.
+              </p>
+</div>
+</div>
+<!-- Chat Conversation UI Column -->
+<div class="lg:col-span-7 bg-surface-container-low p-6 sm:p-8 rounded-2xl shadow-inner space-y-6">
+<div class="flex items-center justify-between pb-3 bg-surface-container-lowest px-4 py-2.5 rounded-xl shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs font-bold">
+                  AI
+                </div>
+<div>
+<div class="text-xs font-bold text-on-surface">TAASKIO Smart Assist</div>
+<div class="text-[10px] text-primary font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                    Verified Triage Protocol
+                  </div>
+</div>
+</div>
+<span class="text-[11px] font-mono text-outline">Session #892-BLR</span>
+</div>
+<!-- Messages Stream -->
+<div class="space-y-4">
+<!-- Customer Message -->
+<div class="flex items-end justify-end gap-2">
+<div class="max-w-md p-4 rounded-2xl rounded-br-none bg-primary text-on-primary text-xs leading-relaxed shadow-sm">
+<p class="font-semibold text-[11px] text-on-primary/80 mb-1">Customer (Bengaluru)</p>
+                  “My mother needs a physiotherapist at home in Indiranagar. She had knee replacement surgery last month.”
+                </div>
+<div class="w-7 h-7 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0 text-xs font-bold">
+                  U
+                </div>
+</div>
+<!-- AI Response -->
+<div class="flex items-start gap-2.5">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 text-xs font-bold">
+<span class="material-symbols-outlined text-[16px]">smart_toy</span>
+</div>
+<div class="max-w-xl space-y-3">
+<div class="p-4 rounded-2xl rounded-tl-none bg-surface-container-lowest text-on-surface text-xs leading-relaxed shadow-sm">
+<p class="font-semibold text-primary mb-1">TAASKIO Smart Assist</p>
+                    “Home physiotherapy for post-operative rehabilitation may be a suitable service. We have identified certified orthopedic physiotherapists available for home visits in Indiranagar.”
+                  </div>
+<!-- Structured Requirement Breakdown Chips -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm space-y-3">
+<span class="text-[11px] font-bold text-on-surface uppercase tracking-wider block">Structured Requirement Blueprint</span>
+<div class="flex flex-wrap gap-2 text-xs">
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-medium inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_hospital</span>
+                        Vertical: Healthcare &amp; Care
+                      </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-medium">
+                        Discipline: Post-Op Physiotherapy
+                      </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-medium">
+                        Mode: In-Home Visit
+                      </span>
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-medium inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+                        Bengaluru, Indiranagar
+                      </span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-medium">
+                        Patient Context: Knee Rehab Notes
+                      </span>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="text-[11px] text-on-surface-variant">4 Certified Specialists Active Now</span>
+<a class="px-4 py-2 rounded-lg bg-primary text-on-primary text-xs font-bold hover:bg-primary-container transition-all" href="#">
+                        View Matching Verified Profiles
+                      </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. INTELLIGENT DISCOVERY WORKFLOW (5-STEP VISUAL TIMELINE) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 w-full" id="discovery-timeline">
+<div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Predictable Journey</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-bold text-on-surface">
+          From Spoken Thought to Certified Delivery
+        </h2>
+<p class="text-sm text-on-surface-variant">
+          How TAASKIO translates unformatted human requirements into vetted operational bookings across 5 seamless stages.
+        </p>
+</div>
+<!-- 5-Step Horizontal Grid / Timeline -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-4 relative">
+<!-- Step 1 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4 relative group">
+<div class="space-y-3">
+<span class="text-2xl font-black font-headline text-outline-variant group-hover:text-primary transition-colors">01</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">speech_to_text</span>
+</div>
+<h3 class="text-base font-bold text-on-surface">Describe</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Express your situation in any style—type a few words, send a voice memo, or upload a photo of the issue.
+            </p>
+</div>
+<div class="text-[11px] font-mono text-primary font-semibold">User Touchpoint</div>
+</div>
+<!-- Step 2 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4 relative group">
+<div class="space-y-3">
+<span class="text-2xl font-black font-headline text-outline-variant group-hover:text-primary transition-colors">02</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">psychology</span>
+</div>
+<h3 class="text-base font-bold text-on-surface">Understand</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Our NLP engines parse intent, isolate symptoms, measure urgency, and account for vernacular dialects.
+            </p>
+</div>
+<div class="text-[11px] font-mono text-primary font-semibold">Semantic Extraction</div>
+</div>
+<!-- Step 3 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4 relative group">
+<div class="space-y-3">
+<span class="text-2xl font-black font-headline text-outline-variant group-hover:text-primary transition-colors">03</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">account_tree</span>
+</div>
+<h3 class="text-base font-bold text-on-surface">Categorise</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Automatically indexes against our 16 primary service verticals and 140+ verified sub-specialities.
+            </p>
+</div>
+<div class="text-[11px] font-mono text-primary font-semibold">Vertical Mapping</div>
+</div>
+<!-- Step 4 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4 relative group">
+<div class="space-y-3">
+<span class="text-2xl font-black font-headline text-outline-variant group-hover:text-primary transition-colors">04</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">manage_search</span>
+</div>
+<h3 class="text-base font-bold text-on-surface">Explore</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Review credentialed professionals, transparent pricing estimates, distance metrics, and verified reviews.
+            </p>
+</div>
+<div class="text-[11px] font-mono text-primary font-semibold">Trust &amp; Discovery</div>
+</div>
+<!-- Step 5 -->
+<div class="p-6 rounded-2xl bg-primary text-on-primary shadow-lg flex flex-col justify-between space-y-4 relative">
+<div class="space-y-3">
+<span class="text-2xl font-black font-headline text-on-primary/60">05</span>
+<div class="w-10 h-10 rounded-xl bg-surface-container-lowest/15 text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">event_available</span>
+</div>
+<h3 class="text-base font-bold text-on-primary">Request Booking</h3>
+<p class="text-xs text-on-primary/80 leading-relaxed">
+              Confirm your convenient time slot with direct escrow protection and dedicated coordination support.
+            </p>
+</div>
+<div class="text-[11px] font-mono text-tertiary-fixed font-semibold">Service Secured</div>
+</div>
+</div>
+</section>
+<!-- 5. MULTILINGUAL ACCESSIBILITY -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 w-full">
+<div class="p-8 sm:p-12 rounded-3xl bg-surface-container-low shadow-sm">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-6 space-y-6">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Inclusion By Design</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-bold text-on-surface leading-tight">
+              Your Language. Your Comfort.
+            </h2>
+<p class="text-sm sm:text-base text-on-surface-variant leading-relaxed">
+              India communicates across diverse tongues and regional vocabularies. TAASKIO Smart Assist is architected to decode conversational vernacular, colloquial code-switching, and rural terminology without demanding formal English syntax.
+            </p>
+<div class="space-y-3 text-xs text-on-surface">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">record_voice_over</span>
+<span>Mixed-linguistic recognition: Seamlessly handles Hinglish, Kanglish, and Tanglish phrases.</span>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">equalizer</span>
+<span>Acoustic adaptation for noisy, real-world rural and semi-urban conditions.</span>
+</div>
+</div>
+</div>
+<!-- Language Pill Showcase Grid -->
+<div class="lg:col-span-6 space-y-4">
+<div class="text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">
+              Supported Regional Models
+            </div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+<!-- Lang 1 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:border-primary transition-all">
+<div class="text-lg font-bold font-headline text-on-surface">English</div>
+<div class="text-[11px] text-on-surface-variant mt-1">Pan-India Urban</div>
+<div class="mt-2 text-[10px] font-mono text-primary font-semibold">Active Engine</div>
+</div>
+<!-- Lang 2 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:border-primary transition-all">
+<div class="text-lg font-bold font-headline text-primary">తెలుగు</div>
+<div class="text-[11px] text-on-surface-variant mt-1">Telugu</div>
+<div class="mt-2 text-[10px] font-mono text-primary font-semibold">Active Engine</div>
+</div>
+<!-- Lang 3 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:border-primary transition-all">
+<div class="text-lg font-bold font-headline text-primary">हिन्दी</div>
+<div class="text-[11px] text-on-surface-variant mt-1">Hindi</div>
+<div class="mt-2 text-[10px] font-mono text-primary font-semibold">Active Engine</div>
+</div>
+<!-- Lang 4 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:border-primary transition-all">
+<div class="text-lg font-bold font-headline text-primary">ಕನ್ನಡ</div>
+<div class="text-[11px] text-on-surface-variant mt-1">Kannada</div>
+<div class="mt-2 text-[10px] font-mono text-primary font-semibold">Active Engine</div>
+</div>
+<!-- Lang 5 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:border-primary transition-all">
+<div class="text-lg font-bold font-headline text-primary">தமிழ்</div>
+<div class="text-[11px] text-on-surface-variant mt-1">Tamil</div>
+<div class="mt-2 text-[10px] font-mono text-primary font-semibold">Active Engine</div>
+</div>
+<!-- Lang 6 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm hover:border-primary transition-all">
+<div class="text-lg font-bold font-headline text-primary">मराठी</div>
+<div class="text-[11px] text-on-surface-variant mt-1">Marathi</div>
+<div class="mt-2 text-[10px] font-mono text-primary font-semibold">Active Engine</div>
+</div>
+</div>
+<!-- Additional Language Notification -->
+<div class="p-3 rounded-xl bg-surface-container-lowest flex items-center justify-between text-xs text-on-surface-variant">
+<span class="flex items-center gap-2">
+<span class="font-bold text-on-surface">বাংলা (Bengali)</span>
+<span>and 6 additional Indic dialects in active validation.</span>
+</span>
+<span class="material-symbols-outlined text-primary text-[18px]">travel_explore</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. ADVANCED FEATURES GRID (6 POLISHED CARDS) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Modular Capabilities</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-bold text-on-surface mt-2">
+            Engineered for Precision Service Matching
+          </h2>
+</div>
+<div class="text-xs font-mono text-on-surface-variant">
+          Architecture Status: Continuous Deployment
+        </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Feature 1 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">saved_search</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface text-[10px] font-bold uppercase tracking-wider">Production</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-on-surface">1. Smart Service Search</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Synonym-aware semantic search that maps colloquial expressions, slang, and brand model references directly into certified technical categories.
+              </p>
+</div>
+</div>
+<div class="pt-4 text-xs font-mono text-primary flex items-center gap-1">
+<span>Query Parsing</span>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">hearing</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface text-[10px] font-bold uppercase tracking-wider">Production</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-on-surface">2. Voice Assistance</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Low-latency, acoustic voice decoding with background noise isolation, tuned specifically for bustling Indian streetscapes and rural environments.
+              </p>
+</div>
+</div>
+<div class="pt-4 text-xs font-mono text-tertiary flex items-center gap-1">
+<span>Acoustic Isolation</span>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">document_scanner</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold uppercase tracking-wider">Beta Preview</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-on-surface">3. Image-Based Requirements</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Visual inspection models identify faulty electrical switchgears, structural wall dampness, appliance model plates, and irrigation valve types.
+              </p>
+</div>
+</div>
+<div class="pt-4 text-xs font-mono text-secondary flex items-center gap-1">
+<span>Computer Vision</span>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">pin_drop</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface text-[10px] font-bold uppercase tracking-wider">Production</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-on-surface">4. Location-Aware Discovery</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Hyper-local cluster scoring factors transit corridors, ward boundaries, and verified localized travel radiuses for guaranteed fast response.
+              </p>
+</div>
+</div>
+<div class="pt-4 text-xs font-mono text-primary flex items-center gap-1">
+<span>Geo-Cluster Mesh</span>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+</div>
+</div>
+<!-- Feature 5 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">auto_awesome</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface text-[10px] font-bold uppercase tracking-wider">Production</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-on-surface">5. Personalised Suggestions</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Seasonal suggestions tailored to household lifecycle events, monsoon preventive maintenance, agricultural harvest timings, and annual inspections.
+              </p>
+</div>
+</div>
+<div class="pt-4 text-xs font-mono text-tertiary flex items-center gap-1">
+<span>Predictive Routine</span>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+</div>
+</div>
+<!-- Feature 6 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">receipt_long</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold uppercase tracking-wider">Feature Roadmap</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-on-surface">6. Structured Booking Assistance</h3>
+<p class="text-xs text-on-surface-variant mt-2 leading-relaxed">
+                Automated scope drafting generates clear, mutually agreeable task briefs to prevent scope creep, disputes, and hidden charges between client and pro.
+              </p>
+</div>
+</div>
+<div class="pt-4 text-xs font-mono text-secondary flex items-center gap-1">
+<span>Scope Standardization</span>
+<span class="material-symbols-outlined text-[14px]">arrow_right_alt</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. FINAL CALL TO ACTION (EMERALD HERO BLOCK) -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-20 w-full">
+<div class="rounded-3xl bg-primary text-on-primary p-10 sm:p-16 relative overflow-hidden shadow-2xl">
+<!-- Subtle aesthetic background highlight circles -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-tertiary-container/30 blur-3xl pointer-events-none"></div>
+<div class="absolute -left-20 -top-20 w-80 h-80 rounded-full bg-primary-container/40 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-3xl space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-on-primary/10 text-on-primary text-xs font-semibold uppercase tracking-wider">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span>
+<span>Intelligent Matching Engine</span>
+</div>
+<h2 class="text-3xl sm:text-5xl font-headline font-black tracking-tight leading-tight">
+            The Right Service Begins With a Better Connection.
+          </h2>
+<p class="text-base sm:text-lg text-on-primary/90 leading-relaxed">
+            Ready to experience effortless, intelligent discovery? Skip the guesswork and let TAASKIO Smart Assist coordinate with India's most capable, background-verified professionals today.
+          </p>
+<div class="pt-4 flex flex-wrap items-center gap-4">
+<a class="px-8 py-4 rounded-xl bg-surface-container-lowest text-primary text-sm font-bold shadow-lg hover:bg-surface-container-low transition-all inline-flex items-center gap-2" href="#">
+<span>Explore All 16 Services</span>
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</a>
+<a class="px-8 py-4 rounded-xl bg-primary-container text-on-primary-container text-sm font-bold shadow-sm hover:bg-on-primary hover:text-primary transition-all inline-flex items-center gap-2" href="#interactive-demo">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Try Interactive Demo</span>
+</a>
+</div>
+<div class="pt-6 flex flex-wrap items-center gap-6 text-xs text-on-primary/75">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">verified_user</span>
+              100% Verified Identity
+            </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">lock</span>
+              Privacy-First Processing
+            </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">timer</span>
+              Sub-Second Triage
+            </span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div></main><footer class="w-full bg-inverse-surface text-inverse-on-surface pt-16 pb-12 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 pb-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="TAASKIO Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight uppercase text-inverse-on-surface">TAASKIO</span></div><p class="text-xs font-bold tracking-widest text-inverse-primary uppercase">CONNECT • EMPOWER • GROW</p><p class="text-sm text-inverse-on-surface/80 leading-relaxed max-w-sm">Connecting Skills. Empowering People. Creating Opportunities. India's trusted on-demand marketplace for verified home, industrial, and business professionals.</p><div class="flex items-center gap-3 pt-2 text-inverse-on-surface/70"><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">public</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">mail</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">phone_in_talk</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">share</span></div></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">16 Services</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Home &amp; Property</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Real Estate &amp; Legal</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Construction</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">PG &amp; Rent Spaces</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Lifestyle &amp; Concierge</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Business &amp; Finance</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Healthcare &amp; Care</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Transport &amp; Logistics</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">IT &amp; Digital Services</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Education &amp; Training</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Events &amp; Entertainment</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Emergency Services</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Beauty &amp; Wellness</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Automobile &amp; EV</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Farm &amp; Agriculture</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Food &amp; Catering</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Company</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">About TAASKIO</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">Meet Founder</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">Leadership Team</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Careers &amp; Culture</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Newsroom &amp; Press</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Impact Initiatives</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Contact Support</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Platform</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="smart-assist" href="#">Smart Assist AI</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="family-care" href="#">Family Care Promise</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="family-care" href="#">Remote City Booking</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Trust &amp; Safety Protocol</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Verification 7-Step</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="locations" href="#">Cities &amp; Locations</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="professionals" href="#">Join as Partner</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Legal &amp; Safety</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" href="#">Privacy Policy</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Terms of Service</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Safety Standards</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Grievance Officer</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Trust &amp; Integrity</a></li><li><div class="mt-3 p-3 rounded-lg bg-inverse-surface/80 border border-outline-variant/20"><span class="flex items-center gap-1.5 text-error-container font-semibold text-xs"><span class="material-symbols-outlined text-[16px]">emergency</span>National Emergency: 112</span><p class="text-[11px] text-inverse-on-surface/60 mt-1 leading-normal">For urgent life, fire, or physical security emergencies, contact national responders directly.</p></div></li></ul></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-inverse-on-surface/60"><p>© 2025 TAASKIO Technologies Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-6"><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">verified</span>ISO Certified Operations</span><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">shield</span>100% Insured Bookings</span></div></div></div></footer></body></html>

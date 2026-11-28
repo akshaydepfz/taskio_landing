@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>TAASKIO — Technology-Enabled Service Marketplace</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#6750a4", "surface": "#fdf7ff", "on-secondary": "#ffffff", "surface-container-lowest": "#ffffff", "surface-container-low": "#f8f2fa", "error": "#ba1a1a", "primary": "#4f378a", "secondary-fixed-dim": "#cdc0e9", "on-tertiary-fixed-variant": "#594400", "inverse-on-surface": "#f5eff7", "inverse-primary": "#cfbcff", "on-error-container": "#93000a", "on-error": "#ffffff", "tertiary-fixed": "#ffdf93", "on-surface-variant": "#494551", "on-tertiary-fixed": "#241a00", "surface-container-high": "#ece6ee", "tertiary": "#765b00", "on-primary-container": "#e0d2ff", "on-secondary-fixed-variant": "#4b4263", "surface-container-highest": "#e6e0e9", "on-secondary-container": "#645a7d", "on-tertiary-container": "#503d00", "tertiary-container": "#c9a74d", "secondary": "#63597c", "inverse-surface": "#322f35", "tertiary-fixed-dim": "#e7c365", "outline": "#7a7582", "on-primary": "#ffffff", "background": "#fdf7ff", "surface-dim": "#ded8e0", "primary-fixed": "#e9ddff", "secondary-fixed": "#e9ddff", "secondary-container": "#e1d4fd", "on-tertiary": "#ffffff", "surface-variant": "#e6e0e9", "on-primary-fixed-variant": "#4f378a", "error-container": "#ffdad6", "primary-container": "#6750a4", "surface-bright": "#fdf7ff", "surface-container": "#f2ecf4", "outline-variant": "#cbc4d2", "on-background": "#1d1b20", "on-primary-fixed": "#22005d", "primary-fixed-dim": "#cfbcff", "on-surface": "#1d1b20", "on-secondary-fixed": "#1f1635" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": {}, "fontFamily": { "headline": [ "Public Sans" ], "display": [ "Public Sans" ], "body": [ "Public Sans" ], "label": [ "Public Sans" ] }, "fontSize": {} } } }</script></head><body class="bg-surface font-body text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-3 shrink-0"><img alt="TAASKIO Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight text-on-surface uppercase">TAASKIO</span></div><nav class="hidden xl:flex items-center gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors" data-path="home" href="#">Home</a><div class="relative group"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface inline-flex items-center gap-1 transition-colors" data-path="services" href="#">Services<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></a><div class="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[760px] bg-surface-container-lowest rounded-xl shadow-2xl p-6 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"><div class="flex items-center justify-between pb-3 mb-4 bg-surface-container-low px-4 py-2 rounded-lg"><span class="text-xs font-semibold text-primary uppercase tracking-wider">16 Core Service Verticals</span><span class="text-xs text-on-surface-variant">Verified Experts Across India</span></div><div class="grid grid-cols-4 gap-3 text-xs"><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Home &amp; Property</div><div class="text-[11px] text-on-surface-variant mt-0.5">Plumbing, electrical, deep repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Real Estate</div><div class="text-[11px] text-on-surface-variant mt-0.5">Legal audit, registration, agent</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Construction</div><div class="text-[11px] text-on-surface-variant mt-0.5">Contractors, masonry, designs</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">PG &amp; Rent</div><div class="text-[11px] text-on-surface-variant mt-0.5">Verified stays, shared spaces</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Lifestyle</div><div class="text-[11px] text-on-surface-variant mt-0.5">Personal stylist, concierge, fitness</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Business Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">Accounting, audits, corporate tax</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Farm &amp; Agriculture</div><div class="text-[11px] text-on-surface-variant mt-0.5">Agronomists, soil care, machinery</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Healthcare</div><div class="text-[11px] text-on-surface-variant mt-0.5">Home nurses, eldercare, physio</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Transport &amp; Logistics</div><div class="text-[11px] text-on-surface-variant mt-0.5">Movers, freight, intra-city transit</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">IT &amp; Digital</div><div class="text-[11px] text-on-surface-variant mt-0.5">Hardware setup, cloud, cyber fix</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Education &amp; Training</div><div class="text-[11px] text-on-surface-variant mt-0.5">Tutors, skill training, mentoring</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Events &amp; Entertainment</div><div class="text-[11px] text-on-surface-variant mt-0.5">Planners, sound engineers, hosts</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Emergency Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">24/7 lockout, crisis response</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Beauty &amp; Wellness</div><div class="text-[11px] text-on-surface-variant mt-0.5">Salon at home, spa, skincare</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Automobile</div><div class="text-[11px] text-on-surface-variant mt-0.5">Roadside mechanics, EV repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="services" href="#"><div class="font-medium text-on-surface">Food &amp; Beverages</div><div class="text-[11px] text-on-surface-variant mt-0.5">Chefs on demand, caterers</div></a></div></div></div><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="smart-assist" href="#">Smart Assist</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="trust-safety" href="#">Trust &amp; Safety</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="family-care" href="#">Family Care</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="locations" href="#">Cities</a><a aria-current="page" class="px-3 py-2 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="about" href="#">About Us</a></nav><div class="flex items-center gap-3 shrink-0"><div class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface-variant"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span>Bengaluru, Karnataka</span><span class="material-symbols-outlined text-[14px]">arrow_drop_down</span></div><a class="px-3.5 py-2 text-xs font-semibold text-primary hover:text-on-surface transition-colors" href="#">Login</a><a class="px-4 py-2 rounded-lg bg-primary text-on-primary text-xs font-bold shadow-[0_1px_8px_rgba(0,0,0,0.04)] hover:bg-primary-container hover:text-on-primary-container transition-all" data-path="professionals" href="#">Join as a Professional</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Section 01: Premium Corporate Hero -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest py-20 lg:py-28">
+<div class="absolute inset-0 pointer-events-none opacity-40 bg-[radial-gradient(#4f378a_1px,transparent_1px)] [background-size:24px_24px]"></div>
+<div class="relative max-w-7xl mx-auto px-6 lg:px-12 flex flex-col lg:flex-row items-center justify-between gap-14">
+<div class="flex-1 max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-widest uppercase mb-6 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+          OUR STORY • TECHNOLOGY WITH PURPOSE
+        </div>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-headline font-extrabold text-on-surface tracking-tight leading-[1.1] mb-6">
+          Building a World Where <span class="text-primary underline decoration-tertiary-container decoration-wavy decoration-2 underline-offset-8">Every Skill</span> Has an Opportunity.
+        </h1>
+<p class="text-lg lg:text-xl text-on-surface-variant leading-relaxed mb-8 font-normal">
+          TAASKIO is a technology-enabled service platform envisioned to connect skilled professionals, customers, families and businesses through one unified digital ecosystem.
+        </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="px-7 py-3.5 rounded-xl bg-primary text-on-primary font-bold text-sm shadow-md hover:bg-primary-container hover:text-on-primary-container transition-all flex items-center gap-2" href="#mission">
+            Discover Our Mission
+            <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="px-7 py-3.5 rounded-xl bg-surface-container-high text-on-surface font-bold text-sm shadow-sm hover:bg-surface-container-highest transition-all flex items-center gap-2" href="#founder">
+            Meet the Founder
+            <span class="material-symbols-outlined text-[18px]">person</span>
+</a>
+</div>
+<div class="grid grid-cols-3 gap-6 pt-10 mt-10 border-t border-outline-variant/30">
+<div>
+<div class="text-2xl lg:text-3xl font-black text-primary font-headline">16+</div>
+<div class="text-xs text-on-surface-variant font-medium mt-1">Core Service Verticals</div>
+</div>
+<div>
+<div class="text-2xl lg:text-3xl font-black text-primary font-headline">Pan-India</div>
+<div class="text-xs text-on-surface-variant font-medium mt-1">Urban &amp; Tier-2/3 Reach</div>
+</div>
+<div>
+<div class="text-2xl lg:text-3xl font-black text-primary font-headline">Global</div>
+<div class="text-xs text-on-surface-variant font-medium mt-1">Architecture Ready</div>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full relative">
+<div class="relative w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Editorial portrait of diverse Indian professionals standing confidently in a modern architectural atrium. An IT software engineer holding a tablet, a registered female healthcare nurse in scrubs, a civil site engineer in a safety helmet, a vocational culinary chef in uniform, and a modern technician with equipment. High-contrast cinematic lighting with sophisticated navy, emerald and warm gold ambient reflections, capturing professional dignity and collaborative pride." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvPSZLb5WL44jLYtbyKL4L3VZgQ8SmQXo7RK1MHq1F-za-R1VcgBYzYE7qPHUlC-YrAaxuH7bOR2R9IfWR_qebdLra8I7IZ0m91nVluM7yxLlpOXZHu2JaI6yHq4L9biID2kcXZTvale8zLR24kx49KGWqlqfGCbZaebN6L7scRRGNTZqpwLtbDFGsWQaf5CZSXNB0rohZja3xp1ETZx1Cd_WLha-s4az1nn3T8IM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex items-end p-8">
+<div class="text-inverse-on-surface">
+<span class="text-xs font-bold uppercase tracking-widest text-tertiary-fixed">Unified Ecosystem</span>
+<p class="text-sm font-semibold mt-1">Dignified recognition, direct discovery, and technology-backed trust for everyday experts.</p>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-5 rounded-2xl shadow-xl flex items-center gap-4 max-w-xs backdrop-blur-md">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container/30 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[28px]">verified_user</span>
+</div>
+<div>
+<div class="text-xs font-bold uppercase text-on-surface-variant tracking-wider">Verification Model</div>
+<div class="text-sm font-extrabold text-on-surface">7-Layer Skill &amp; Identity Verification</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 02: Why TAASKIO Exists -->
+<section class="w-full bg-surface-container-low py-20 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="max-w-3xl mb-14">
+<div class="text-xs font-bold uppercase tracking-widest text-primary mb-3">The Structural Challenge</div>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-headline font-extrabold text-on-surface tracking-tight">
+          A Simple Problem. A Powerful Vision.
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7 space-y-6 text-on-surface-variant leading-relaxed text-base lg:text-lg">
+<p>
+            Across India, millions of master craftsmen, healthcare workers, maintenance technicians, educators, and service specialists possess remarkable trade mastery. Yet, the vast majority remain trapped in informal, fragmented word-of-mouth referral loops. Their visibility is restricted to immediate neighborhoods, their income fluctuates unpredictably, and their true professional reputation lacks formal verification.
+          </p>
+<p>
+            Simultaneously, families, growing households, and commercial enterprises struggle daily with an equally severe dilemma: the inability to quickly discover verified, accountable, and transparently priced skilled talent when they need it most.
+          </p>
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm space-y-2">
+<span class="text-xs font-bold tracking-widest uppercase text-tertiary">The Digital Highway</span>
+<p class="text-sm lg:text-base font-semibold text-on-surface">
+              TAASKIO was founded to eliminate this structural friction. We build the intelligent infrastructure that formalizes informal professions, safeguards customer experiences, and bridges India's skilled workforce with modern digital opportunity.
+            </p>
+</div>
+</div>
+<div class="lg:col-span-5 grid grid-cols-1 gap-4">
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="p-3 rounded-xl bg-error-container text-on-error-container shrink-0">
+<span class="material-symbols-outlined text-[24px]">call_split</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-surface text-base">Informal Fragmentation</h3>
+<p class="text-xs text-on-surface-variant mt-1 leading-normal">
+                Skilled labor isolated without verified credential histories, leaving pricing arbitrary and discovery erratic.
+              </p>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="p-3 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed shrink-0">
+<span class="material-symbols-outlined text-[24px]">troubleshoot</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-surface text-base">Asymmetric Trust</h3>
+<p class="text-xs text-on-surface-variant mt-1 leading-normal">
+                Households and organizations risk safety and capital on unvetted service personnel without guarantee mechanisms.
+              </p>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-primary text-on-primary shadow-md flex items-start gap-4">
+<div class="p-3 rounded-xl bg-on-primary/10 text-on-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">hub</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-primary text-base">The TAASKIO Bridge</h3>
+<p class="text-xs text-on-primary-container mt-1 leading-normal">
+                An integrated platform engineering transparent contracts, identity checks, and real-time algorithmic matching across 16 categories.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 03 & 04: Mission & Vision -->
+<section class="w-full bg-surface py-20 lg:py-24" id="mission">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<!-- Mission Banner -->
+<div class="w-full p-8 lg:p-12 rounded-3xl bg-surface-container-highest shadow-sm mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
+<div>
+<span class="text-xs font-extrabold uppercase tracking-widest text-primary">Core Purpose</span>
+<h3 class="text-2xl sm:text-3xl font-headline font-black text-on-surface mt-1">
+            Connecting Skills. Empowering People. Creating Opportunities.
+          </h3>
+</div>
+<div class="shrink-0 flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-container-lowest text-primary text-xs font-bold uppercase tracking-wider shadow-sm">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+          Empowering 100,000+ Specialists
+        </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Mission Card -->
+<div class="p-8 lg:p-12 rounded-3xl bg-surface-container-lowest shadow-md flex flex-col justify-between">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed text-primary flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-[32px]">flag</span>
+</div>
+<div class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Our Mission</div>
+<h4 class="text-xl sm:text-2xl font-headline font-bold text-on-surface leading-tight mb-4">
+              Accessible, Verified Technology for Every Professional.
+            </h4>
+<p class="text-on-surface-variant leading-relaxed text-sm sm:text-base">
+              To build an accessible, technology-enabled ecosystem that connects customers with skilled professionals, supports professional opportunities, and simplifies everyday service discovery with transparency and institutional trust.
+            </p>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/30 flex items-center justify-between text-xs font-semibold text-on-surface-variant">
+<span>Customer Simplicity</span>
+<span>•</span>
+<span>Professional Mobility</span>
+<span>•</span>
+<span>Equitable Discovery</span>
+</div>
+</div>
+<!-- Vision Card -->
+<div class="p-8 lg:p-12 rounded-3xl bg-primary text-on-primary shadow-md flex flex-col justify-between">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-white/10 text-on-primary flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-[32px]">visibility</span>
+</div>
+<div class="text-xs font-bold uppercase tracking-widest text-tertiary-fixed mb-2">Our Vision</div>
+<h4 class="text-xl sm:text-2xl font-headline font-bold text-on-primary leading-tight mb-4">
+              One Connected Ecosystem. Endless Possibilities.
+            </h4>
+<p class="text-on-primary-container leading-relaxed text-sm sm:text-base">
+              To create a future where valuable skills are more visible, professional opportunities are more accessible, and communities across urban, semi-urban, and rural areas can instantly connect with the verified expertise they need.
+            </p>
+</div>
+<div class="mt-8 pt-6 border-t border-on-primary/20 flex items-center justify-between text-xs font-semibold text-on-primary/80">
+<span>Visible Mastery</span>
+<span>•</span>
+<span>Cross-Region Access</span>
+<span>•</span>
+<span>Sustainable Livelihoods</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 05: MEET OUR FOUNDER (The most prestigious, visually refined section) -->
+<section class="w-full bg-surface-container-low py-24 lg:py-32 relative overflow-hidden" id="founder">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="inline-block text-xs font-extrabold uppercase tracking-widest text-primary bg-primary-fixed px-3 py-1 rounded-full mb-3">Executive Leadership</span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-headline font-extrabold text-on-surface tracking-tight">
+          Meet Our Founder
+        </h2>
+<div class="w-16 h-1 bg-tertiary-container mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="p-8 sm:p-12 lg:p-16 rounded-3xl bg-surface-container-lowest shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Left: Founder Portrait -->
+<div class="lg:col-span-5 flex flex-col items-center">
+<div class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Distinguished executive studio portrait of Indian technology entrepreneur Kundarapu Kartheek, founder of TAASKIO. Dressed in professional tailored navy blazer with an open collar shirt, seated upright with a warm, composed and visionary expression. Subtle studio backdrop with refined emerald and warm ivory ambient highlights, representing leadership, technological innovation, and international executive caliber." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUYAQpMGzsLHJ5k36HvoCAGBkWqD3f5DUXu6zYVxs4VwJREegEOBthpxkfGAR8ZyOpVAeVv487FcW__hOI9LbDIhrldOYlZ-qhrFuxLcMpR4MzdVm2wyC3PZmf4UEOIaYBuPvdxh5rZvDx5JIGvJuSy-BQNZCvyjUtKGj3idbm_n9oJcktq8HN0ztcftA7gdTkXo1hrubMCjQ1JV5Vrz8nmkfhjiMkg8IppmVdcW0"/>
+<div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent p-6 text-inverse-on-surface">
+<div class="text-lg font-headline font-bold">Kundarapu Kartheek</div>
+<div class="text-xs text-tertiary-fixed font-medium">Founder &amp; Chief Executive Officer</div>
+</div>
+</div>
+<div class="mt-6 flex items-center justify-center gap-4 text-xs font-semibold text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">public</span>UK &amp; India Operations</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-primary">school</span>Univ. of Greenwich</span>
+</div>
+</div>
+<!-- Right: Professional Profile & Narrative -->
+<div class="lg:col-span-7 flex flex-col justify-center space-y-6">
+<div>
+<h3 class="text-3xl sm:text-4xl font-headline font-black text-on-surface tracking-tight">
+              KUNDARAPU KARTHEEK
+            </h3>
+<p class="text-sm font-bold text-primary tracking-wide uppercase mt-1">
+              Founder — TAASKIO
+            </p>
+</div>
+<!-- Additional Roles Badge Panel -->
+<div class="p-4 rounded-2xl bg-surface-container space-y-2">
+<div class="text-xs font-bold uppercase tracking-wider text-on-surface-variant">Executive Appointments:</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-semibold text-on-surface">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary shrink-0"></span>
+<span>Founder &amp; CEO — KrishAlign Private Limited, India</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary shrink-0"></span>
+<span>Managing Director — KrishAlign Ltd, United Kingdom</span>
+</div>
+</div>
+</div>
+<div class="inline-flex flex-wrap items-center gap-2 text-xs font-bold tracking-wider text-secondary uppercase">
+<span class="px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed">Entrepreneur</span>
+<span class="px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed">Innovator</span>
+<span class="px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed">Business Leader</span>
+<span class="px-2.5 py-1 rounded bg-secondary-fixed text-on-secondary-fixed">Technology Visionary</span>
+</div>
+<!-- Editorial Biography -->
+<div class="space-y-4 text-on-surface-variant leading-relaxed text-sm sm:text-base font-normal">
+<p>
+              Kundarapu Kartheek is an Indian entrepreneur and founder of TAASKIO, a technology-driven platform envisioned to connect skilled professionals, customers, and businesses through one unified digital ecosystem.
+            </p>
+<p>
+              Originally from Madanapalle, Andhra Pradesh, Kartheek pursued postgraduate studies in Agriculture for Sustainable Development at the University of Greenwich, United Kingdom. His international educational experience, cross-border business execution, and direct exposure to real-world infrastructure challenges have shaped his ambition to develop practical, accessible, and scalable digital solutions.
+            </p>
+<p>
+              As Founder and CEO of KrishAlign Private Limited in India and Managing Director of KrishAlign Ltd in the United Kingdom, Kartheek has spearheaded international commercial initiatives spanning innovation, corporate governance, and technology deployments.
+            </p>
+<p>
+              His vision extends beyond any single industrial boundary. He believes digital technology should simplify everyday life, democratize access to economic opportunities, and empower skilled individuals to build dignified, sustainable livelihoods. This conviction is the core pillar behind TAASKIO — an ambitious service ecosystem engineered to connect professionals with customers across 16 service categories, spanning from villages and regional towns to major metropolitan hubs.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 06: The Inspiration Behind TAASKIO -->
+<section class="w-full bg-surface py-20 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col lg:flex-row items-end justify-between gap-6 mb-16">
+<div class="max-w-2xl">
+<div class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Everyday Human Mastery</div>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface tracking-tight">
+            Connecting Human Skills With Real Opportunities.
+          </h2>
+</div>
+<p class="max-w-md text-sm text-on-surface-variant leading-relaxed">
+          Talent and craftsmanship exist across every pincode of the country, yet institutional visibility and structured platforms have historically remained concentrated within tier-1 metros. TAASKIO decentralizes opportunity.
+        </p>
+</div>
+<!-- Diverse Professions Showcase Mosaic -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-6">
+<div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Professional Indian electrician installing high-voltage switchboard diagnostics with precise digital instruments, wearing safety goggles and protective gear. Clean modern architectural context with warm natural ambient light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmlVkJGVyWKhtaYNUsgTCu8S63Gm5qnHfzdi1nsCqP8DAQ2T1ymkjAxnKEwmUM5UgsRA4jzNOzbsU2QkBZPBfgrfJr1VCKHFGvLROC3mVPJICkZXCpGkeZG63wwTqCl0tyZy9ZLorDLnqqnMcH8tNo_Qhc4b1iNqm6kx6MlnNfiPBxx3UwuklSub8KCyfya-QC5-8yx5KkYLN9e_XVsgofVBDPMb53tPiYeja0vE8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent flex flex-col justify-end p-4">
+<span class="text-xs font-bold text-tertiary-fixed">Home Infrastructure</span>
+<span class="text-sm font-bold text-inverse-on-surface">Certified Technicians</span>
+</div>
+</div>
+<div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Indian home healthcare nurse holding a stethoscope and reviewing biometric health readouts on a clean tablet device, caring for an elderly patient with gentle professional confidence. Soft daylight, clinical purity, professional empathy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRnmJFT-M_KEb18ZVJiYk2BMZmcs-2JUoUmCDf8FJSZH-PXAuEFn2aO_trzF7FKz--j8y_ycgQ_uEsXsROwl1ytsDg9pKQncHjOxfKKIjpxnm6C5gRVWvNe9VXeOYcWBqvn-9SMP6W1LycRkkiQ5YlgrdfdlQ3ccVOWJmPJ7qaXcxiiRQTOuC7yFI9BH0NiwZX-gA7SXZvih56Rx5XxoqLId4QIr92cSqr1gZbd08"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent flex flex-col justify-end p-4">
+<span class="text-xs font-bold text-tertiary-fixed">Care &amp; Wellness</span>
+<span class="text-sm font-bold text-inverse-on-surface">Specialized Nurses</span>
+</div>
+</div>
+<div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Young professional female educator and mathematics tutor conducting an interactive coaching session using a digital touchscreen board in a well-lit contemporary classroom environment. Engaging, inspiring, focused." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS0DJutXJKr382lAoQOa5myn7xWbgvI_eb4wj4x3xMYZTubanxUeuuAjlJFTxo7i2MlwDdAK4fw8ij55TJK7cnfh_MABckjL27L3xpC78Q2ogBeE4YQk9rRsclFjiO52CIn2GKVrZwncHe6WwMBu6CWhkjyMoT4rDzMXhmCCnn7iuBdZVQjm240j_77aHuq1rRF4nF87QKypmyR79W6apiswfk5nm-tBFcDiEFTak"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent flex flex-col justify-end p-4">
+<span class="text-xs font-bold text-tertiary-fixed">Education &amp; Growth</span>
+<span class="text-sm font-bold text-inverse-on-surface">Verified Educators</span>
+</div>
+</div>
+<div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Expert software engineer and systems architect in a minimalist tech workspace debugging code across multiple monitors with clean lines, representing TAASKIO's digital core infrastructure. Modern, high-technology ambiance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZkJDEAX9MwJgrWRtTmuzyeHMLzL1PwRZWURg0A5jiBMkoLWhiOpGcjaw9OYN9OBHNPGcVdPG3BylTmaPAVIQpmrCRsxQi2NUoatgSX80VzzRoRkXsNV1Tpv2VoGrZoCjfinNPSr5nrhqfjmKgksIx16A5GPPALjO108JHDMHqgEh6jDpUaBzwUunsxpvpNyfXZ6OoF_KiJm4ld74Q0cQHg3vdjT3KHSiewEGQJoY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-transparent to-transparent flex flex-col justify-end p-4">
+<span class="text-xs font-bold text-tertiary-fixed">Digital Solutions</span>
+<span class="text-sm font-bold text-inverse-on-surface">Software &amp; Cloud Fix</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 07: Entrepreneurship and Leadership -->
+<section class="w-full bg-surface-container-low py-20 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Foundational Pillars</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface tracking-tight mt-1">
+          Entrepreneurship &amp; Leadership Principles
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[28px]">language</span>
+</div>
+<div class="text-xs font-bold uppercase tracking-widest text-tertiary mb-2">Cross-Border Vision</div>
+<h3 class="text-xl font-headline font-bold text-on-surface mb-3">Global Business Execution</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+            Coordinating business operations between KrishAlign Private Limited in India and KrishAlign Ltd in the United Kingdom has cultivated a deep understanding of corporate compliance, international scalability, and cross-cultural technological design.
+          </p>
+</div>
+<!-- Card 2 -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-secondary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[28px]">psychology</span>
+</div>
+<div class="text-xs font-bold uppercase tracking-widest text-tertiary mb-2">Human-Centric Engineering</div>
+<h3 class="text-xl font-headline font-bold text-on-surface mb-3">Purposeful Innovation</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+            Technology is never built for novelty alone. At TAASKIO, innovation means creating intuitive algorithms, zero-friction mobile workflows, and low-bandwidth accessibility so even non-tech-savvy workers can secure continuous bookings.
+          </p>
+</div>
+<!-- Card 3 -->
+<div class="p-8 rounded-3xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[28px]">workspace_premium</span>
+</div>
+<div class="text-xs font-bold uppercase tracking-widest text-tertiary mb-2">Economic Inclusivity</div>
+<h3 class="text-xl font-headline font-bold text-on-surface mb-3">Opportunity Creation</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+            By shifting manual service workers from unregulated commission cuts into direct, transparent digital marketplaces, TAASKIO protects the earnings of professionals while guaranteeing accountability and safety for households.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 08: Founder's Message -->
+<section class="w-full bg-surface py-20 lg:py-24">
+<div class="max-w-5xl mx-auto px-6 lg:px-12">
+<div class="relative p-10 sm:p-14 lg:p-20 rounded-3xl bg-inverse-surface text-inverse-on-surface shadow-2xl overflow-hidden">
+<!-- Subtle Ambient Gold Glow -->
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-tertiary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+<span class="font-headline text-6xl sm:text-8xl text-tertiary-fixed select-none leading-none block mb-6">“</span>
+<blockquote class="text-xl sm:text-2xl lg:text-3xl font-headline font-medium leading-relaxed tracking-tight text-inverse-on-surface/95 mb-8">
+          Every person has a skill. Every skill has value. Every opportunity can change a life. My vision for TAASKIO is to connect people with the right skills, empower professionals and create opportunities that reach every community.
+        </blockquote>
+<div class="flex items-center gap-4 border-t border-inverse-on-surface/10 pt-8">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-headline font-black text-lg">
+            KK
+          </div>
+<div>
+<div class="text-base font-bold text-inverse-on-surface">Kundarapu Kartheek</div>
+<div class="text-xs text-tertiary-fixed uppercase tracking-wider font-semibold">Founder, TAASKIO</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 09: Technology With Human Purpose (Interactive & Visual Ecosystem Map) -->
+<section class="w-full bg-surface-container-low py-20 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">System Architecture</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface tracking-tight mt-1">
+          Technology With Human Purpose
+        </h2>
+<p class="text-sm text-on-surface-variant mt-3">
+          How our digital layer seamlessly orchestrates high-trust relationships between diverse stakeholders across India.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Column 1: Providers & Demand -->
+<div class="space-y-6">
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="p-3 rounded-xl bg-primary-fixed text-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">engineering</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-base">Skilled Professionals</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+                Vetted tradespeople, verified practitioners, and enterprise technicians with guaranteed instant payouts and reputational scores.
+              </p>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="p-3 rounded-xl bg-secondary-fixed text-secondary shrink-0">
+<span class="material-symbols-outlined text-[24px]">family_restroom</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-base">Customers &amp; Families</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+                Single-tap booking, transparent standardized rate cards, live geolocation tracking, and complete household safety coverage.
+              </p>
+</div>
+</div>
+</div>
+<!-- Column 2: Digital Core Engine -->
+<div class="p-8 rounded-3xl bg-primary text-on-primary shadow-md flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-white/10 text-on-primary flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[28px]">neurology</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-widest text-tertiary-fixed">TAASKIO Engine</span>
+<h4 class="text-xl font-headline font-bold mt-1 mb-4">Smart Service Discovery</h4>
+<p class="text-xs text-on-primary-container leading-relaxed mb-6">
+              Autonomous matching algorithms evaluating geographic proximity, trade specialization, verified reviews, and real-time urgency.
+            </p>
+</div>
+<div class="space-y-3 pt-6 border-t border-on-primary/20 text-xs">
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">Smart Matching Latency</span>
+<span class="font-bold text-tertiary-fixed">&lt; 90 Seconds</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">Verification Standard</span>
+<span class="font-bold text-tertiary-fixed">ISO 27001 Ready</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-primary-container">Escrow Protection</span>
+<span class="font-bold text-tertiary-fixed">100% Insured</span>
+</div>
+</div>
+</div>
+<!-- Column 3: Commercial & Community Scope -->
+<div class="space-y-6">
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="p-3 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed shrink-0">
+<span class="material-symbols-outlined text-[24px]">corporate_fare</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-base">Businesses &amp; Enterprises</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+                Centralized facility maintenance, on-demand staff augmentation, audit-ready GST billing, and multi-location SLA compliance.
+              </p>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex items-start gap-4">
+<div class="p-3 rounded-xl bg-surface-container-highest text-on-surface shrink-0">
+<span class="material-symbols-outlined text-[24px]">location_city</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface text-base">Rural &amp; Urban Bridges</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+                Equalized marketplace discovery ensuring specialists in tier-2 and tier-3 towns enjoy the same economic tools as metro providers.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 10: India-First, Global Ambition -->
+<section class="w-full bg-surface py-20 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="p-8 sm:p-12 lg:p-16 rounded-3xl bg-surface-container-high shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary text-on-primary text-xs font-bold tracking-widest uppercase">
+            Scalable Blueprint
+          </div>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface tracking-tight">
+            India-First Depth. Global Scalability.
+          </h2>
+<p class="text-base text-on-surface-variant leading-relaxed">
+            TAASKIO's architecture has been engineered from Day One with modular microservices, multi-currency support, localization logic, and strict regulatory adaptability. While our immediate priority is empowering communities across India's vibrant states, our platform roadmap is designed to deploy seamlessly in high-demand international markets including the United Kingdom and the UAE.
+          </p>
+<div class="grid grid-cols-2 gap-4 pt-4">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="font-headline font-bold text-primary text-lg">Pan-India Core</div>
+<div class="text-xs text-on-surface-variant mt-1">Multi-lingual interface catering to 12 Indian regional languages.</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="font-headline font-bold text-primary text-lg">International Ready</div>
+<div class="text-xs text-on-surface-variant mt-1">GDPR &amp; international escrow compliance built natively.</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="w-full aspect-square rounded-2xl overflow-hidden shadow-xl bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Futuristic global connectivity map overlay on modern architecture. Subtle luminous lines connecting Bengaluru and Hyderabad with London and Dubai across an international operations center. Professional, visionary, high-technology aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAAZ3jImAo1-WDnBG_9Y1afvcqkkwdaQDiNqE46hGz2crL4M2BoDQ-TXS2ZysCSb2TtnDj0y0OnZ_0HugO4UGiPuO0ST_PwhRZ46IP1FM98He-WKwqQbClATMgeZxktoW15eDFxz7svlanEvDGgyCrgNdWlWGCizu81cDfcsG89cY4MCwh6dPByVLvz88dC8OxpnHFR0sZoqnzNY-0s6X3n-ODbckDOW56OFVsFNo"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 11: Core Values (5 Refined Cards) -->
+<section class="w-full bg-surface-container-low py-20 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Our Code of Conduct</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface tracking-tight mt-1">
+          Our Five Core Values
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+<!-- 1. Dignity of Work -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">handshake</span>
+</div>
+<span class="text-[10px] font-bold tracking-widest uppercase text-tertiary">01 / Foundation</span>
+<h4 class="font-headline font-bold text-on-surface text-base mt-1 mb-2">Dignity of Work</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Every legitimate profession deserves equal institutional respect, formal security, and fair compensation.
+            </p>
+</div>
+</div>
+<!-- 2. Trust and Transparency -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">format_image_left</span>
+</div>
+<span class="text-[10px] font-bold tracking-widest uppercase text-tertiary">02 / Integrity</span>
+<h4 class="font-headline font-bold text-on-surface text-base mt-1 mb-2">Trust &amp; Transparency</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              No hidden fees, no opaque algorithms. Open ratings, audited background checks, and clear communication.
+            </p>
+</div>
+</div>
+<!-- 3. Accessibility -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+</div>
+<span class="text-[10px] font-bold tracking-widest uppercase text-tertiary">03 / Equity</span>
+<h4 class="font-headline font-bold text-on-surface text-base mt-1 mb-2">Accessibility</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Designed to work gracefully on budget mobile phones in tier-3 towns, not just high-bandwidth flagship devices.
+            </p>
+</div>
+</div>
+<!-- 4. Innovation -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">lightbulb</span>
+</div>
+<span class="text-[10px] font-bold tracking-widest uppercase text-tertiary">04 / Progress</span>
+<h4 class="font-headline font-bold text-on-surface text-base mt-1 mb-2">Human Innovation</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Leveraging technology to resolve actual human frictions, simplifying discovery and guaranteeing safety.
+            </p>
+</div>
+</div>
+<!-- 5. Opportunity for Everyone -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[20px]">diversity_3</span>
+</div>
+<span class="text-[10px] font-bold tracking-widest uppercase text-tertiary">05 / Impact</span>
+<h4 class="font-headline font-bold text-on-surface text-base mt-1 mb-2">Universal Access</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+              Opening gates for self-employed practitioners to reach new clienteles without institutional barriers.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 12: Final Call to Action -->
+<section class="w-full bg-surface-container-lowest py-20 lg:py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="p-10 sm:p-14 lg:p-20 rounded-3xl bg-primary text-on-primary shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-10">
+<div class="max-w-2xl text-center lg:text-left">
+<span class="text-xs font-bold uppercase tracking-widest text-tertiary-fixed">Join The Movement</span>
+<h2 class="text-3xl sm:text-4xl lg:text-5xl font-headline font-black tracking-tight mt-2 mb-4">
+            The Future Is Built by People With Skills.
+          </h2>
+<p class="text-sm sm:text-base text-on-primary-container leading-relaxed">
+            Whether you are a certified specialist seeking direct discovery or a customer seeking trusted service expertise, TAASKIO is your unified digital ecosystem.
+          </p>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-4 shrink-0">
+<a class="px-6 py-3.5 rounded-xl bg-surface-container-lowest text-primary font-bold text-sm shadow-md hover:bg-surface-container-high transition-all" data-path="services" href="#">
+            Explore Our Services
+          </a>
+<a class="px-6 py-3.5 rounded-xl bg-tertiary-container text-on-tertiary-container font-bold text-sm shadow-md hover:bg-tertiary-fixed transition-all" data-path="professionals" href="#">
+            Become a TAASKIO Partner
+          </a>
+<a class="px-6 py-3.5 rounded-xl bg-on-primary/10 text-on-primary font-bold text-sm hover:bg-on-primary/20 transition-all" href="#">
+            Contact Us
+          </a>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-inverse-surface text-inverse-on-surface pt-16 pb-12 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 pb-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="TAASKIO Official Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight uppercase text-inverse-on-surface">TAASKIO</span></div><p class="text-xs font-bold tracking-widest text-inverse-primary uppercase">CONNECT • EMPOWER • GROW</p><p class="text-sm text-inverse-on-surface/80 leading-relaxed max-w-sm">Connecting Skills. Empowering People. Creating Opportunities. India's trusted on-demand marketplace for verified home, industrial, and business professionals.</p><div class="flex items-center gap-3 pt-2 text-inverse-on-surface/70"><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">public</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">mail</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">phone_in_talk</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">share</span></div></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">16 Services</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Home &amp; Property</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Real Estate &amp; Legal</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Construction</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">PG &amp; Rent Spaces</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Lifestyle &amp; Concierge</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Business &amp; Finance</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Healthcare &amp; Care</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Transport &amp; Logistics</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">IT &amp; Digital Services</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Education &amp; Training</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Events &amp; Entertainment</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Emergency Services</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Beauty &amp; Wellness</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Automobile &amp; EV</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Farm &amp; Agriculture</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="services" href="#">Food &amp; Catering</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Company</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">About TAASKIO</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">Meet Founder</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="about" href="#">Leadership Team</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Careers &amp; Culture</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Newsroom &amp; Press</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Impact Initiatives</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Contact Support</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Platform</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="smart-assist" href="#">Smart Assist AI</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="family-care" href="#">Family Care Promise</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="family-care" href="#">Remote City Booking</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Trust &amp; Safety Protocol</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Verification 7-Step</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="locations" href="#">Cities &amp; Locations</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="professionals" href="#">Join as Partner</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Legal &amp; Safety</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" href="#">Privacy Policy</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Terms of Service</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Safety Standards</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Grievance Officer</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="trust-safety" href="#">Trust &amp; Integrity</a></li><li><div class="mt-3 p-3 rounded-lg bg-inverse-surface/80 border border-outline-variant/20"><span class="flex items-center gap-1.5 text-error-container font-semibold text-xs"><span class="material-symbols-outlined text-[16px]">emergency</span>National Emergency: 112</span><p class="text-[11px] text-inverse-on-surface/60 mt-1 leading-normal">For urgent life, fire, or physical security emergencies, contact national responders directly.</p></div></li></ul></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-inverse-on-surface/60"><p>© 2025 TAASKIO Technologies Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-6"><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">verified</span>ISO Certified Operations</span><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">shield</span>100% Insured Bookings</span></div></div></div></footer></body></html>

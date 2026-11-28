@@ -542,8 +542,8 @@
 }
 
 .pro-chip.is-selected {
-  background: #006b29;
-  border-color: #006b29;
+  background: #6750a4;
+  border-color: #6750a4;
   color: #fff;
 }
 
@@ -577,12 +577,12 @@
   border: none;
   border-radius: 999px;
   padding: 0.95rem 1.25rem;
-  background: #006b29;
+  background: #4f378a;
   color: #fff;
   font-size: 1rem;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 8px 20px rgba(0, 80, 29, 0.25);
+  box-shadow: 0 8px 20px rgba(79, 55, 138, 0.25);
   transition: opacity 0.2s ease, transform 0.15s ease;
 }
 
@@ -743,7 +743,7 @@ body.pro-modal-open {
   margin-top: 2rem;
   padding: 1.25rem 1.5rem;
   border-radius: 1.5rem;
-  background: linear-gradient(135deg, #006b29 0%, #00501d 100%);
+  background: linear-gradient(135deg, #6750a4 0%, #4f378a 100%);
   color: #fff;
   display: flex;
   flex-wrap: wrap;
@@ -827,8 +827,12 @@ body.pro-modal-open {
 /* Hero (example_header layout) */
 .hero-glow {
   background:
-    radial-gradient(circle at 75% 20%, rgba(155, 247, 164, 0.28) 0%, rgba(248, 249, 255, 0) 65%),
-    #f8f9ff;
+    radial-gradient(circle at 75% 20%, rgba(103, 80, 164, 0.08) 0%, transparent 55%),
+    radial-gradient(circle at 20% 80%, rgba(17, 107, 69, 0.06) 0%, transparent 50%);
+}
+
+html {
+  scroll-padding-top: 5.5rem;
 }
 
 .arch-curve {

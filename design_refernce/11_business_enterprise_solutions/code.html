@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>TAASKIO — Technology-Enabled Service Marketplace</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary-container": "#503d00", "inverse-on-surface": "#f5eff7", "primary-fixed": "#e9ddff", "on-tertiary-fixed-variant": "#594400", "secondary-container": "#e1d4fd", "surface-container-low": "#f8f2fa", "on-secondary-fixed": "#1f1635", "background": "#fdf7ff", "surface-container-lowest": "#ffffff", "surface-container": "#f2ecf4", "surface-dim": "#ded8e0", "outline": "#7a7582", "on-error-container": "#93000a", "surface-tint": "#6750a4", "error-container": "#ffdad6", "on-surface": "#1d1b20", "on-secondary-fixed-variant": "#4b4263", "primary-container": "#6750a4", "inverse-primary": "#cfbcff", "on-error": "#ffffff", "on-primary-fixed-variant": "#4f378a", "error": "#ba1a1a", "inverse-surface": "#322f35", "on-secondary-container": "#645a7d", "surface-bright": "#fdf7ff", "on-primary": "#ffffff", "on-background": "#1d1b20", "surface": "#fdf7ff", "on-primary-fixed": "#22005d", "on-tertiary": "#ffffff", "on-tertiary-fixed": "#241a00", "surface-container-highest": "#e6e0e9", "tertiary-container": "#c9a74d", "secondary": "#63597c", "on-primary-container": "#e0d2ff", "surface-container-high": "#ece6ee", "tertiary": "#765b00", "surface-variant": "#e6e0e9", "on-secondary": "#ffffff", "primary": "#4f378a", "primary-fixed-dim": "#cfbcff", "on-surface-variant": "#494551", "tertiary-fixed": "#ffdf93", "tertiary-fixed-dim": "#e7c365", "outline-variant": "#cbc4d2", "secondary-fixed-dim": "#cdc0e9", "secondary-fixed": "#e9ddff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": {}, "fontFamily": { "headline": [ "Public Sans" ], "display": [ "Public Sans" ], "body": [ "Public Sans" ], "label": [ "Public Sans" ] }, "fontSize": {} } } }</script></head><body class="bg-surface font-body text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-3 shrink-0"><img alt="TAASKIO Official Logo with handshake emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight text-on-surface uppercase">TAASKIO</span></div><nav class="hidden xl:flex items-center gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="01-homepage" href="#">Home</a><div class="relative group"><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="02-explore-all-16-services" href="#">Services</a><div class="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[760px] bg-surface-container-lowest rounded-xl shadow-2xl p-6 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50"><div class="flex items-center justify-between pb-3 mb-4 bg-surface-container-low px-4 py-2 rounded-lg"><span class="text-xs font-semibold text-primary uppercase tracking-wider">16 Core Service Verticals</span><span class="text-xs text-on-surface-variant">Verified Experts Across India</span></div><div class="grid grid-cols-4 gap-3 text-xs"><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Home &amp; Property</div><div class="text-[11px] text-on-surface-variant mt-0.5">Plumbing, electrical, deep repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Real Estate</div><div class="text-[11px] text-on-surface-variant mt-0.5">Legal audit, registration, agent</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Construction</div><div class="text-[11px] text-on-surface-variant mt-0.5">Contractors, masonry, designs</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">PG &amp; Rent</div><div class="text-[11px] text-on-surface-variant mt-0.5">Verified stays, shared spaces</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Lifestyle</div><div class="text-[11px] text-on-surface-variant mt-0.5">Personal stylist, concierge, fitness</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Business Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">Accounting, audits, corporate tax</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Farm &amp; Agriculture</div><div class="text-[11px] text-on-surface-variant mt-0.5">Agronomists, soil care, machinery</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Healthcare</div><div class="text-[11px] text-on-surface-variant mt-0.5">Home nurses, eldercare, physio</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Transport &amp; Logistics</div><div class="text-[11px] text-on-surface-variant mt-0.5">Movers, freight, intra-city transit</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">IT &amp; Digital</div><div class="text-[11px] text-on-surface-variant mt-0.5">Hardware setup, cloud, cyber fix</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Education &amp; Training</div><div class="text-[11px] text-on-surface-variant mt-0.5">Tutors, skill training, mentoring</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Events &amp; Entertainment</div><div class="text-[11px] text-on-surface-variant mt-0.5">Planners, sound engineers, hosts</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Emergency Services</div><div class="text-[11px] text-on-surface-variant mt-0.5">24/7 lockout, crisis response</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Beauty &amp; Wellness</div><div class="text-[11px] text-on-surface-variant mt-0.5">Salon at home, spa, skincare</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Automobile</div><div class="text-[11px] text-on-surface-variant mt-0.5">Roadside mechanics, EV repair</div></a><a class="p-2.5 rounded-lg hover:bg-surface-container transition-colors" data-path="02-explore-all-16-services" href="#"><div class="font-medium text-on-surface">Food &amp; Beverages</div><div class="text-[11px] text-on-surface-variant mt-0.5">Chefs on demand, caterers</div></a></div></div></div><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="03-how-taaskio-works" href="#">How It Works</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="04-for-customers" href="#">For Customers</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="05-for-skilled-professionals" href="#">For Professionals</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="11-business-enterprise-solutions" href="#">Business</a><a class="px-3 py-2 text-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="10-about-taaskio-founder" href="#">About Us</a></nav><div class="flex items-center gap-3 shrink-0"><div class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low text-xs font-medium text-on-surface-variant cursor-pointer hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span><span>Bengaluru, Karnataka</span><span class="material-symbols-outlined text-[14px]">arrow_drop_down</span></div><a class="px-3.5 py-2 text-xs font-semibold text-primary hover:text-on-surface transition-colors" href="#">Login</a><a class="px-4 py-2 rounded-lg bg-[#00897b] hover:bg-[#00796b] text-on-primary text-xs font-bold shadow-[0_1px_8px_rgba(0,0,0,0.08)] transition-all" data-path="12-become-a-taaskio-partner" href="#">Become a Partner</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- 1. CINEMATIC CORPORATE HERO (Bleeds under shell header) -->
+<section class="relative w-full -mt-20 overflow-hidden bg-inverse-surface text-inverse-on-surface">
+<!-- Ambient Canvas & Background Image Layer -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center object-cover opacity-25 mix-blend-luminosity scale-105 transition-transform duration-1000 ease-out hover:scale-100" data-alt="Cinematic wide panoramic shot of Indian corporate executives, high-tech facilities engineers in hi-vis vests, logistics leaders, and software architects collaborating across a sleek glass-walled boardroom and advanced industrial innovation hub in Bengaluru. Rich natural daylight blended with soft champagne gold and deep emerald illumination, pristine architectural glass reflections, and sophisticated enterprise atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCAQuQq1W4PdMajiHd1SUXb-7OhPOPZYuDHGA4oQiih5Or9uxrZTDTK6PrqDiB3sD17hjGex0SXc5W38a6tMXxeZ5kDXnkkix8OLDXCeUyGJ9RPmAdywSO6Fq3dty_VcP374Zw6oek70GcAWfZ4mIwwMzK4JEdMMJRM-eT6_6niK3dxdJ-FTWYoZNki7juiGvhZICNYxTQKnwFJp0uT7192F7-H9EyRbJ91947tZMA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/85 to-transparent"></div>
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/20 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-10 right-0 w-[500px] h-[500px] rounded-full bg-tertiary-container/10 blur-3xl pointer-events-none"></div>
+<!-- Content Container -->
+<div class="relative max-w-7xl mx-auto px-6 lg:px-12 pt-36 pb-24 lg:pt-44 lg:pb-32 flex flex-col justify-between">
+<div class="max-w-3xl space-y-6">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-highest/30 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-pulse"></span>
+<span class="text-[11px] font-bold tracking-widest text-tertiary-fixed uppercase font-headline">Enterprise Grade Ecosystem</span>
+<span class="text-inverse-on-surface/40 text-xs">/</span>
+<span class="text-[11px] font-medium text-inverse-on-surface/80">Pan-India Deployment</span>
+</div>
+<h1 class="text-4xl sm:text-6xl lg:text-7xl font-headline font-extrabold tracking-tight text-surface-container-lowest leading-[1.08]">
+          Power Your Business With the <span class="bg-gradient-to-r from-tertiary-fixed via-surface-container-lowest to-inverse-primary bg-clip-text text-transparent">Right Skills.</span>
+</h1>
+<p class="text-base sm:text-xl text-inverse-on-surface/85 font-normal max-w-2xl leading-relaxed">
+          One connected ecosystem for business services, professional expertise and on-demand workforce requirements. Engineered for reliability, audited for compliance, and built to scale with India's growth.
+        </p>
+<div class="pt-4 flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2.5 px-8 py-4 rounded-xl bg-surface-container-lowest text-on-surface font-bold text-sm tracking-wide shadow-xl hover:bg-surface-container hover:scale-[1.02] transition-all" href="#enterprise-enquiry">
+<span>Explore Business Solutions</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-surface-container-highest/20 hover:bg-surface-container-highest/30 text-surface-container-lowest font-semibold text-sm backdrop-blur-sm transition-all" href="#enterprise-enquiry">
+<span class="material-symbols-outlined text-[18px]">chat_bubble_outline</span>
+<span>Talk to Our Team</span>
+</a>
+</div>
+</div>
+<!-- Key Visual Stats & Assurance Badges Bar -->
+<div class="mt-16 pt-8 grid grid-cols-1 sm:grid-cols-3 gap-6 bg-surface-container-highest/10 backdrop-blur-md rounded-2xl p-6 lg:p-8">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary-fixed text-[26px]">view_quilt</span>
+</div>
+<div>
+<div class="text-xl sm:text-2xl font-extrabold font-headline text-surface-container-lowest">16 Specialized</div>
+<div class="text-xs text-inverse-on-surface/70 uppercase tracking-wider font-medium">Integrated Verticals</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-inverse-primary text-[26px]">receipt_long</span>
+</div>
+<div>
+<div class="text-xl sm:text-2xl font-extrabold font-headline text-surface-container-lowest">Centralized SLA</div>
+<div class="text-xs text-inverse-on-surface/70 uppercase tracking-wider font-medium">Unified GST Billing</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary-fixed text-[26px]">hub</span>
+</div>
+<div>
+<div class="text-xl sm:text-2xl font-extrabold font-headline text-surface-container-lowest">Multi-Location</div>
+<div class="text-xs text-inverse-on-surface/70 uppercase tracking-wider font-medium">Autonomous Dispatch</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. BUSINESS SOLUTIONS BENTO GRID -->
+<section class="w-full py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<div class="inline-flex items-center gap-2 text-xs font-bold text-primary tracking-widest uppercase mb-3">
+<span class="material-symbols-outlined text-[16px]">domain</span>
+<span>Enterprise Offerings</span>
+</div>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface tracking-tight">
+            Integrated Solutions. Seamless Delivery.
+          </h2>
+</div>
+<p class="text-sm text-on-surface-variant max-w-md">
+          High-performance modular enterprise operations designed to absorb scale, enforce quality standards, and eradicate vendor fragmentation.
+        </p>
+</div>
+<!-- Bento Grid (6 visual cards) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1: Workforce & Staffing -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container-low shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-[380px]">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Diverse squad of skilled technical Indian workers, field electricians, technicians, and precision assembly specialists in pristine modern safety uniforms inspecting high-precision instruments in a bright industrial production facility." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDOKAMHSNqM3KqiKFMYzf_rziZUCA-t1c_MK2thFimHvDEROwviixZZURBVcPP0O6q1sPC27LT7km53bvItGgWCKQsGFzOpK0CYyJjK7WL6m8zW_rOFu-6daoKvI4VhobVXhi2dqGgcTpZGsAyCowPgcKtnG9BXi4Abj9_eq2VRe-3xsZT3Z2G0ME88t5z6PzG4Sn5E4gENo36VFjn9RyKrQuGGJRgWBmxxDA4vX4Y')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+<div class="relative p-6 flex justify-between items-start z-10">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-surface-container-lowest/90 text-on-surface backdrop-blur-md shadow-sm">
+              On-Demand &amp; Contract
+            </span>
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center text-surface-container-lowest group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+</div>
+</div>
+<div class="relative p-6 z-10 space-y-2">
+<h3 class="text-xl font-headline font-bold text-surface-container-lowest">Workforce &amp; Staffing</h3>
+<p class="text-xs text-inverse-on-surface/80 line-clamp-2">Scalable talent pipelines across technical, blue-collar, and operational roles with verified documentation.</p>
+<a class="inline-flex items-center gap-1.5 text-xs font-bold text-tertiary-fixed pt-2 group-hover:gap-2.5 transition-all" href="#enterprise-enquiry">
+<span>Explore Solutions</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 2: Property & Facility Management -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container-low shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-[380px]">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Modern architectural commercial glass skyscraper at sunset with professional facility management and HVAC control engineers examining telemetry dashboards in the central building lobby." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCifx2p02rbnQ7A0vuNt1T8CbwUnCCPZNA3bWPNplSM4audY584rpsM53Ka1TvmjWE-6F01T9L0rL5vUYrjtHLUAOjhxp2pX6cZgmW4Lnp6KEzKQ9lfjEmtudzmQ9K0E20EAZCfsulX8WCdRzhRfIyqG33VJdPpeVmzNDZpkxnFg0M7-JkKtD6TRqhCrkPJ8H-mJmexYrx_yX2wXQPXkTfmAhOxcefFGNZpUE1f7N8')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+<div class="relative p-6 flex justify-between items-start z-10">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-surface-container-lowest/90 text-on-surface backdrop-blur-md shadow-sm">
+              Facility Care
+            </span>
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center text-surface-container-lowest group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">apartment</span>
+</div>
+</div>
+<div class="relative p-6 z-10 space-y-2">
+<h3 class="text-xl font-headline font-bold text-surface-container-lowest">Property &amp; Facility Management</h3>
+<p class="text-xs text-inverse-on-surface/80 line-clamp-2">Preventive maintenance, industrial HVAC, housekeeping, and commercial real-estate auditing.</p>
+<a class="inline-flex items-center gap-1.5 text-xs font-bold text-tertiary-fixed pt-2 group-hover:gap-2.5 transition-all" href="#enterprise-enquiry">
+<span>Explore Solutions</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 3: Construction & Project Support -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container-low shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-[380px]">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Indian male and female civil engineers wearing white and yellow safety helmets reviewing digital blue prints on tablets and paper architectural schematics at a modern corporate building construction site." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAK-wa4JoDr4q3ZOAYQENqQbddEwPVpa5i0Ua6kRqVYxrK1OamQff3t3EXj6w04TyaHoMlg8vqv8nA398wQGDdTIr9PxK8lt-hBbnvFz7H_jG9ZNCLrbPL89odjCJl-Qaw8DDWS5fbM-KB0Yvp0Tztmbbiyh3cutsjZ_3nPD1A_sIai72oYjJWp41qvQTdeuTcBuHx44qcy24vg82QiAsX8Re2OdL6VquHsB8sLAs')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+<div class="relative p-6 flex justify-between items-start z-10">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-surface-container-lowest/90 text-on-surface backdrop-blur-md shadow-sm">
+              Infrastructure
+            </span>
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center text-surface-container-lowest group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">engineering</span>
+</div>
+</div>
+<div class="relative p-6 z-10 space-y-2">
+<h3 class="text-xl font-headline font-bold text-surface-container-lowest">Construction &amp; Project Support</h3>
+<p class="text-xs text-inverse-on-surface/80 line-clamp-2">Specialized contractors, civil supervisors, safety auditing, and rapid site staffing.</p>
+<a class="inline-flex items-center gap-1.5 text-xs font-bold text-tertiary-fixed pt-2 group-hover:gap-2.5 transition-all" href="#enterprise-enquiry">
+<span>Explore Solutions</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 4: IT & Digital Solutions -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container-low shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-[380px]">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Sharp contemporary enterprise software engineering team seated in front of curved multi-monitor setups, server rack lights glowing softly in a modern cyber-operations center in Hyderabad." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjCuAv2ff8z64ls3vbMjG-HnGwsw1wn9jknB9F6w7oEUquDD0NVKlJ8ipmnLuA2xUH24uvmN-UkY98Iw_CWHhaLrbHLqyWJuL8HJFZ5sSUcU5yA4s3x_OFfZq46aGFsUdy2EOg05sI46PSN5NJPeBz36NeqlV3v74S3oksIGeIoCV7CaxWl_hbXr2lT5hS6zhV3YL_Lxoq-68dRjI3x4PT2xfyXzjMdQmqhkaG4mI')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+<div class="relative p-6 flex justify-between items-start z-10">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-surface-container-lowest/90 text-on-surface backdrop-blur-md shadow-sm">
+              Digital Infra
+            </span>
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center text-surface-container-lowest group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">terminal</span>
+</div>
+</div>
+<div class="relative p-6 z-10 space-y-2">
+<h3 class="text-xl font-headline font-bold text-surface-container-lowest">IT &amp; Digital Solutions</h3>
+<p class="text-xs text-inverse-on-surface/80 line-clamp-2">Enterprise hardware rollouts, secure networking, IoT deployments, and round-the-clock desk support.</p>
+<a class="inline-flex items-center gap-1.5 text-xs font-bold text-tertiary-fixed pt-2 group-hover:gap-2.5 transition-all" href="#enterprise-enquiry">
+<span>Explore Solutions</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 5: Transport & Logistics -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container-low shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-[380px]">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Clean corporate logistics dispatch center with organized EV delivery vans lined outside, logistics operators using handheld barcode terminals inside an expansive high-bay warehouse." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQThuIp2A2GviHn9D1xaJXElpQAnofRee1DiOAlJfEvuNZTBAqrzfNkWG9CXQHxa5J60hIV7GtmF9d2wi1D1GtUcxhow_qOBoWfExZk19gHMYStYFilXvL0Q4HYuunLxbX8f9UOCaOeEloa5vxzEm6yoMnPFZmnRSjZCAgIK3EDPcAru_xvVlIVpe6X_PXv5CvUSNTeza0Cmefby4WjgsB1MK-Urof9EcywlPooLs')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+<div class="relative p-6 flex justify-between items-start z-10">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-surface-container-lowest/90 text-on-surface backdrop-blur-md shadow-sm">
+              Fleet &amp; Freight
+            </span>
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center text-surface-container-lowest group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+</div>
+<div class="relative p-6 z-10 space-y-2">
+<h3 class="text-xl font-headline font-bold text-surface-container-lowest">Transport &amp; Logistics</h3>
+<p class="text-xs text-inverse-on-surface/80 line-clamp-2">Intra-city distribution fleets, express industrial freight, cold-chain handlers, and relocation experts.</p>
+<a class="inline-flex items-center gap-1.5 text-xs font-bold text-tertiary-fixed pt-2 group-hover:gap-2.5 transition-all" href="#enterprise-enquiry">
+<span>Explore Solutions</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Card 6: Professional & Business Services -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container-low shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-[380px]">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Top-tier Indian financial analysts and chartered accountants collaborating in an elegant modern mahogany and glass executive consultation room with polished decor and digital data monitors." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA6Ce8OwhWKubNeWAD_lYS0B4-vUNf8kW2NEk9yO0I_zyzC0msD6XP68tq-aqPCazg3ipZOD9P5mphRCyfbjUHS4W03tWNfuL8h4Z4CQm6F5idx9PJXyPvw_W4K2Bz6XKi-W1nwfNwxSvz-Lrs-fW9-sR1veeqLabmwuuHCTyAHu6CNsrYI2hrjlhztQVL2g-Ph06gU0Ns5pCCWWHsS2yp_C4RpOzB4P02NnbCqbJg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+<div class="relative p-6 flex justify-between items-start z-10">
+<span class="px-3 py-1 rounded-full text-[11px] font-bold tracking-wider uppercase bg-surface-container-lowest/90 text-on-surface backdrop-blur-md shadow-sm">
+              Advisory &amp; Legal
+            </span>
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur-md flex items-center justify-center text-surface-container-lowest group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">balance</span>
+</div>
+</div>
+<div class="relative p-6 z-10 space-y-2">
+<h3 class="text-xl font-headline font-bold text-surface-container-lowest">Professional &amp; Business Services</h3>
+<p class="text-xs text-inverse-on-surface/80 line-clamp-2">Corporate taxation, statutory audits, compliance advisory, and outsourced executive administration.</p>
+<a class="inline-flex items-center gap-1.5 text-xs font-bold text-tertiary-fixed pt-2 group-hover:gap-2.5 transition-all" href="#enterprise-enquiry">
+<span>Explore Solutions</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. INDUSTRIES WE AIM TO SUPPORT (Horizontal Visual Gallery) -->
+<section class="w-full py-20 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 mb-10 flex items-center justify-between">
+<div>
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Market Relevance</span>
+<h2 class="text-2xl sm:text-3xl font-headline font-extrabold text-on-surface mt-1">Industries We Aim to Support</h2>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Scroll left" class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center shadow hover:bg-surface-container transition-colors" id="scroll-left-btn">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button aria-label="Scroll right" class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center shadow hover:bg-surface-container transition-colors" id="scroll-right-btn">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Strip -->
+<div class="flex gap-5 overflow-x-auto px-6 lg:px-12 pb-6 scroll-smooth" id="industries-scroll" style="scrollbar-width: none;">
+<!-- Industry 1 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Interior of an ultra modern open-plan technology corporation office in Cyber City Gurugram with collaborative modular work pods and ergonomic workstations." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCM74mp0n4Uy-wu2CgF35iTYANzx0QEZ2Uk5Eg0nVUQmKvT_5bD108Hm5fhe9QBNQ9WPYj2d53DE2hDamYC7F0kTXZxJXhzySWEqHRjpPgJ75BQMQ97eGx0nvqbOUHeBIoEokqYnbqbhA_r165Q_nuqrHgOzjlrcGkD_b0mZO6ZDG_G6fIQ9I7xty4TwnC8aMgTXD-NTLhWRktkj7SpUYFIVKR4_s6ZdI9AQvEtlh4')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Corporate Offices</h4>
+<p class="text-[11px] text-on-surface-variant">Facility upkeeps, desk setups, compliance audits</p>
+</div>
+</div>
+<!-- Industry 2 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Spotless medical center hallway and diagnostics room in a top-tier Indian multi-speciality hospital with precision medical instruments and pristine sanitary conditions." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDV7JVy36NXaHYN917N4jaNbEwWT19ifbDUblQ0aBqhNev33OIPLL7RkU3wEiULYLA8Ys1bsG7hPHK8qP8V-IdNurTrxV2O4PR9z7RGGCWRSbfP9e9yJpNA_XS_uAqeO6yake_3JVRNmiU1t8i56Xqq8SphaCCFPQl5Iitm3t99L344Cmxg3OFUPcZEH0UPgN1cHPNtzZbwziXF_RkhH7NsxVm7I6mFy0t43mfGGp8')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Hospitals &amp; Clinics</h4>
+<p class="text-[11px] text-on-surface-variant">Bio-clean protocols, clinical staff, 24/7 HVAC</p>
+</div>
+</div>
+<!-- Industry 3 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="High-end luxury hotel grand dining room with culinary chefs prepping gourmet service stations in a 5-star hospitality kitchen." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDauZOs62a5u1aTxBKDo8fHzkEipx9py3IGuvq7hTtp97a_MSf9udnJ2iSPmyUJED9b9MFtWr2Wj-5LWoOvtVfP_yv3jeNSwy3cfYguMr_0fhQ_4LVoLwed34FLS5mq8o7lAWi1r5MZcSJyzNxPGp5Feyi1fjklH53OoewoxOWS5puHn3HINRdOtsJuXf0r8x5bIcq0VNflVBzI3aSb1Blqy1UsSkAyYuzfoR2XtkI')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Hotels &amp; Restaurants</h4>
+<p class="text-[11px] text-on-surface-variant">Commercial refrigeration, chefs, stewarding</p>
+</div>
+</div>
+<!-- Industry 4 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Large commercial infrastructure construction project with tower cranes, concrete pours, and structural engineers in fluorescent safety vests." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDzz8hUftTrxioJvFGKI8c1VStKefo4V6-_JCjzzy3qh1_KmZKHQwDq3vElo5FjxID7Iy5GAWcdvB6kt1EJBcBufQ6zw8QzspWEXaF2feaOUS1J-gXIvzm9HcG7t_r2bsiXOzGnnETnba80AdlXoWy8Ea9Wb_b2rAObQh23-wYsvcSkhVNnuEFzOnVrSKvHr1VwZHOdxifu0JjBWSzzbe48ROmGrPPkjQCJjBD0mf4')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Construction Firms</h4>
+<p class="text-[11px] text-on-surface-variant">Equipment operators, field engineers, safety crews</p>
+</div>
+</div>
+<!-- Industry 5 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Vibrant modern university campus auditorium and research lab with university faculty and academic computing stations." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3mMELA3owOP_JHihAmS4OYbrc3BGzMwUshH7uCFAl7gajnrjUNSDYi3rsXISlc69DwVKMOFS7Ajy7OGIZaM9yYhEHIlpGB7v_ctTssbQ3ojs3Dt-qnf0Iqs68t9JbqpEsilaYQym4xLaIzQP3ErjNZpAUaiJ0G2tli1u-XNwGuIdO-qvTAnpKniv--_7dwvIvD-MtzQUjMXjd8gjwQWBXmiFaccy2714sQ57c2OM')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Educational Institutes</h4>
+<p class="text-[11px] text-on-surface-variant">Campus surveillance, digital boards, campus hygiene</p>
+</div>
+</div>
+<!-- Industry 6 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="High-tech hydroponic commercial greenhouse and cold storage distribution hub in rural Karnataka with agronomists inspecting yield." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDiYiGQAIEH2maWj2uGMUEkUySX9FSej5_j9TT3Wnc38keExrZBcADmnNUQWHxPsyxL132vBdZBI3CIdjWHNA178FpoZ6ksN8Vg_0D7zWQZy1UcYafBhC_VflKC32W5m1QKv2ZTreHTFlvfejxE_gji8Hsxmhdpwb33VDFKPfZubqS40u43FRXwY4X8aNhAQedfQs15lG2IQqGXEZuZHMK1Baq7fcHbW8xjEWWyyKI')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Agri Enterprises</h4>
+<p class="text-[11px] text-on-surface-variant">Cold chain mechanics, soil agronomists, transit</p>
+</div>
+</div>
+<!-- Industry 7 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Expansive retail luxury showroom in Mumbai with polished stone floors, aesthetic warm spotlights, and retail merchandising staff." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdAzp9zwy0FNnsJpoORbaZcdDuH8s8fE2VxdzlsS1J7nNCAhN3J92heMZRtXEyLCCEFZMX9HNscVTn_pkuO4D0HkxlZ4qTVZdCitzAazKtuIuXRQ0a8UIKCknNRjSYevFV30ithlSbJr4nqNJ6j0NDDdCqg-Ehk1Kt_etECpUyAfKihX8aNUWjB0Y7rcztFZWghtrYUVz-lBM1Y7MPoEDmIOU8a-6pC8X4tWkvY4s')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Retail Businesses</h4>
+<p class="text-[11px] text-on-surface-variant">Store fit-outs, POS technicians, inventory loaders</p>
+</div>
+</div>
+<!-- Industry 8 -->
+<div class="w-64 shrink-0 rounded-xl overflow-hidden bg-surface-container-lowest shadow-md group">
+<div class="h-44 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Upscale gated residential township in Bengaluru with landscaped gardens, clubhouse amenities, and clean paved internal walkways." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDd-z7g6OOu8byKEalPwDX8JV4M2psHp0j0H9EK7iAuCc29Z5Jq6t9B50CKEbKR2s56YyZS8KZfX_X4bPbq-qjcrqn4owmz8WUqdXk-j4dykzyjz2WDw2on-xMIoahZ5AWX2Qpnb10TfZ0Ssib5izT99elJroIBOemZlFAnrUWMaBiFrjRwmYXBe5NowAhf0WrAKtltnTfmcNZLVx_l49JN4m0MQW_-MEph4NpuQtE')"></div>
+<div class="p-4 space-y-1">
+<h4 class="font-headline font-bold text-sm text-on-surface">Residential Communities</h4>
+<p class="text-[11px] text-on-surface-variant">Gated security, pump maintenance, common care</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. ENTERPRISE DASHBOARD PREVIEW (Large realistic desktop mockup) -->
+<section class="w-full py-24 bg-surface text-on-surface">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-container/30 text-on-tertiary-container font-headline font-bold text-xs uppercase tracking-widest">
+<span class="material-symbols-outlined text-[14px]">preview</span>
+<span>Product Concept Preview</span>
+</div>
+<h2 class="text-3xl sm:text-5xl font-headline font-extrabold tracking-tight text-on-surface">
+          Manage More. With Less Complexity.
+        </h2>
+<p class="text-base text-on-surface-variant leading-relaxed">
+          The TAASKIO Enterprise Command Center provides full visibility over distributed field workforce deployments, centralized billing reconciliation, and SLA tracking in real-time.
+        </p>
+</div>
+<!-- Mockup Canvas Frame -->
+<div class="w-full rounded-2xl bg-inverse-surface shadow-2xl p-2 sm:p-4 md:p-6 overflow-hidden">
+<!-- Browser / System Chrome -->
+<div class="flex items-center justify-between pb-4 border-b border-surface-container-highest/10 px-2">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-container"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span class="ml-4 text-xs font-mono text-inverse-on-surface/50 hidden sm:inline">portal.taaskio.com/enterprise/dashboard</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-1 rounded bg-surface-container-highest/20 text-xs font-medium text-tertiary-fixed">Enterprise Tier • Unlimited Nodes</span>
+</div>
+</div>
+<!-- Dashboard UI Mockup Inner -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-4 pt-4 text-inverse-on-surface">
+<!-- Sidebar -->
+<div class="lg:col-span-3 bg-surface-container-highest/5 rounded-xl p-4 space-y-6 hidden lg:block">
+<div class="space-y-1">
+<span class="text-[10px] uppercase font-bold text-inverse-on-surface/50 tracking-wider">Multi-Site Hub</span>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-highest/10 cursor-pointer">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px]">location_city</span>
+<span class="text-xs font-semibold text-inverse-on-surface">Bengaluru Tech Park</span>
+</div>
+<span class="material-symbols-outlined text-[16px] text-inverse-on-surface/60">unfold_more</span>
+</div>
+</div>
+<div class="space-y-1">
+<span class="text-[10px] uppercase font-bold text-inverse-on-surface/50 tracking-wider">Navigation</span>
+<div class="space-y-1 text-xs">
+<div class="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-primary text-on-primary font-medium">
+<span class="material-symbols-outlined text-[16px]">grid_view</span>
+<span>Active Operations</span>
+</div>
+<div class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-inverse-on-surface/70 hover:bg-surface-container-highest/10">
+<span class="material-symbols-outlined text-[16px]">engineering</span>
+<span>Dispatched Workforce (48)</span>
+</div>
+<div class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-inverse-on-surface/70 hover:bg-surface-container-highest/10">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span>Compliance &amp; KYC (100%)</span>
+</div>
+<div class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-inverse-on-surface/70 hover:bg-surface-container-highest/10">
+<span class="material-symbols-outlined text-[16px]">receipt</span>
+<span>Unified GST Ledger</span>
+</div>
+<div class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-inverse-on-surface/70 hover:bg-surface-container-highest/10">
+<span class="material-symbols-outlined text-[16px]">crisis_alert</span>
+<span>SLA Monitor</span>
+</div>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-tertiary-container/10 space-y-1">
+<div class="flex items-center gap-1.5 text-xs font-bold text-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span>Smart Routing Active</span>
+</div>
+<p class="text-[11px] text-inverse-on-surface/60 leading-tight">Average response time cut by 41% across South India facilities.</p>
+</div>
+</div>
+<!-- Main Dashboard Workspace -->
+<div class="lg:col-span-9 space-y-4">
+<!-- Top Metric Tiles -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+<div class="p-3.5 rounded-xl bg-surface-container-highest/10">
+<div class="text-[11px] text-inverse-on-surface/60">Active Field Personnel</div>
+<div class="text-2xl font-bold font-headline mt-1 text-surface-container-lowest">142</div>
+<div class="text-[10px] text-tertiary-fixed flex items-center gap-0.5 mt-1">
+<span class="material-symbols-outlined text-[12px]">trending_up</span>
+<span>+18 this morning</span>
+</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-highest/10">
+<div class="text-[11px] text-inverse-on-surface/60">SLA Adherence Rate</div>
+<div class="text-2xl font-bold font-headline mt-1 text-surface-container-lowest">99.4%</div>
+<div class="text-[10px] text-inverse-primary flex items-center gap-0.5 mt-1">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+<span>1,240 completed tasks</span>
+</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-highest/10">
+<div class="text-[11px] text-inverse-on-surface/60">Connected Locations</div>
+<div class="text-2xl font-bold font-headline mt-1 text-surface-container-lowest">8 Cities</div>
+<div class="text-[10px] text-inverse-on-surface/60 mt-1">KA, TS, AP, TN, MH</div>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container-highest/10">
+<div class="text-[11px] text-inverse-on-surface/60">Monthly Spend Run-rate</div>
+<div class="text-2xl font-bold font-headline mt-1 text-surface-container-lowest">₹18.4L</div>
+<div class="text-[10px] text-tertiary-fixed mt-1">Consolidated Invoice</div>
+</div>
+</div>
+<!-- Middle Split: Timeline & Multi-Site Dispatch -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+<!-- Dispatch Table -->
+<div class="md:col-span-3 p-4 rounded-xl bg-surface-container-highest/10 space-y-3">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface/80">Real-Time Dispatch Queue</span>
+<span class="text-[10px] text-tertiary-fixed">Live Sync • 4s ago</span>
+</div>
+<div class="space-y-2 text-xs">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-highest/10">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+<div>
+<div class="font-semibold text-surface-container-lowest">HVAC Chiller Audit</div>
+<div class="text-[10px] text-inverse-on-surface/50">Bengaluru Tech Park — Wing 4</div>
+</div>
+</div>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-surface-container-highest/20 text-inverse-primary">In Progress</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-highest/10">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+<div>
+<div class="font-semibold text-surface-container-lowest">12 EV Van Logistics Dispatch</div>
+<div class="text-[10px] text-inverse-on-surface/50">Hyderabad Logistics Hub — Gate 2</div>
+</div>
+</div>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-surface-container-highest/20 text-inverse-primary">Dispatched</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-highest/10">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span>
+<div>
+<div class="font-semibold text-surface-container-lowest">Cold Storage Pump Calibrations</div>
+<div class="text-[10px] text-inverse-on-surface/50">Madanapalle Rural Unit — Sec C</div>
+</div>
+</div>
+<span class="text-[11px] font-mono px-2 py-0.5 rounded bg-surface-container-highest/20 text-tertiary-fixed">En Route</span>
+</div>
+</div>
+</div>
+<!-- Inline Visual Sparkline / Donut SLA Compliance -->
+<div class="md:col-span-2 p-4 rounded-xl bg-surface-container-highest/10 flex flex-col justify-between">
+<div>
+<div class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface/80 mb-2">Category Allocation</div>
+<!-- Inline Mini Vector Donut Chart -->
+<div class="flex items-center justify-center py-2">
+<svg class="w-28 h-28 transform -rotate-90" viewbox="0 0 36 36">
+<!-- Base circle -->
+<path class="text-surface-container-highest/20" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="4"></path>
+<!-- Facility stroke 45% -->
+<path class="text-primary-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="45, 100" stroke-linecap="round" stroke-width="4"></path>
+<!-- Staffing stroke 30% -->
+<path class="text-tertiary-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="30, 100" stroke-dashoffset="-45" stroke-linecap="round" stroke-width="4"></path>
+<!-- Logistics stroke 25% -->
+<path class="text-inverse-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="25, 100" stroke-dashoffset="-75" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-1 text-[10px] text-center pt-2">
+<div>
+<span class="inline-block w-2 h-2 rounded-full bg-primary-container mr-1"></span>
+<span class="text-inverse-on-surface/80">Facility</span>
+</div>
+<div>
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary-container mr-1"></span>
+<span class="text-inverse-on-surface/80">Staffing</span>
+</div>
+<div>
+<span class="inline-block w-2 h-2 rounded-full bg-inverse-primary mr-1"></span>
+<span class="text-inverse-on-surface/80">Freight</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. BUSINESS REQUEST JOURNEY (4-Step Visual Flow) -->
+<section class="w-full py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center max-w-2xl mx-auto mb-20 space-y-3">
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Seamless Onboarding</span>
+<h2 class="text-3xl sm:text-4xl font-headline font-extrabold text-on-surface tracking-tight">
+          How Enterprise Delivery Works
+        </h2>
+<p class="text-sm text-on-surface-variant">
+          Clear milestones, verified operational steps, zero administrative friction.
+        </p>
+</div>
+<!-- 4 Steps with Connector -->
+<div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Connecting Line for large screens -->
+<div class="hidden lg:block absolute top-14 left-16 right-16 h-0.5 bg-surface-container-highest z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center space-y-4">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-lowest shadow-md flex items-center justify-center text-primary group hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">assignment</span>
+</div>
+<div class="space-y-1">
+<span class="text-[11px] font-mono font-bold text-tertiary">STEP 01</span>
+<h3 class="text-lg font-headline font-bold text-on-surface">Share Requirements</h3>
+<p class="text-xs text-on-surface-variant max-w-[220px]">Upload workforce requirements, SLA criteria, or site specifications.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center space-y-4">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-lowest shadow-md flex items-center justify-center text-primary group hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">manage_search</span>
+</div>
+<div class="space-y-1">
+<span class="text-[11px] font-mono font-bold text-tertiary">STEP 02</span>
+<h3 class="text-lg font-headline font-bold text-on-surface">Discover Solutions</h3>
+<p class="text-xs text-on-surface-variant max-w-[220px]">Receive verified vendor and talent profiles matched by Smart Assist algorithms.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center space-y-4">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-lowest shadow-md flex items-center justify-center text-primary group hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">handshake</span>
+</div>
+<div class="space-y-1">
+<span class="text-[11px] font-mono font-bold text-tertiary">STEP 03</span>
+<h3 class="text-lg font-headline font-bold text-on-surface">Coordinate Services</h3>
+<p class="text-xs text-on-surface-variant max-w-[220px]">Finalize unified contract, insurance covenants, and on-site schedules.</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center text-center space-y-4">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-lowest shadow-md flex items-center justify-center text-primary group hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+</div>
+<div class="space-y-1">
+<span class="text-[11px] font-mono font-bold text-tertiary">STEP 04</span>
+<h3 class="text-lg font-headline font-bold text-on-surface">Manage Progress</h3>
+<p class="text-xs text-on-surface-variant max-w-[220px]">Track multi-city milestones, audit trails, and automated consolidated GST invoices.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. ENTERPRISE PARTNERSHIP ENQUIRY (Split-screen section) -->
+<section class="w-full py-24 bg-surface" id="enterprise-enquiry">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 rounded-3xl overflow-hidden shadow-2xl bg-surface-container-lowest">
+<!-- Left Visual Side -->
+<div class="lg:col-span-5 relative min-h-[380px] lg:min-h-full flex flex-col justify-end p-8 text-inverse-on-surface">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center" data-alt="Distinguished executive Indian business leaders and chief operations directors conversing around a contemporary oak conference table with panoramic city skyline windows behind them." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRWgYDgqxVhyc5lgvZIgwMnglcV1UHak-eva96kk8nrOayH1-1KRZ_2rg31bPIkIwIQhvBIG7l38iZaeX7MPVg066EK58npLzjrtHgLoV_Yn7NCgtBIBDYBQnNZ1x_BMekIHJzuEwYr8TrS7X2bCYHmkvvTg0J--p0J_qd2Ws4W3srS_5ZUDaUuYh-BzlhkB1ooYfbIDCcs4BLwgkE8fBrqg5odZGkX999nVhZPmw')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
+<div class="relative z-10 space-y-4">
+<span class="px-3 py-1 rounded bg-tertiary-fixed text-on-tertiary-fixed text-[11px] font-bold uppercase tracking-wider w-max">
+              Enterprise Advisory Desk
+            </span>
+<h3 class="text-2xl sm:text-3xl font-headline font-extrabold text-surface-container-lowest leading-tight">
+              Let's Architect Your Operational Scale.
+            </h3>
+<p class="text-xs text-inverse-on-surface/80 leading-relaxed">
+              Dedicated Key Account Managers, customized Service Level Agreements, and turnkey workforce onboarding tailored to your business roadmap.
+            </p>
+<div class="pt-2 flex items-center gap-6 text-xs font-semibold text-tertiary-fixed">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">verified</span>Guaranteed SLAs</span>
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">shield</span>GST Invoicing</span>
+</div>
+</div>
+</div>
+<!-- Right Form Side -->
+<div class="lg:col-span-7 p-8 sm:p-12 bg-surface-container-lowest">
+<form class="space-y-6" id="enterprise-form" onsubmit="event.preventDefault(); showConfirmation();">
+<div>
+<h3 class="text-xl font-headline font-bold text-on-surface">Submit Business Enquiry</h3>
+<p class="text-xs text-on-surface-variant mt-1">Our Enterprise Solutions team typically connects within 4 business hours.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">Company Name</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low text-xs text-on-surface placeholder:text-on-surface-variant/50 focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. Acme Tech Global Pvt Ltd" required="" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">Contact Person</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low text-xs text-on-surface placeholder:text-on-surface-variant/50 focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Your Full Name" required="" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">Work Email</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low text-xs text-on-surface placeholder:text-on-surface-variant/50 focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" placeholder="name@company.com" required="" type="email"/>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">Phone Number</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low text-xs text-on-surface placeholder:text-on-surface-variant/50 focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" placeholder="+91 98765 43210" required="" type="tel"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">Operational Location(s)</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low text-xs text-on-surface placeholder:text-on-surface-variant/50 focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" placeholder="e.g. Bengaluru, Hyderabad, Chennai, Multi-City" type="text"/>
+</div>
+<!-- Multi-select Pills -->
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">Required Services (Multi-select)</label>
+<div class="flex flex-wrap gap-2" id="service-pills">
+<button class="pill-btn px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button">Workforce Staffing</button>
+<button class="pill-btn px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button">Facility Management</button>
+<button class="pill-btn px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button">Construction Support</button>
+<button class="pill-btn px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button">IT &amp; Digital Solutions</button>
+<button class="pill-btn px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button">Transport &amp; Logistics</button>
+<button class="pill-btn px-3 py-1.5 rounded-full text-xs font-medium bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-colors" type="button">Corporate Tax &amp; Audit</button>
+</div>
+</div>
+<div class="space-y-1">
+<label class="text-xs font-bold text-on-surface uppercase tracking-wider">Project / Workforce Scope</label>
+<textarea class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-low text-xs text-on-surface placeholder:text-on-surface-variant/50 focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Briefly describe your required headcount, timeline, or scope of operations..." rows="3"></textarea>
+</div>
+<button class="w-full py-4 rounded-xl bg-primary text-on-primary font-bold text-sm shadow-md hover:bg-primary/90 transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Submit Business Enquiry</span>
+</button>
+<p class="text-xs text-center text-primary font-bold hidden" id="enquiry-success">Enquiry submitted successfully! A TAASKIO Enterprise Partner will contact you shortly.</p>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. CINEMATIC FINAL BANNER -->
+<section class="relative w-full py-24 bg-inverse-surface text-inverse-on-surface overflow-hidden">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center opacity-20 mix-blend-luminosity scale-100" data-alt="Pan-India cross-functional enterprise workforce standing united outside an ultra-modern steel and glass infrastructure project with vibrant blue sky and warm golden hour sunlight reflecting off solar panels and architectural structures." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC-zCYV_4eGjWSPb70Okjh_tqLCDhtGVeDhZS_sXw0kOjp0CeTmU2m_FLB5J26AiAxyMw9nSrrF9EWOakHYUPyfZxHK2Ga5wF7Jr2_Mhq7MP97KnRsUkprIa7iZXrO_5Al7Cbux-55z4i4AaFGgMq_BaH4hhR6mpQ4F_jdbxvGMmjv2YdnjFkYT3P7tLPv0QWdlA5fld3c90wG6ccXVKra6HqH5P1cF1-PY3W7zdxs')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-inverse-surface via-inverse-surface/80 to-inverse-surface"></div>
+<div class="relative max-w-5xl mx-auto px-6 lg:px-12 text-center space-y-6">
+<span class="px-4 py-1.5 rounded-full bg-surface-container-highest/20 text-tertiary-fixed text-xs font-bold uppercase tracking-widest inline-block backdrop-blur-md">
+        TAASKIO For Business
+      </span>
+<h2 class="text-3xl sm:text-5xl lg:text-6xl font-headline font-extrabold tracking-tight text-surface-container-lowest">
+        Better Connections. Stronger Businesses.
+      </h2>
+<p class="text-sm sm:text-base text-inverse-on-surface/80 max-w-2xl mx-auto leading-relaxed">
+        Join hundreds of commercial establishments and infrastructure builders streamlining their service supply chains through TAASKIO.
+      </p>
+<div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+<a class="px-8 py-4 rounded-xl bg-surface-container-lowest text-on-surface font-headline font-bold text-sm shadow-xl hover:bg-surface-container hover:scale-105 transition-all" href="#enterprise-enquiry">
+          Partner With TAASKIO
+        </a>
+<a class="px-6 py-4 rounded-xl bg-surface-container-highest/30 text-surface-container-lowest font-headline font-semibold text-sm hover:bg-surface-container-highest/50 transition-all" data-path="02-explore-all-16-services" href="#">
+          Explore All 16 Verticals →
+        </a>
+</div>
+</div>
+</section>
+</div>
+<!-- Inline Interaction Scripts for Carousel & Interactive Multi-select Pills -->
+<script>
+  // Horizontal Carousel Controls
+  const scrollContainer = document.getElementById('industries-scroll');
+  const scrollLeftBtn = document.getElementById('scroll-left-btn');
+  const scrollRightBtn = document.getElementById('scroll-right-btn');
+
+  if (scrollContainer && scrollLeftBtn && scrollRightBtn) {
+    scrollLeftBtn.addEventListener('click', () => {
+      scrollContainer.scrollBy({ left: -280, behavior: 'smooth' });
+    });
+    scrollRightBtn.addEventListener('click', () => {
+      scrollContainer.scrollBy({ left: 280, behavior: 'smooth' });
+    });
+  }
+
+  // Interactive Pill Toggle
+  const pills = document.querySelectorAll('.pill-btn');
+  pills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      if (pill.classList.contains('bg-primary')) {
+        pill.classList.remove('bg-primary', 'text-on-primary');
+        pill.classList.add('bg-surface-container', 'text-on-surface-variant');
+      } else {
+        pill.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary');
+      }
+    });
+  });
+
+  // Simple feedback message on enquiry submit
+  function showConfirmation() {
+    const successMsg = document.getElementById('enquiry-success');
+    if (successMsg) {
+      successMsg.classList.remove('hidden');
+      setTimeout(() => {
+        successMsg.classList.add('hidden');
+      }, 5000);
+    }
+  }
+</script></main><footer class="w-full bg-inverse-surface text-inverse-on-surface pt-16 pb-12 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 pb-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="TAASKIO Official Logo with handshake emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAGyL-IzwBBlif5QgaITAP0dfQLECS1wxLLwsw34qgrShWLrlLmj9xz8POCpXZ-Xe_OkHXXKpAYuk0ZUCDOGuVfkITFbl4SWrVDY8zgoKWq92Kwof60bGl9_OiGSIEp3Pzc4_YcCsLCz2uHmTvx24x0FREeCofnXGXIdamUp-vBHXwa_A2g9glM4pmINlBa_Yj2wq-AOgyvm72ectj0OqRxToSbeYJP1P_kykG3BPw6"/><span class="text-xl font-headline font-extrabold tracking-tight uppercase text-inverse-on-surface">TAASKIO</span></div><p class="text-xs font-bold tracking-widest text-inverse-primary uppercase">CONNECT • EMPOWER • GROW</p><p class="text-sm text-inverse-on-surface/80 leading-relaxed max-w-sm">Connecting Skills. Empowering People. Creating Opportunities. India's trusted on-demand marketplace for verified home, industrial, and business professionals.</p><div class="flex items-center gap-3 pt-2 text-inverse-on-surface/70"><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">public</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">mail</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">phone_in_talk</span><span class="material-symbols-outlined text-[20px] hover:text-inverse-primary cursor-pointer transition-colors">share</span></div></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">16 Services</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">Home &amp; Property</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">Real Estate &amp; Audits</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">Construction</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">PG &amp; Rent</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">Business Services</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">Healthcare &amp; Care</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">IT &amp; Digital Solutions</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="02-explore-all-16-services" href="#">Explore All 16 Verticals →</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Platform</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="03-how-taaskio-works" href="#">How It Works</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="06-smart-assist-ai-technology" href="#">Smart Assist &amp; AI</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="07-trust-safety-verification" href="#">Trust, Safety &amp; Verification</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="08-family-care-remote-booking" href="#">Family Care &amp; Remote</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="09-cities-service-locations" href="#">Cities &amp; Locations</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="11-business-enterprise-solutions" href="#">Enterprise Solutions</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Company &amp; Ecosystem</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" data-path="10-about-taaskio-founder" href="#">About TAASKIO &amp; Founder</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="05-for-skilled-professionals" href="#">For Professionals</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="12-become-a-taaskio-partner" href="#">Become a Partner</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="13-careers-opportunities" href="#">Careers &amp; Opportunities</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="14-news-impact-success-stories" href="#">News &amp; Impact Stories</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="15-contact-us-help-centre" href="#">Contact &amp; Help Centre</a></li></ul></div><div><h4 class="text-xs font-bold uppercase tracking-wider text-inverse-on-surface mb-4">Legal &amp; Safety</h4><ul class="space-y-2 text-xs text-inverse-on-surface/70"><li><a class="hover:text-inverse-primary transition-colors" href="#">Privacy Policy</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Terms of Service</a></li><li><a class="hover:text-inverse-primary transition-colors" data-path="07-trust-safety-verification" href="#">Safety Standards</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Grievance Officer</a></li><li><a class="hover:text-inverse-primary transition-colors" href="#">Trust &amp; Integrity</a></li><li><span class="inline-flex items-center gap-1.5 text-error-container font-semibold mt-2"><span class="material-symbols-outlined text-[14px]">emergency</span>Emergency: 112</span></li></ul></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-inverse-on-surface/60"><p>© 2025 TAASKIO Technologies Pvt. Ltd. All rights reserved.</p><div class="flex items-center gap-6"><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">verified</span>ISO Certified Operations</span><span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-inverse-primary">shield</span>100% Insured Bookings</span></div></div></div></footer></body></html>

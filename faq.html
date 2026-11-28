@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>FAQ — Taaskio</title>
+<link href="logo.png" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased" data-page="faq">
+<div id="site-header"></div>
+<main class="w-full pt-16 lg:pt-20 bg-surface min-h-screen">
+<div class="flex flex-col w-full"><!-- 17. FAQ -->
+<section class="faq-section py-20 md:py-24" id="faq">
+<div class="max-w-container-max mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+<!-- Intro -->
+<div class="lg:col-span-4 lg:sticky lg:top-28 space-y-4">
+<span class="inline-flex items-center gap-2 text-label-sm font-label-sm uppercase tracking-widest text-primary font-bold">
+<span class="material-symbols-outlined text-[18px]">help</span>
+              Got Questions?
+            </span>
+<h2 class="text-headline-xl font-headline-xl text-on-surface tracking-tight">
+              Frequently Asked Questions
+            </h2>
+<p class="text-body-md font-body-md text-on-surface-variant">
+              Clear answers about booking, verification, payments, and joining as a professional.
+            </p>
+<div class="hidden lg:flex flex-col gap-3 pt-2">
+<div class="flex items-center gap-3 text-sm text-on-surface">
+<span class="w-9 h-9 rounded-xl bg-primary-fixed/50 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</span>
+<span class="font-semibold">Aadhaar-verified pros</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-on-surface">
+<span class="w-9 h-9 rounded-xl bg-primary-fixed/50 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</span>
+<span class="font-semibold">Pay cash after service</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-on-surface">
+<span class="w-9 h-9 rounded-xl bg-primary-fixed/50 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">support_agent</span>
+</span>
+<span class="font-semibold">Local support in Kannada &amp; Hindi</span>
+</div>
+</div>
+</div>
+
+<!-- Accordion -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm rounded-3xl border border-outline-variant/40 px-5 sm:px-7 py-2 shadow-sm" id="faq-container">
+<div class="faq-item is-open">
+<button aria-expanded="true" class="faq-toggle" type="button">
+<span class="faq-toggle__index">01</span>
+<span class="faq-toggle__text">What is Taaskio?</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    Taaskio is a modern service marketplace bridging skilled Indian gig, rural, and manual workers with households, farms, and businesses. We ensure Aadhaar verification, honest transparent pricing, and cash-after-service convenience.
+                  </div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button aria-expanded="false" class="faq-toggle" type="button">
+<span class="faq-toggle__index">02</span>
+<span class="faq-toggle__text">What services can I book?</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    You can book over 30+ services across rural agriculture (drone spraying, harvesting hands, borewell repairs) and urban home care (electrical, plumbing, appliances, packing, handyman, and salon).
+                  </div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button aria-expanded="false" class="faq-toggle" type="button">
+<span class="faq-toggle__index">03</span>
+<span class="faq-toggle__text">Are professionals verified?</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    Yes — every worker completes government Aadhaar authentication, background checks, and trade skill verifications before they can accept bookings.
+                  </div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button aria-expanded="false" class="faq-toggle" type="button">
+<span class="faq-toggle__index">04</span>
+<span class="faq-toggle__text">Can I choose my professional?</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    Yes. View nearby profiles, compare verified ratings and distance, then pick the person you feel most comfortable hiring.
+                  </div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button aria-expanded="false" class="faq-toggle" type="button">
+<span class="faq-toggle__index">05</span>
+<span class="faq-toggle__text">How does service OTP work?</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    When a technician arrives, share the 4-digit OTP from your app. This confirms arrival and activates live insurance coverage during the job.
+                  </div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button aria-expanded="false" class="faq-toggle" type="button">
+<span class="faq-toggle__index">06</span>
+<span class="faq-toggle__text">How do I pay? (Cash after service)</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    Pay after inspecting the finished work — hand cash or scan the technician’s UPI QR. No upfront deposit is required.
+                  </div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button aria-expanded="false" class="faq-toggle" type="button">
+<span class="faq-toggle__index">07</span>
+<span class="faq-toggle__text">Can I cancel or reschedule?</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    Yes. Cancel or change your slot anytime before the professional departs for your location — with no cancellation penalty.
+                  </div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button aria-expanded="false" class="faq-toggle" type="button">
+<span class="faq-toggle__index">08</span>
+<span class="faq-toggle__text">How can I become a Taaskio professional?</span>
+<span class="faq-toggle__icon material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="faq-panel">
+<div class="faq-panel__inner">
+<div class="faq-panel__content">
+                    Submit the Join as Professional form or download the Partner App, upload Aadhaar and skill details, and our local verification agent will review your account within 24–48 hours.
+                  </div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="faq-support">
+<div class="text-left">
+<p class="text-sm font-bold opacity-90">Still need help?</p>
+<p class="text-base font-extrabold">Talk to Taaskio support</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<a class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white text-primary text-sm font-bold hover:bg-primary-fixed transition-colors" href="mailto:support@taaskio.com">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+                  Email us
+                </a>
+<button class="js-open-pro-form inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white/15 text-white border border-white/40 text-sm font-bold hover:bg-white/25 transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">handshake</span>
+                  Join as Pro
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section></div>
+</main>
+<div id="site-footer"></div>
+<!-- Join as Professional Modal -->
+<div aria-hidden="true" class="pro-modal" id="pro-join-modal" role="dialog" aria-labelledby="pro-join-title" aria-modal="true">
+<div class="pro-modal__backdrop" data-pro-close></div>
+<div class="pro-modal__panel">
+<div class="pro-modal__header">
+<button aria-label="Close form" class="pro-modal__close" data-pro-close type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="flex items-center gap-3 pr-10">
+<img alt="Taaskio" class="w-14 h-14 object-contain shrink-0 rounded-xl bg-white" src="logo.png"/>
+<div>
+<p class="text-[11px] font-bold uppercase tracking-wider text-primary">Join Taaskio</p>
+<h3 class="text-xl font-extrabold text-on-surface leading-tight" id="pro-join-title">Become a Professional</h3>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant mt-2 max-w-md">Share your details and our team will verify your profile within 24–48 hours.</p>
+</div>
+
+<div class="pro-success" id="pro-join-success">
+<div class="pro-success__icon">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h4 class="text-xl font-extrabold text-on-surface mb-2">Application received</h4>
+<p class="text-sm text-on-surface-variant max-w-sm mx-auto mb-6">Thanks for joining Taaskio. We’ll call you soon to complete Aadhaar verification and activate your profile.</p>
+<button class="pro-form__submit" data-pro-close type="button">Done</button>
+</div>
+
+<form class="pro-form" id="pro-join-form" novalidate>
+<div class="pro-form__row pro-form__row--2">
+<div class="pro-field" data-field="fullName">
+<label for="pro-full-name">Full name <span class="req">*</span></label>
+<input autocomplete="name" id="pro-full-name" name="fullName" placeholder="e.g. Ramesh Kumar" required type="text"/>
+<p class="pro-field__error">Please enter your full name</p>
+</div>
+<div class="pro-field" data-field="phone">
+<label for="pro-phone">Mobile number <span class="req">*</span></label>
+<input autocomplete="tel" id="pro-phone" inputmode="numeric" maxlength="10" name="phone" pattern="[6-9][0-9]{9}" placeholder="10-digit mobile" required type="tel"/>
+<p class="pro-field__hint">We’ll use this for WhatsApp &amp; OTP</p>
+<p class="pro-field__error">Enter a valid 10-digit Indian mobile number</p>
+</div>
+</div>
+
+<div class="pro-form__row pro-form__row--2">
+<div class="pro-field" data-field="city">
+<label for="pro-city">City / Village <span class="req">*</span></label>
+<input id="pro-city" name="city" placeholder="e.g. Mandya / Bengaluru" required type="text"/>
+<p class="pro-field__error">Enter your city or village</p>
+</div>
+<div class="pro-field" data-field="pincode">
+<label for="pro-pincode">PIN code <span class="req">*</span></label>
+<input id="pro-pincode" inputmode="numeric" maxlength="6" name="pincode" pattern="[1-9][0-9]{5}" placeholder="6-digit PIN" required type="text"/>
+<p class="pro-field__error">Enter a valid 6-digit PIN code</p>
+</div>
+</div>
+
+<div class="pro-field" data-field="workArea">
+<label>Work area <span class="req">*</span></label>
+<div class="pro-chips" id="pro-work-area">
+<button class="pro-chip is-selected" data-value="rural" type="button">Rural / Farm</button>
+<button class="pro-chip" data-value="urban" type="button">Urban / Home</button>
+<button class="pro-chip" data-value="both" type="button">Both</button>
+</div>
+<input id="pro-work-area-input" name="workArea" type="hidden" value="rural"/>
+</div>
+
+<div class="pro-field" data-field="skill">
+<label for="pro-skill">Primary skill <span class="req">*</span></label>
+<select id="pro-skill" name="skill" required>
+<option disabled selected value="">Select your main skill</option>
+<option value="electrician">Electrician</option>
+<option value="plumber">Plumber</option>
+<option value="appliance">Appliance Repair</option>
+<option value="handyman">Handyman / Carpentry</option>
+<option value="drone">Drone Spraying</option>
+<option value="farm-hands">Farm Hands / Harvesting</option>
+<option value="borewell">Borewell Servicing</option>
+<option value="tractor">Tractor / Tiller</option>
+<option value="cleaning">Cleaning / Househelp</option>
+<option value="salon">Salon / Grooming</option>
+<option value="other">Other</option>
+</select>
+<p class="pro-field__error">Please select your primary skill</p>
+</div>
+
+<div class="pro-form__row pro-form__row--2">
+<div class="pro-field" data-field="experience">
+<label for="pro-experience">Years of experience <span class="req">*</span></label>
+<select id="pro-experience" name="experience" required>
+<option disabled selected value="">Select experience</option>
+<option value="0-1">Less than 1 year</option>
+<option value="1-3">1–3 years</option>
+<option value="3-5">3–5 years</option>
+<option value="5+">5+ years</option>
+</select>
+<p class="pro-field__error">Select your experience</p>
+</div>
+<div class="pro-field" data-field="aadhaar">
+<label for="pro-aadhaar">Aadhaar number <span class="req">*</span></label>
+<input id="pro-aadhaar" inputmode="numeric" maxlength="12" name="aadhaar" pattern="[0-9]{12}" placeholder="12-digit Aadhaar" required type="text"/>
+<p class="pro-field__hint">Used only for verification. Kept secure.</p>
+<p class="pro-field__error">Enter a valid 12-digit Aadhaar number</p>
+</div>
+</div>
+
+<div class="pro-field" data-field="notes">
+<label for="pro-notes">About your work <span class="text-on-surface-variant font-medium">(optional)</span></label>
+<textarea id="pro-notes" name="notes" placeholder="Tools you own, areas you cover, languages you speak..."></textarea>
+</div>
+
+<div class="pro-field" data-field="consent">
+<label class="pro-check">
+<input id="pro-consent" name="consent" required type="checkbox"/>
+<span>I confirm my details are accurate and I agree to Taaskio’s worker verification and code of conduct. <span class="req">*</span></span>
+</label>
+<p class="pro-field__error">Please accept to continue</p>
+</div>
+
+<div class="pro-form__actions">
+<button class="pro-form__submit" id="pro-submit-btn" type="submit">Submit application</button>
+<p class="text-center text-xs text-on-surface-variant">No listing fee. You’ll earn cash after every completed job.</p>
+</div>
+</form>
+</div>
+</div>
+<script src="js/site-chrome.js"></script>
+<script src="js/taaskio-app.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
