@@ -137,6 +137,35 @@ def load_modal() -> str:
     return ""
 
 
+def normalize_media_frames(html: str) -> str:
+    """Square corners + responsive aspect (design ref used rounded-full ovals)."""
+    html = html.replace(
+        "aspect-[4/5] max-h-[540px] rounded-full",
+        "aspect-square sm:aspect-[4/5] max-h-[min(92vw,540px)] rounded-2xl taaskio-media-frame",
+    )
+    html = html.replace(
+        "relative rounded-full overflow-hidden shadow-xl aspect-[4/3]",
+        "relative rounded-2xl overflow-hidden shadow-xl aspect-square sm:aspect-[4/3] taaskio-media-frame",
+    )
+    html = html.replace(
+        "relative rounded-full overflow-hidden shadow-xl bg-inverse-surface",
+        "relative rounded-2xl overflow-hidden shadow-xl bg-inverse-surface",
+    )
+    html = html.replace(
+        "rounded-full bg-gradient-to-br from-surface-container-low",
+        "rounded-2xl bg-gradient-to-br from-surface-container-low",
+    )
+    html = html.replace(
+        '<div class="rounded-full bg-[#116B45]',
+        '<div class="rounded-2xl sm:rounded-3xl bg-[#116B45]',
+    )
+    html = html.replace(
+        "bg-surface-container-lowest rounded-full p-6 sm:p-8",
+        "bg-surface-container-lowest rounded-2xl sm:rounded-3xl p-6 sm:p-8",
+    )
+    return html
+
+
 def post_process(filename: str, html: str) -> str:
     if filename == "index.html":
         # Homepage hero: use local workforce image once in first main img
@@ -204,7 +233,9 @@ def build():
         main_body = extract_main(raw)
         main_body = fix_links(main_body)
         use_modal = modal if out_name in ("index.html", "partner.html", "professionals.html", "faq.html") else ""
+        main_body = normalize_media_frames(main_body)
         page = HEAD.format(title=title, page_id=page_id, main_body=main_body, modal=use_modal)
+        page = normalize_media_frames(page)
         page = post_process(out_name, page)
         out_path = ROOT / out_name
         out_path.write_text(page, encoding="utf-8")
