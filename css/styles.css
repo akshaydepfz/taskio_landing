@@ -253,41 +253,38 @@
 
 @media (max-width: 767px) {
   .app-showcase {
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
-    justify-content: flex-start;
-    gap: 1rem;
+    justify-content: center;
+    gap: 0;
     min-height: 0;
-    padding: 1rem 0;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    padding-inline: 1rem;
+    padding: 1rem 0 0;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
   }
 
   .app-showcase__phone--left,
   .app-showcase__phone--center,
   .app-showcase__phone--right {
-    transform: none;
-    animation: none;
+    transform: none !important;
+    animation: none !important;
     flex-shrink: 0;
-    scroll-snap-align: center;
-  }
-
-  .app-showcase__phone--left:hover,
-  .app-showcase__phone--center:hover,
-  .app-showcase__phone--right:hover {
-    transform: none;
   }
 
   .app-showcase__phone--left,
   .app-showcase__phone--right {
-    display: block;
+    display: none;
   }
 
-  .app-showcase .phone-device--sm,
+  .app-showcase__phone--center {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
   .app-showcase .phone-device--md {
-    width: 220px;
+    width: min(100%, 260px);
   }
 }
 
@@ -853,7 +850,15 @@ html {
 }
 
 /* —— Square media frames (override design ref ovals) —— */
+html,
 body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+main {
+  width: 100%;
+  max-width: 100%;
   overflow-x: clip;
 }
 
@@ -863,9 +868,21 @@ main [class*="aspect-[4/3]"][class*="rounded-full"][class*="overflow-hidden"],
 main div.relative.rounded-full.overflow-hidden.shadow-xl.bg-inverse-surface,
 main div.relative.rounded-full.overflow-hidden.shadow-xl[class*="aspect-[4/3]"] {
   border-radius: 1rem !important;
-  aspect-ratio: 1 / 1 !important;
   width: 100%;
   max-width: 100%;
+}
+
+@media (max-width: 639px) {
+  .taaskio-media-frame {
+    aspect-ratio: 1 / 1 !important;
+    max-height: min(85vw, 420px);
+    margin-inline: auto;
+  }
+
+  main [class*="aspect-[4/5]"][class*="rounded-full"][class*="overflow-hidden"],
+  main [class*="aspect-[4/3]"][class*="rounded-full"][class*="overflow-hidden"] {
+    aspect-ratio: 1 / 1 !important;
+  }
 }
 
 main div.relative.rounded-full.overflow-hidden.shadow-xl.bg-inverse-surface {
@@ -902,16 +919,22 @@ main .bg-surface-container-lowest.rounded-full.p-8 {
   border-radius: 1.25rem !important;
 }
 
-/* —— Mobile layout fixes —— */
-main section.relative.w-full.-mt-20 {
+/* Hero eyebrow badge — keep dot/icon sizing on small screens */
+.hero-eyebrow__dot {
+  padding: 0 !important;
+  min-width: 0;
+  min-height: 0;
+  box-sizing: content-box;
+}
+
+/* —— Homepage mobile —— */
+body[data-page="home"] .home-hero {
   margin-top: 0;
-  padding-top: 1.75rem;
 }
 
 @media (min-width: 1024px) {
-  main section.relative.w-full.-mt-20 {
+  body[data-page="home"] .home-hero {
     margin-top: -5rem;
-    padding-top: 7rem;
   }
 }
 
@@ -921,26 +944,9 @@ main section.relative.w-full.-mt-20 {
     padding-right: 1rem;
   }
 
-  main [class*="lg:col-span-5"].relative {
-    max-width: min(100%, 22rem);
-    margin-inline: auto;
-  }
-
-  main .grid.grid-cols-3.gap-4.pt-6.max-w-xl,
-  main .grid.grid-cols-3.gap-4.pt-6 {
-    grid-template-columns: 1fr;
-    gap: 0.75rem;
-  }
-
-  main .absolute.-bottom-4.-right-4[class*="w-28"] {
-    right: 0.25rem;
-    bottom: -0.25rem;
-    transform: scale(0.82) rotate(6deg);
-  }
-
-  main section .rounded-full.bg-\[\#116B45\] {
-    border-radius: 1rem !important;
-    padding: 2rem 1.25rem !important;
+  body[data-page="home"] main section.py-20 {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
   }
 }
 
@@ -949,18 +955,24 @@ main section.relative.w-full.-mt-20 {
     padding-inline: 0.5rem;
   }
 
-  main h1 {
-    font-size: clamp(1.75rem, 7vw, 2.5rem);
-    line-height: 1.15;
-  }
-
-  main [class*="aspect-[4/5]"]:not([class*="sm:aspect"]):not([class*="aspect-square"]) {
-    aspect-ratio: 1 / 1 !important;
+  body[data-page="home"] main h1 {
+    font-size: clamp(1.65rem, 6.5vw, 2.35rem);
+    line-height: 1.18;
   }
 
   main .founder-portrait,
   main [id="founder"] [class*="aspect-[4/5]"] {
     aspect-ratio: 1 / 1 !important;
     max-width: 100%;
+  }
+
+  main img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  main .flex.flex-nowrap,
+  main .inline-flex.flex-nowrap {
+    flex-wrap: wrap;
   }
 }
